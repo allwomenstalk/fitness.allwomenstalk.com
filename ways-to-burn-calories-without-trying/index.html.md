@@ -1,9 +1,9 @@
 ---
 title: "7 Easy Ways to Burn Calories Throughout Your Day"
-description: "Go for an Hour-Long Walk; Get Moving with Active Gaming; Tackle Housework; Choose the Stairs; More ..."
+description: "Go for an Hour-Long Walk; Get Moving with Active Gaming; Tackle Housework; Choose the Stairs"
 url: "https://fitness.allwomenstalk.com/ways-to-burn-calories-without-trying/"
 category: "fitness"
-last_updated: "2026-10-22"
+last_updated: "2026-11-09"
 ---
 
 # 7 Easy Ways to Burn Calories Throughout Your Day
