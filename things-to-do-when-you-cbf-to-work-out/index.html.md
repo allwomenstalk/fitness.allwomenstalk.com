@@ -3,7 +3,7 @@ title: "3 Things to do when You CBF to Work out ..."
 description: "Walk the Dog; Ad Break Challenge; Meditation"
 url: "https://fitness.allwomenstalk.com/things-to-do-when-you-cbf-to-work-out/"
 category: "fitness"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 3 Things to do when You CBF to Work out ...
@@ -26,14 +26,14 @@ Why not work on your mind if you can’t be motivated to work on your body? Find
 
 - [selecting a fitness facility test](https://allwomenstalk.com/things-to-consider-selecting-fitness-facility/)
 - [Run Stairs to Build Strength and Endurance](https://allwomenstalk.com/run-stairs-to-build-strength-and-endurance/)
-- [do headbands keep sweat out of eyes](https://lifestyle.allwomenstalk.com/best-headbands-to-workout-for-serious-sweating/)
-- [20 Great Fitness Quotes to Help Motivate Your Work...](https://health.allwomenstalk.com/great-fitness-quotes-to-help-motivate-your-work-out/)
 - [need the gym](https://fitness.allwomenstalk.com/reasons-why-you-dont-need-the-gym-to-keep-fit/)
-- [Use It or Lose It](https://allwomenstalk.com/use-it-or-lose-it/)
-- [Workin on My Fitness ...](https://allwomenstalk.com/workin-on-my-fitness/)
 - [good body girls](https://fitness.allwomenstalk.com/fitness-inspo-for-girls-who-are-feeling-demotivated/)
-- [guys at gym](https://fitness.allwomenstalk.com/hot-guys-who-will-make-you-want-to-hit-the-gym/)
+- [do headbands keep sweat out of eyes](https://lifestyle.allwomenstalk.com/best-headbands-to-workout-for-serious-sweating/)
+- [Workin on My Fitness ...](https://allwomenstalk.com/workin-on-my-fitness/)
+- [Use It or Lose It](https://allwomenstalk.com/use-it-or-lose-it/)
 - [how to create a fitness brand](https://allwomenstalk.com/how-to-start-a-fitness-brand/)
+- [guys at gym](https://fitness.allwomenstalk.com/hot-guys-who-will-make-you-want-to-hit-the-gym/)
+- [20 Great Fitness Quotes to Help Motivate Your Work...](https://health.allwomenstalk.com/great-fitness-quotes-to-help-motivate-your-work-out/)
 - [7 Reasons to Skip a Work-out ...](https://allwomenstalk.com/7-reasons-to-skip-a-work-out/)
 - [7 Reasons to Update Your Work-out ...](https://allwomenstalk.com/7-reasons-to-update-your-work-out/)
 
