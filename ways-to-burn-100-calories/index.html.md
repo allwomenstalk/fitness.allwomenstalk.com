@@ -1,5 +1,5 @@
 ---
-title: "50 Super-Fun Ways to Blast 100 Calories in Minutes ⏱ ..."
+title: "50 Super-Fun Ways to Blast 100 Calories in Minutes ..."
 description: "Run a Mile Instead of Driving It (9 Minutes at 6mph); Ride a Stationary Bike for Five Minutes with Speed Set at 20mph; Jump Rope for 10 Minutes"
 url: "https://fitness.allwomenstalk.com/ways-to-burn-100-calories/"
 category: "fitness"

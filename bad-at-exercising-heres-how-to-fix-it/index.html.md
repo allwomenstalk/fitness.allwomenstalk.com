@@ -1,12 +1,12 @@
 ---
-title: "Hacks to Help You Rock 🤘 Fitness You Were Once Bad at ‍ ..."
+title: "Hacks to Help You Rock Fitness You Were Once Bad at ..."
 description: "Break It up; Discover What You like; Patiently Wait for a Habit to Form; Get a Partner; Turn on the Music"
 url: "https://fitness.allwomenstalk.com/bad-at-exercising-heres-how-to-fix-it/"
 category: "fitness"
 last_updated: "2026-12-15"
 ---
 
-# Hacks to Help You Rock 🤘 Fitness You Were Once Bad at ‍ ...
+# Hacks to Help You Rock Fitness You Were Once Bad at ...
 
 You know the importance of exercising. It can help you maintain a healthy weight, boost your mental health, and reduce the risk of many health problems. But exercising is much easier said than done. Between work, school and other obligations, it's hard to squeeze in a workout. This doesn't mean you shouldn't try. Are you bad at exercising? If so, here are seven ways to fix it.
 

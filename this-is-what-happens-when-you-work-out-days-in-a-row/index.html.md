@@ -1,12 +1,12 @@
 ---
-title: "This is What Happens 🤔 when You Work out 7 Days in a Row ..."
+title: "This is What Happens when You Work out 7 Days in a Row ..."
 description: "Bootcamp; Boxing; Running; Resistance Training; Insanity"
 url: "https://fitness.allwomenstalk.com/this-is-what-happens-when-you-work-out-days-in-a-row/"
 category: "fitness"
 last_updated: "2026-12-15"
 ---
 
-# This is What Happens 🤔 when You Work out 7 Days in a Row ...
+# This is What Happens when You Work out 7 Days in a Row ...
 
 On a quest to vary my fitness for a week, I set out on a challenge of a new workout each day and I was pleasantly surprised with the outcome. Being a trainer and sponsored athlete, I tend to exercise every day usually with running, but this is not the norm for most exercisers. As a trainer, I usually recommend one day of rest per week so your mind and muscles get a break and the risk of injury is decreased. But if you set out on a similar journey like this you just may surprise yourself. You will actually feel less sore and may even find yourself craving your workout for the next day. So check out my journey and make sure you get started on your own:
 

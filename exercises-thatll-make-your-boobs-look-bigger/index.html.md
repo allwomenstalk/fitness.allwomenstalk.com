@@ -1,5 +1,5 @@
 ---
-title: "Life-Changing Exercises for Women Who Want to Enhance ⏫ Their Boob Size ..."
+title: "Life-Changing Exercises for Women Who Want to Enhance Their Boob Size ..."
 description: "Dumbell Cross Punch; Pulse Alternating Chest Press; Walking Plank; Medicine Ball Pushup; Y Raise Dumbells"
 url: "https://fitness.allwomenstalk.com/exercises-thatll-make-your-boobs-look-bigger/"
 category: "fitness"

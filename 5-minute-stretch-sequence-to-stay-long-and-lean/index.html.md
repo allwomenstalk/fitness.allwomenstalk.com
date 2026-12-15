@@ -1,5 +1,5 @@
 ---
-title: "The 5-Minute ⏲ Stretch Sequence You Need to Stay Long and Lean ..."
+title: "The 5-Minute Stretch Sequence You Need to Stay Long and Lean ..."
 description: "Before you workout, you should stretch your muscles. If you're not sure how, check out the video down below from Pop Sugar. If you're a beginner, then you…"
 url: "https://fitness.allwomenstalk.com/5-minute-stretch-sequence-to-stay-long-and-lean/"
 category: "fitness"

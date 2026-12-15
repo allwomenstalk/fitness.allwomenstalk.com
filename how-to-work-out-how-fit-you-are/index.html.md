@@ -1,12 +1,12 @@
 ---
-title: "How to Figure out 🤔 How Fit You Are ..."
+title: "How to Figure out How Fit You Are ..."
 description: "Body Mass Index; Body Composition; Strength; Core Strength; Endurance"
 url: "https://fitness.allwomenstalk.com/how-to-work-out-how-fit-you-are/"
 category: "fitness"
 last_updated: "2026-12-15"
 ---
 
-# How to Figure out 🤔 How Fit You Are ...
+# How to Figure out How Fit You Are ...
 
 Scenario One: You eat healthy and you work out regularly. Scenario two: You exercise but are not sure if you’re doing enough. Scenario three: You don’t exercise but you watch your weight and you think you’re healthy. In all these scenarios it would help if you knew how fit you are. So how do you work it out?
 

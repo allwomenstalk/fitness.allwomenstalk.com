@@ -1,5 +1,5 @@
 ---
-title: "The 9 Tell-Tale Signs Your Health 🤒 and Fitness Plan is Working ..."
+title: "The 9 Tell-Tale Signs Your Health and Fitness Plan is Working ..."
 description: "Satisfied; Stamina; Sleep; Food Choices; Energy"
 url: "https://fitness.allwomenstalk.com/the-tell-tale-signs-your-health-and-fitness-plan-is-working/"
 category: "fitness"

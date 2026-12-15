@@ -1,12 +1,12 @@
 ---
-title: "7 Full Body Workouts ‍ Using Only a Chair ..."
+title: "7 Full Body Workouts Using Only a Chair ..."
 description: "Yoga Turns; Ankle Circles; Arm Circles; Leg Lifts; Hip Stretches"
 url: "https://fitness.allwomenstalk.com/full-body-workouts-using-only-a-chair/"
 category: "fitness"
 last_updated: "2026-12-15"
 ---
 
-# 7 Full Body Workouts ‍ Using Only a Chair ...
+# 7 Full Body Workouts Using Only a Chair ...
 
 Sitting at a desk all day long can wreck havoc on your health and have you feeling out of shape. Before you accept feeling this way on a daily basis, make a change by performing full body workouts using a chair. These exercises will help to loosen your joints and turn that frown upside down. There is no reason you should accept not feeling your best. So make a positive change starting today with these full body workouts you can perform at the office (or at home). And the best part about it is all you will need is a chair!
 

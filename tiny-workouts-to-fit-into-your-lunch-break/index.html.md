@@ -1,12 +1,12 @@
 ---
-title: "7 Genius Tiny Workouts You Can Easily Fit into Your Lunch Break⏰ ..."
+title: "7 Genius Tiny Workouts You Can Easily Fit into Your Lunch Break ..."
 description: "Bootcamp Workout; Plyo Power; Short Fitness Segment; Burpee to Add Beauty Today; Pump It up with Pushups"
 url: "https://fitness.allwomenstalk.com/tiny-workouts-to-fit-into-your-lunch-break/"
 category: "fitness"
 last_updated: "2026-12-15"
 ---
 
-# 7 Genius Tiny Workouts You Can Easily Fit into Your Lunch Break⏰ ...
+# 7 Genius Tiny Workouts You Can Easily Fit into Your Lunch Break ...
 
 Okay, so it is lunchtime and since you brought lunch from home today, what in the world will you do with an hour break? An hour is a long time to eat a salad so why not squeeze a bit more into your schedule and get your workout in? If you get your workout in early, you will have less stress in finding time for fitness later in your day. As a certified trainer, I recommend going for a light workout, showering if you can, and then eating lunch at your desk. As easy as 1,2,3, you can find time for your fitness and get in your best shape!
 

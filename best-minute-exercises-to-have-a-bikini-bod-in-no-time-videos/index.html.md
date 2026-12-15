@@ -1,5 +1,5 @@
 ---
-title: "Best 10 Minute ⏲ Workouts to Have a Bikini Bod in No Time ⌛️ (Videos) ..."
+title: "Best 10 Minute Workouts to Have a Bikini Bod in No Time (Videos) ..."
 description: "Full Body Bikini Workout| PopSugar Fitness; Bikini Body Boot Camp| PopSugar Fitness; Victoria's Secret Model Workout: Fat Blasting Circuit| PopSugar Fitness"
 url: "https://fitness.allwomenstalk.com/best-minute-exercises-to-have-a-bikini-bod-in-no-time-videos/"
 category: "fitness"

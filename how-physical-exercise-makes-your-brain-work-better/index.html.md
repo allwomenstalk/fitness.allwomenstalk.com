@@ -1,12 +1,12 @@
 ---
-title: "The Benefits for Your Brain 🤓 when You Exercise ..."
+title: "The Benefits for Your Brain when You Exercise ..."
 description: "Better Your Intelligence; Improve Concentration; Boost Your Memory; Improve Your Mental Health; Slow Cognitive Decline"
 url: "https://fitness.allwomenstalk.com/how-physical-exercise-makes-your-brain-work-better/"
 category: "fitness"
 last_updated: "2026-12-15"
 ---
 
-# The Benefits for Your Brain 🤓 when You Exercise ...
+# The Benefits for Your Brain when You Exercise ...
 
 There are plenty of reasons to exercise for your mental health, physical health and even just to give you more energy. And all these reasons may motivate you, but I bet you didn't realize that regular physical exercise can actually make your brain work better. Yes this is true and is backed by countless scientific studies. Believe it or not, you can better your intelligence, increase your memory and even boost creativity from consistent exercise. And this is just 45 minutes of exercise for 3-4 days a week. Totally doable to squeeze into your schedule. So get up off the couch and get on track with regular exercise. I promise you will be so glad that you did, smarty pants!
 

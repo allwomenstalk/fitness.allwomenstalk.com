@@ -1,12 +1,12 @@
 ---
-title: "11 Easy Exercises ️ You Can do Anywhere to Burn 200 Calories in Only 15 Minutes ⏲ ..."
+title: "11 Easy Exercises ️ You Can do Anywhere to Burn 200 Calories in Only 15 Minutes ..."
 description: "Sprint Interval Training; Jumping Jacks; Mountain Climbers; Burpees; Running up Stairs"
 url: "https://fitness.allwomenstalk.com/easy-exercises-you-can-do-anywhere-to-burn-200-calories-in-only-15-minutes/"
 category: "fitness"
 last_updated: "2026-12-15"
 ---
 
-# 11 Easy Exercises ️ You Can do Anywhere to Burn 200 Calories in Only 15 Minutes ⏲ ...
+# 11 Easy Exercises ️ You Can do Anywhere to Burn 200 Calories in Only 15 Minutes ...
 
 The biggest struggle of busy girls is always finding the time to exercise. Well here's some great news-you can now squeeze in an effective workout on your lunch break or even watching tv! Just find 15 minutes a day to help you burn an extra 200 calories by doing the workouts below.
 

@@ -1,12 +1,12 @@
 ---
-title: "What to do 🤔 when You Hate Exercise but Want to Be Fit ..."
+title: "What to do when You Hate Exercise but Want to Be Fit ..."
 description: "Don't Call It Exercise; Don't Compare Yourself; Slow and Steady Wins the Race; Get an Accountability Partner; Attempt Something Different"
 url: "https://fitness.allwomenstalk.com/what-to-do-when-you-hate-exercise/"
 category: "fitness"
 last_updated: "2026-12-15"
 ---
 
-# What to do 🤔 when You Hate Exercise but Want to Be Fit ...
+# What to do when You Hate Exercise but Want to Be Fit ...
 
 Are you wondering **what to do when you hate exercise?** You certainly aren't alone.
 

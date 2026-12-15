@@ -1,5 +1,5 @@
 ---
-title: "64 #Fitspo Photos That Will Inspire You to Get Fit Right Now!⌚ ..."
+title: "64 #Fitspo Photos That Will Inspire You to Get Fit Right Now! ..."
 description: "#1; #2; #3; #4; #5"
 url: "https://fitness.allwomenstalk.com/fitspo-photos-that-will-inspire-you-to-get-fit-right-now/"
 category: "fitness"

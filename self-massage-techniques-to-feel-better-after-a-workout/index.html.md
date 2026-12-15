@@ -1,5 +1,5 @@
 ---
-title: "Awesome Post-Workout ‍ Self Massage Techniques to Feel Better ..."
+title: "Awesome Post-Workout Self Massage Techniques to Feel Better ..."
 description: "Neck and Shoulder Massage; Hand Massage; Lower Back Massage; Scalp Massage; Lower Leg Massage"
 url: "https://fitness.allwomenstalk.com/self-massage-techniques-to-feel-better-after-a-workout/"
 category: "fitness"

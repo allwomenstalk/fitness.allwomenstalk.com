@@ -1,12 +1,12 @@
 ---
-title: "10 Simple Exercises That Are Ridiculously 🤐 Easy and Effective ..."
+title: "10 Simple Exercises That Are Ridiculously Easy and Effective ..."
 description: "Squat; Lunge; Plank; Jumping Jack; Push up"
 url: "https://fitness.allwomenstalk.com/simple-exercises-that-are-ridiculously-effective/"
 category: "fitness"
 last_updated: "2026-12-15"
 ---
 
-# 10 Simple Exercises That Are Ridiculously 🤐 Easy and Effective ...
+# 10 Simple Exercises That Are Ridiculously Easy and Effective ...
 
 Sometimes to see results all we need to do is keep it simple. If you stick to simple, effective exercises combined with healthy eating choices you can transform your body. If we overthink our workouts and make them too complicated we will be less likely to stay on track. This is especially the case if you are new to fitness. So let’s get back to the basics and start with these simple exercises that yield some serious results. And make sure you stay consistent so you can begin to see and feel the difference from your efforts. Let’s keep it simple and make some serious change starting now!
 

@@ -1,5 +1,5 @@
 ---
-title: "10-Minute ⏲ Workout Routines Inspired by Celebrities ..."
+title: "10-Minute Workout Routines Inspired by Celebrities ..."
 description: "Alexis Ren; Kendall Jenner; Doutzen Kroes; Adriana Lima; Martha Hunt"
 url: "https://fitness.allwomenstalk.com/10-minute-workouts-done-by-celebrities/"
 category: "fitness"

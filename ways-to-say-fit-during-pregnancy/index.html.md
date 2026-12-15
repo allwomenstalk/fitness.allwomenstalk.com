@@ -1,12 +1,12 @@
 ---
-title: "8 Awesome Ways You Can Stay Fit during Pregnancy 🤰 ..."
+title: "8 Awesome Ways You Can Stay Fit during Pregnancy ..."
 description: "Invest in a Good Pair of Sneakers; Keep Busy & Make Time for Exercise; Listen to Your Body; Drink Enough Water; Stay Nourished"
 url: "https://fitness.allwomenstalk.com/ways-to-say-fit-during-pregnancy/"
 category: "fitness"
 last_updated: "2026-12-15"
 ---
 
-# 8 Awesome Ways You Can Stay Fit during Pregnancy 🤰 ...
+# 8 Awesome Ways You Can Stay Fit during Pregnancy ...
 
 As the old saying goes: A pregnant woman eats for two! But there are lots of **ways to say fit during pregnancy** despite how much you're probably eating.
 

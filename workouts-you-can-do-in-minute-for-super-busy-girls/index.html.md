@@ -1,12 +1,12 @@
 ---
-title: "Workouts You Can do in 1 Minute for Super Busy Girls ⏲ ..."
+title: "Workouts You Can do in 1 Minute for Super Busy Girls ..."
 description: "Crazy Home Cardio; How to Get Fit in 60 Seconds; One Minute Lower Ab Exercises; One Minute Max Workout; Insane 1-Minute Burpee Battle"
 url: "https://fitness.allwomenstalk.com/workouts-you-can-do-in-minute-for-super-busy-girls/"
 category: "fitness"
 last_updated: "2026-12-15"
 ---
 
-# Workouts You Can do in 1 Minute for Super Busy Girls ⏲ ...
+# Workouts You Can do in 1 Minute for Super Busy Girls ...
 
 If you're as busy as I am, finding time to fit in a workout can be really hard. For many women, exercise takes a back seat to hanging out with the kids, cleaning the house and going to bed on time. That's why you need these 1-minutes workouts in your life. Each of them can help you fit in a small burst of activity during the day, even when you don't have a ton of time.
 

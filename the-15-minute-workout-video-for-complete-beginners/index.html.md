@@ -1,5 +1,5 @@
 ---
-title: "The 15-Minute ⏱ Workout Video for Complete Beginners ..."
+title: "The 15-Minute Workout Video for Complete Beginners ..."
 description: "If you've never exercised in your life, you don't want to start off too strong. If you do, you'll end up hurting yourself. Since your goal is to help your…"
 url: "https://fitness.allwomenstalk.com/the-15-minute-workout-video-for-complete-beginners/"
 category: "fitness"

@@ -1,5 +1,5 @@
 ---
-title: "7 Super-Important Tips for Girls Going to the Gym for the First Timeℹ️ ..."
+title: "7 Super-Important Tips for Girls Going to the Gym for the First Time ..."
 description: "Push beyond the Intimidation and Go for It; Make Fitness a Habit; Meet with a Trainer; Dress Appropriately; Learn Form Your Mistakes"
 url: "https://fitness.allwomenstalk.com/important-tips-for-gym-newbies/"
 category: "fitness"

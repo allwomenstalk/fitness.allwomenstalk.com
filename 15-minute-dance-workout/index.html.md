@@ -1,12 +1,12 @@
 ---
-title: "15 Minute ⏲ Belly Blasting Dance Workout ..."
+title: "15 Minute Belly Blasting Dance Workout ..."
 description: "Dancing Can Improve Flexibility; Dancing Can Make You Stronger; Dancing Increases Endurance"
 url: "https://fitness.allwomenstalk.com/15-minute-dance-workout/"
 category: "fitness"
 last_updated: "2026-12-15"
 ---
 
-# 15 Minute ⏲ Belly Blasting Dance Workout ...
+# 15 Minute Belly Blasting Dance Workout ...
 
 Want a **15-minute dance workout**? The truth is…we love to dance, it’s our soul calling. We just don’t want anyone to see us do it. What’s up with that?
 

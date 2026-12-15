@@ -1,12 +1,12 @@
 ---
-title: "Dorm Friendly Workouts Every Student ‍‍‍‍ Should do ..."
+title: "Dorm Friendly Workouts Every Student Should do ..."
 description: "Abs; Cardio; Butt; Lower Body; Arms and Abs"
 url: "https://fitness.allwomenstalk.com/dorm-friendly-workouts-every-student-should-do/"
 category: "fitness"
 last_updated: "2026-12-15"
 ---
 
-# Dorm Friendly Workouts Every Student ‍‍‍‍ Should do ...
+# Dorm Friendly Workouts Every Student Should do ...
 
 ![](https://img.allw.mn/content/hj/lo/bw4ef418564013fdc2b79640342456_450x253.gif)
 

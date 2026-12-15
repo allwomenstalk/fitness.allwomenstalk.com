@@ -1,12 +1,12 @@
 ---
-title: "5 Minute Workout Videos for the Busy Girl ⏲ on the Go ..."
+title: "5 Minute Workout Videos for the Busy Girl on the Go ..."
 description: "5 Minute Abs; 5 Minute Total Body Workout; 5 Minute Butt and Thigh Workout; 5 Minute Toned Arms; Thin Thighs in 5 Minutes"
 url: "https://fitness.allwomenstalk.com/workout-videos-that-are-only-5-minutes-long/"
 category: "fitness"
 last_updated: "2026-12-15"
 ---
 
-# 5 Minute Workout Videos for the Busy Girl ⏲ on the Go ...
+# 5 Minute Workout Videos for the Busy Girl on the Go ...
 
 It doesn't matter if you're a seasoned athlete or if your only exercise is getting up and walking to the fridge. No matter how active you are, you'll be able to exercise for a measly five minutes. Think about how short that is! If you don't think it's possible for you to last that long, it's time to prove that you can! Here are a few workout videos that are only five minutes long:
 

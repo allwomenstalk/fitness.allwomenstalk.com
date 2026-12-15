@@ -1,12 +1,12 @@
 ---
-title: "5 Moves and 5 Minutes ⏰ to a Total Body Workout ..."
+title: "5 Moves and 5 Minutes to a Total Body Workout ..."
 description: "You don't have to spend an hour exercising in order to give your entire body a workout. Down below, there's a video from Pop Sugar that'll show you how to do…"
 url: "https://fitness.allwomenstalk.com/do-a-full-body-workout-with-moves-in-5-minutes/"
 category: "fitness"
 last_updated: "2026-12-15"
 ---
 
-# 5 Moves and 5 Minutes ⏰ to a Total Body Workout ...
+# 5 Moves and 5 Minutes to a Total Body Workout ...
 
 You don't have to spend an hour exercising in order to give your entire body a workout. Down below, there's a video from Pop Sugar that'll show you how to do five different workout moves that'll target different areas of your body. The best part? You only have to do a move for 50 seconds! The extra ten seconds will give you time to rest.
 

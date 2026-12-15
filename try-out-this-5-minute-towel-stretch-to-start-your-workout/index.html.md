@@ -1,5 +1,5 @@
 ---
-title: "Try out This 5-Minute ⏱ Towel Stretch to Start Your Workout ..."
+title: "Try out This 5-Minute Towel Stretch to Start Your Workout ..."
 description: "You don't actually need to buy expensive exercise equipment in order to get a good workout. There are items already in your house that can help you out…"
 url: "https://fitness.allwomenstalk.com/try-out-this-5-minute-towel-stretch-to-start-your-workout/"
 category: "fitness"

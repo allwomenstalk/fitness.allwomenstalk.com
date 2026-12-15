@@ -1,12 +1,12 @@
 ---
-title: "What is 🤔 Your Body Type ?"
+title: "What is Your Body Type ?"
 description: "Ectomorph; Mesomorph; Endomorph"
 url: "https://fitness.allwomenstalk.com/what-is-your-body-type/"
 category: "fitness"
 last_updated: "2026-12-15"
 ---
 
-# What is 🤔 Your Body Type ?
+# What is Your Body Type ?
 
 Ever wondered **what is your body type?** Women naturally have more fat than men. This fat is essential for bodily functions and aiding the absorption of vitamins. The body fat range for optimal health is 14 to 30 percent. According to the staff at the Mayo Clinic, the following age-adjusted body fat percentiles are recommended for women:
 

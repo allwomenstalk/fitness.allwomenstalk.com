@@ -1,12 +1,12 @@
 ---
-title: "Watch a Hot Aussie Give a 5 Minute ⏱ Workout ..."
+title: "Watch a Hot Aussie Give a 5 Minute Workout ..."
 description: "It doesn't matter how busy you are today. No matter what you need to do, you can set aside five minutes to do this workout. Why would you want to do that?…"
 url: "https://fitness.allwomenstalk.com/watch-a-hot-aussie-give-you-a-minute-body-workout/"
 category: "fitness"
 last_updated: "2026-12-15"
 ---
 
-# Watch a Hot Aussie Give a 5 Minute ⏱ Workout ...
+# Watch a Hot Aussie Give a 5 Minute Workout ...
 
 It doesn't matter how busy you are today. No matter what you need to do, you can set aside five minutes to do this workout. Why would you want to do that? Well, it'll build your body strength, get your blood pumping, and help you have fun. Plus, the workout is explained by a hot Australian man.
 

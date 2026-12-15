@@ -1,12 +1,12 @@
 ---
-title: "Quick ⏱ at Home Workouts for Busy Women ..."
+title: "Quick at Home Workouts for Busy Women ..."
 description: "Killer Cardio HIIT to Burn Fat Fast; Tank Top Arms for Summer; Beginner's Workout to Lose Belly Fat; Long, Lean Dancer Legs 4:24"
 url: "https://fitness.allwomenstalk.com/quick-at-home-workouts-for-busy-women/"
 category: "fitness"
 last_updated: "2026-12-15"
 ---
 
-# Quick ⏱ at Home Workouts for Busy Women ...
+# Quick at Home Workouts for Busy Women ...
 
 If you had only 12 minutes to work out, what would you do? Would you do squats, go for a jog, or simply skip it thinking too short of a workout would be a waste of time? With these workout videos, you will get a great cardio workout in less time, but still get amazing benefits! Here are some quick at home workouts for a busy woman like you!
 

@@ -1,5 +1,5 @@
 ---
-title: "Life-Changing Fitness Accessories ⌚️ to Help You Work out Harder ..."
+title: "Life-Changing Fitness Accessories to Help You Work out Harder ..."
 description: "Fashion Fit by Anne Klein; Tory Burch for FitBit; Anything by Lulu Lemon; Misfit Shine Sport Necklace; A Stylish Sports Bra"
 url: "https://fitness.allwomenstalk.com/fabulous-fitness-accessories-for-a-sexy-exercise-routine/"
 category: "fitness"
