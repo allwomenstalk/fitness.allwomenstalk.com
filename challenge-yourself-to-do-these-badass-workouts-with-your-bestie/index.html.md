@@ -82,16 +82,16 @@ Do you exercise with your bestie? What's your favorite workout?
 
 ## Related Posts
 
-- [how to get in shape without a gym](https://fitness.allwomenstalk.com/the-best-ways-to-get-fit-without-a-gym/)
-- [exercise gif funny](https://fitness.allwomenstalk.com/how-to-survive-common-gym-struggles-weve-all-faced/)
-- [100 percent cotton workout clothes](https://fashion.allwomenstalk.com/how-your-workout-clothes-are-ruining-your-workout/)
-- [best ab tools](https://fitness.allwomenstalk.com/you-can-use-these-simple-tools-to-carve-your-abs/)
-- [towel stretch exercise](https://fitness.allwomenstalk.com/try-out-this-5-minute-towel-stretch-to-start-your-workout/)
-- [japanese towel exercise pictures](https://weightloss.allwomenstalk.com/try-the-famous-japanese-method-to-shrink-your-waist-and-improve-your-posture/)
-- [voga poses](https://fitness.allwomenstalk.com/trend-alert-your-next-fitness-class-will-be-voga/)
-- [harpers gym](https://fitness.allwomenstalk.com/bob-harpers-5-minute-fat-burning-workout/)
 - [five minute arms](https://fitness.allwomenstalk.com/try-this-5-minute-bodyweight-workout-for-your-arms/)
+- [100 percent cotton workout clothes](https://fashion.allwomenstalk.com/how-your-workout-clothes-are-ruining-your-workout/)
+- [exercise gif funny](https://fitness.allwomenstalk.com/how-to-survive-common-gym-struggles-weve-all-faced/)
+- [voga poses](https://fitness.allwomenstalk.com/trend-alert-your-next-fitness-class-will-be-voga/)
+- [best ab tools](https://fitness.allwomenstalk.com/you-can-use-these-simple-tools-to-carve-your-abs/)
+- [japanese towel exercise pictures](https://weightloss.allwomenstalk.com/try-the-famous-japanese-method-to-shrink-your-waist-and-improve-your-posture/)
+- [towel stretch exercise](https://fitness.allwomenstalk.com/try-out-this-5-minute-towel-stretch-to-start-your-workout/)
 - [runner recovery tools](https://fitness.allwomenstalk.com/these-recovery-tools-will-make-exercise-even-easier/)
+- [how to get in shape without a gym](https://fitness.allwomenstalk.com/the-best-ways-to-get-fit-without-a-gym/)
+- [harpers gym](https://fitness.allwomenstalk.com/bob-harpers-5-minute-fat-burning-workout/)
 - [7 Workouts for Both of You ...](https://health.allwomenstalk.com/7-workouts-for-both-of-you/)
 - [8 Reasons Why You Need a Workout Buddy ...](https://health.allwomenstalk.com/reasons-why-you-need-a-workout-buddy/)
 

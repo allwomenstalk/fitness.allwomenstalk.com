@@ -56,16 +56,16 @@ So go out and be your bright, beautiful and competitive self. Smash your goals a
 
 ## Related Posts
 
-- [meerkat full body](https://fitness.allwomenstalk.com/why-you-should-all-work-out-with-me-on-meerkat/)
 - [The Benefits of Having a Personal Trainer ...](https://fitness.allwomenstalk.com/the-benefits-of-having-a-personal-trainer/)
-- [yoga for work](https://fitness.allwomenstalk.com/yoga-poses-you-can-do-at-work/)
+- [get fit](https://fitness.allwomenstalk.com/how-to-get-fit-in-nyc/)
 - [The 7 Accessories That'll Prevent Workout Injuries...](https://fitness.allwomenstalk.com/the-accessories-thatll-prevent-workout-injuries/)
 - [New Ways You Can Learn to Love Your Workout ...](https://fitness.allwomenstalk.com/new-ways-you-can-learn-to-love-your-workout/)
-- [get fit](https://fitness.allwomenstalk.com/how-to-get-fit-in-nyc/)
-- [How to Get the Most out of Having a Personal Train...](https://fitness.allwomenstalk.com/how-to-get-the-most-out-of-having-a-personal-trainer/)
 - [7 Ways to Create a Workout You'll Love ...](https://fitness.allwomenstalk.com/ways-to-create-a-workout-youll-love/)
-- [10 min ab sculpting workout](https://fitness.allwomenstalk.com/the-one-video-thatll-give-you-flat-abs/)
+- [yoga for work](https://fitness.allwomenstalk.com/yoga-poses-you-can-do-at-work/)
 - [How to Work out when You Have an Injury ...](https://fitness.allwomenstalk.com/how-to-work-out-when-you-have-an-injury/)
+- [10 min ab sculpting workout](https://fitness.allwomenstalk.com/the-one-video-thatll-give-you-flat-abs/)
+- [meerkat full body](https://fitness.allwomenstalk.com/why-you-should-all-work-out-with-me-on-meerkat/)
+- [How to Get the Most out of Having a Personal Train...](https://fitness.allwomenstalk.com/how-to-get-the-most-out-of-having-a-personal-trainer/)
 - [8 Amazingly Effective Tricks to Motivate Yourself ...](https://weightloss.allwomenstalk.com/amazingly-effective-tricks-to-motivate-yourself-to-work-out/)
 - [9 Ways to Motivate Yourself to Work out Every Day ...](https://allwomenstalk.com/9-ways-to-motivate-yourself-to-work-out-every-day/)
 

@@ -140,16 +140,16 @@ What's your favorite thing about yoga?
 
 ## Related Posts
 
-- [pilates addiction](https://fitness.allwomenstalk.com/follow-this-guide-to-become-an-exercise-addict/)
-- [weight loss puffer](https://fitness.allwomenstalk.com/myths-you-shouldnt-keep-believing-about-exercise/)
+- [10 reasons that motivates you to do exercise](https://fitness.allwomenstalk.com/how-to-motivate-yourself-to-work-out-early-in-the-morn/)
+- [eres fitness](https://fitness.allwomenstalk.com/stay-fit-by-stealing-these-tricks-from-men/)
 - [does rocking back and forth burn calories](https://fitness.allwomenstalk.com/these-exercises-will-burn-more-calories-than-you-can-believe/)
 - [does dancing burn more calories than running](https://fitness.allwomenstalk.com/exercises-thatll-burn-more-fat-than-running-would/)
-- [eres fitness](https://fitness.allwomenstalk.com/stay-fit-by-stealing-these-tricks-from-men/)
-- [quickly calories](https://fitness.allwomenstalk.com/burn-calories-quickly-with-this-treadmill-interval-workout/)
-- [why is the 3 finger salute in hunger games bad](https://fitness.allwomenstalk.com/can-you-complete-this-hunger-games-fitness-challenge/)
 - [quick workouts for busy moms](https://fitness.allwomenstalk.com/a-quiet-at-home-workout-to-try-today/)
-- [10 reasons that motivates you to do exercise](https://fitness.allwomenstalk.com/how-to-motivate-yourself-to-work-out-early-in-the-morn/)
 - [Watch a Hot Aussie Give a 5 Minute ⏱ Workout ...](https://fitness.allwomenstalk.com/watch-a-hot-aussie-give-you-a-minute-body-workout/)
+- [why is the 3 finger salute in hunger games bad](https://fitness.allwomenstalk.com/can-you-complete-this-hunger-games-fitness-challenge/)
+- [pilates addiction](https://fitness.allwomenstalk.com/follow-this-guide-to-become-an-exercise-addict/)
+- [quickly calories](https://fitness.allwomenstalk.com/burn-calories-quickly-with-this-treadmill-interval-workout/)
+- [weight loss puffer](https://fitness.allwomenstalk.com/myths-you-shouldnt-keep-believing-about-exercise/)
 - [7 Yoga Poses for Beginners ...](https://health.allwomenstalk.com/yoga-poses-for-beginners/)
 - [7 Accessories for Doing Yoga ...](https://allwomenstalk.com/7-accessories-for-doing-yoga/)
 

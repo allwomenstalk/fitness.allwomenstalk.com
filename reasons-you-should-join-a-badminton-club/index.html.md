@@ -42,16 +42,16 @@ To sum it up, joining a badminton club will give you happiness and satisfaction.
 
 ## Related Posts
 
-- [i feel guilty spending money on myself](https://money.allwomenstalk.com/good-reasons-you-should-spend-money-on-yourself/)
-- [violin player images](https://music.allwomenstalk.com/awesome-benefits-of-playing-the-violin/)
-- [why should i go to a liberal arts college](https://teen.allwomenstalk.com/reasons-to-go-to-a-liberal-arts-college/)
-- [why 30s are the best years](https://lifestyle.allwomenstalk.com/great-reasons-to-look-forward-to-your-30s/)
 - [take tours](https://travel.allwomenstalk.com/reasons-to-take-a-guided-tour/)
+- [i feel guilty spending money on myself](https://money.allwomenstalk.com/good-reasons-you-should-spend-money-on-yourself/)
 - [living in the bay](https://travel.allwomenstalk.com/reasons-why-you-should-move-to-the-bay-area/)
-- [famous women's colleges](https://teen.allwomenstalk.com/reasons-to-go-to-a-womens-college/)
-- [first class flights with beds price](https://travel.allwomenstalk.com/reasons-first-class-flights-cost-so-much/)
 - [grateful for everything](https://inspiration.allwomenstalk.com/reasons-to-be-grateful-for-everything-in-your-life/)
 - [get involved on campus](https://lifestyle.allwomenstalk.com/reasons-to-get-involved-on-campus/)
+- [first class flights with beds price](https://travel.allwomenstalk.com/reasons-first-class-flights-cost-so-much/)
+- [why should i go to a liberal arts college](https://teen.allwomenstalk.com/reasons-to-go-to-a-liberal-arts-college/)
+- [famous women's colleges](https://teen.allwomenstalk.com/reasons-to-go-to-a-womens-college/)
+- [why 30s are the best years](https://lifestyle.allwomenstalk.com/great-reasons-to-look-forward-to-your-30s/)
+- [violin player images](https://music.allwomenstalk.com/awesome-benefits-of-playing-the-violin/)
 - [7 Reasons Dance is Good for You ...](https://health.allwomenstalk.com/7-reasons-dance-is-good-for-you/)
 - [7 Reasons to Say "Yes" to Yoga ...](https://allwomenstalk.com/7-reasons-to-say-yes-to-yoga/)
 

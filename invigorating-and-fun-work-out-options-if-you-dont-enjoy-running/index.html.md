@@ -42,16 +42,16 @@ As you can see, there are plenty of amazing fitness options out there if running
 
 ## Related Posts
 
-- [naya rivera workout](https://celebs.allwomenstalk.com/fittest-celebrities-thatll-motivate-you-to-hit-the-gym/)
-- [family guy great way to stay in shape](https://fitness.allwomenstalk.com/ways-to-stay-in-shape-while-studying-abroad/)
-- [desert down dog yoga](https://fitness.allwomenstalk.com/easy-yoga-poses-to-get-you-started/)
-- [pilates or gym for toning](https://fitness.allwomenstalk.com/crucial-ways-pilates-tones-you-better-than-weights-do/)
-- [6 major muscle groups](https://fitness.allwomenstalk.com/major-muscle-groups-to-work-out-without-fail/)
-- [overcoming exercise addiction](https://fitness.allwomenstalk.com/ways-to-overcome-an-exercise-addiction-that-work/)
-- [best exercises to tone arms](https://fitness.allwomenstalk.com/best-exercises-for-toned-arms-that-seriously-work/)
 - [does yoga boost metabolism](https://fitness.allwomenstalk.com/yoga-poses-to-boost-your-metabolism/)
-- [working out tips](https://fitness.allwomenstalk.com/tips-for-working-out-at-home-successfully/)
 - [fun workout programs](https://fitness.allwomenstalk.com/fun-workout-programs-that-dont-feel-like-a-workout/)
+- [desert down dog yoga](https://fitness.allwomenstalk.com/easy-yoga-poses-to-get-you-started/)
+- [6 major muscle groups](https://fitness.allwomenstalk.com/major-muscle-groups-to-work-out-without-fail/)
+- [pilates or gym for toning](https://fitness.allwomenstalk.com/crucial-ways-pilates-tones-you-better-than-weights-do/)
+- [family guy great way to stay in shape](https://fitness.allwomenstalk.com/ways-to-stay-in-shape-while-studying-abroad/)
+- [naya rivera workout](https://celebs.allwomenstalk.com/fittest-celebrities-thatll-motivate-you-to-hit-the-gym/)
+- [best exercises to tone arms](https://fitness.allwomenstalk.com/best-exercises-for-toned-arms-that-seriously-work/)
+- [working out tips](https://fitness.allwomenstalk.com/tips-for-working-out-at-home-successfully/)
+- [overcoming exercise addiction](https://fitness.allwomenstalk.com/ways-to-overcome-an-exercise-addiction-that-work/)
 - [7 Ways to Spice up Your Workout ...](https://health.allwomenstalk.com/7-ways-to-spice-up-your-workout/)
 - [7 Great Ways to Exercise without Feeling like You ...](https://allwomenstalk.com/7-great-ways-to-exercise-without-feeling-like-you-are/)
 

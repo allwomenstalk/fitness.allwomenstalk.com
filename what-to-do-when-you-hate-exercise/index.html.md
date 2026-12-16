@@ -90,16 +90,16 @@ Sources
 
 ## Related Posts
 
-- [fitness myths debunked](https://fitness.allwomenstalk.com/most-common-fitness-myths-debunked/)
-- [health fitness products](https://fitness.allwomenstalk.com/fitness-products-that-inspire-healthy-habits/)
-- [energizing workout](https://fitness.allwomenstalk.com/morning-workouts-to-energize-your-day/)
-- [skips shoes](https://fitness.allwomenstalk.com/times-its-ok-to-skip-your-workout/)
-- [jobs for two days a week](https://fitness.allwomenstalk.com/ways-to-get-paid-to-work-out/)
-- [working out girls](https://fitness.allwomenstalk.com/ways-to-make-morning-workouts-easier/)
-- [advice for beginners at the gym](https://fitness.allwomenstalk.com/practical-gym-tips-for-beginners/)
 - [unique pilates](https://fitness.allwomenstalk.com/pilates-exercises-without-a-reformer/)
-- [gym girls](https://fitness.allwomenstalk.com/science-behind-fitness/)
+- [skips shoes](https://fitness.allwomenstalk.com/times-its-ok-to-skip-your-workout/)
 - [working out feels like a chore](https://apps.allwomenstalk.com/fitness-apps-that-make-working-out-easier/)
+- [gym girls](https://fitness.allwomenstalk.com/science-behind-fitness/)
+- [fitness myths debunked](https://fitness.allwomenstalk.com/most-common-fitness-myths-debunked/)
+- [working out girls](https://fitness.allwomenstalk.com/ways-to-make-morning-workouts-easier/)
+- [jobs for two days a week](https://fitness.allwomenstalk.com/ways-to-get-paid-to-work-out/)
+- [advice for beginners at the gym](https://fitness.allwomenstalk.com/practical-gym-tips-for-beginners/)
+- [energizing workout](https://fitness.allwomenstalk.com/morning-workouts-to-energize-your-day/)
+- [health fitness products](https://fitness.allwomenstalk.com/fitness-products-that-inspire-healthy-habits/)
 - [Practical Reasons to Skip the Gym and Find Another...](https://fitness.allwomenstalk.com/great-reasons-to-skip-the-gym-and-find-alternatives/)
 - [Exercise Today! Even if You Don't Want to ...](https://fitness.allwomenstalk.com/reasons-to-exercise-today-even-if-you-dont-want-to/)
 

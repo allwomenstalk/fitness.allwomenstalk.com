@@ -128,16 +128,16 @@ Shorten the session, move it to a more reliable time or pick an activity that's 
 
 ## Related Posts
 
-- [3 Ways to Fight the Common Seasonal "End of Winter...](https://allwomenstalk.com/3-ways-to-fight-the-common-seasonal-end-of-winter-fatigue/)
-- [foods to keep you warm in winter](https://food.allwomenstalk.com/the-best-foods-to-keep-you-warm-on-cold-winter-nights/)
-- [how to enjoy winter when you hate it](https://lifestyle.allwomenstalk.com/ways-to-survive-winter/)
 - [things about autumn](https://lifestyle.allwomenstalk.com/the-best-things-about-autumn/)
-- [reasons to love winter](https://lifestyle.allwomenstalk.com/why-we-love-winter/)
-- [foods to avoid dry skin](https://skincare.allwomenstalk.com/eat-these-foods-to-avoid-dry-winter-skin/)
 - [gif couple cuisine](https://love.allwomenstalk.com/fun-things-to-do-with-your-partner-in-winter/)
-- [6 Tips on Hand Skin Care in Winter ...](https://allwomenstalk.com/six-tips-on-hand-skin-care-in-winter/)
 - [what to do for chapped nose](https://skincare.allwomenstalk.com/ways-to-deal-with-a-chapped-nose/)
+- [foods to keep you warm in winter](https://food.allwomenstalk.com/the-best-foods-to-keep-you-warm-on-cold-winter-nights/)
+- [3 Ways to Fight the Common Seasonal "End of Winter...](https://allwomenstalk.com/3-ways-to-fight-the-common-seasonal-end-of-winter-fatigue/)
+- [reasons to love winter](https://lifestyle.allwomenstalk.com/why-we-love-winter/)
 - [4 Ways to Prevent Getting a Cold ...](https://allwomenstalk.com/4-ways-to-prevent-getting-a-cold/)
+- [how to enjoy winter when you hate it](https://lifestyle.allwomenstalk.com/ways-to-survive-winter/)
+- [6 Tips on Hand Skin Care in Winter ...](https://allwomenstalk.com/six-tips-on-hand-skin-care-in-winter/)
+- [foods to avoid dry skin](https://skincare.allwomenstalk.com/eat-these-foods-to-avoid-dry-winter-skin/)
 - [8 Amazingly Effective Tricks to Motivate Yourself ...](https://weightloss.allwomenstalk.com/amazingly-effective-tricks-to-motivate-yourself-to-work-out/)
 - [10 Tips for an Effective Work-out ...](https://allwomenstalk.com/10-tips-for-an-effective-work-out/)
 

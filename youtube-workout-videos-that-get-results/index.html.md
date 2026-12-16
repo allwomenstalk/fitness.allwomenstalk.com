@@ -35,15 +35,15 @@ So we’ve covered the tummy, the bum, and the legs, now all that’s left is th
 ## Related Posts
 
 - [best workout from home programs](https://fitness.allwomenstalk.com/best-home-workout-programs/)
-- [5 minute high intensity workout](https://fitness.allwomenstalk.com/this-minute-workout-is-better-than-hiit/)
-- [simple exercises to burn belly fat](https://weightloss.allwomenstalk.com/simple-exercises-to-burn-belly-fat/)
-- [new exercise dvds](https://fitness.allwomenstalk.com/unique-workout-videos/)
-- [lazy thigh workout](https://fitness.allwomenstalk.com/workout-infographics/)
-- [hobbies workout](https://health.allwomenstalk.com/hobbies-that-are-a-workout-for-your-brain/)
 - [exercise hacks](https://fitness.allwomenstalk.com/exercise-hacks-for-better-workouts-2/)
-- [pole dancing artinya](https://fitness.allwomenstalk.com/ways-to-train-like-a-dancer/)
+- [hobbies workout](https://health.allwomenstalk.com/hobbies-that-are-a-workout-for-your-brain/)
+- [simple exercises to burn belly fat](https://weightloss.allwomenstalk.com/simple-exercises-to-burn-belly-fat/)
+- [lazy thigh workout](https://fitness.allwomenstalk.com/workout-infographics/)
 - [ways to make exercise fun](https://fitness.allwomenstalk.com/ways-to-make-exercise-fun/)
+- [pole dancing artinya](https://fitness.allwomenstalk.com/ways-to-train-like-a-dancer/)
+- [new exercise dvds](https://fitness.allwomenstalk.com/unique-workout-videos/)
 - [worked out body](https://fitness.allwomenstalk.com/listen-to-your-body-to-find-the-perfect-time-to-work-out/)
+- [5 minute high intensity workout](https://fitness.allwomenstalk.com/this-minute-workout-is-better-than-hiit/)
 - [7 Quick Exercises to Get You in Shape ...](https://weightloss.allwomenstalk.com/quick-exercises-to-get-you-in-shape/)
 - [8 Great Workout Videos ...](https://weightloss.allwomenstalk.com/great-workout-videos/)
 

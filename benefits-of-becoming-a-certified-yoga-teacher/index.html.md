@@ -45,15 +45,15 @@ Yoga is such a positive activity that I never imagined I’d benefit from when I
 ## Related Posts
 
 - [should i babysit](https://parenting.allwomenstalk.com/reasons-you-should-babysit/)
-- [i will light candles this christmas](https://lifestyle.allwomenstalk.com/reasons-to-light-candles-more-often/)
-- [is scouts good for my son](https://parenting.allwomenstalk.com/reasons-your-son-should-be-a-boy-scout/)
-- [reasons to do pilates](https://fitness.allwomenstalk.com/convincing-reasons-to-do-pilates/)
+- [history of taking husband's last name](https://love.allwomenstalk.com/reasons-to-take-your-husbands-last-name/)
 - [indulge in food](https://diet.allwomenstalk.com/reasons-why-its-ok-to-indulge-now-and-then/)
 - [benefits of the library](https://books.allwomenstalk.com/benefits-of-going-to-your-local-libray/)
-- [moving accross country](https://lifestyle.allwomenstalk.com/wonderful-reasons-to-move-across-the-country/)
-- [history of taking husband's last name](https://love.allwomenstalk.com/reasons-to-take-your-husbands-last-name/)
-- [ted ed why you should read](https://lifestyle.allwomenstalk.com/reasons-why-you-should-watch-ted-talks-more-often/)
 - [buying local art](https://lifestyle.allwomenstalk.com/reasons-to-buy-from-local-artists/)
+- [is scouts good for my son](https://parenting.allwomenstalk.com/reasons-your-son-should-be-a-boy-scout/)
+- [reasons to do pilates](https://fitness.allwomenstalk.com/convincing-reasons-to-do-pilates/)
+- [moving accross country](https://lifestyle.allwomenstalk.com/wonderful-reasons-to-move-across-the-country/)
+- [i will light candles this christmas](https://lifestyle.allwomenstalk.com/reasons-to-light-candles-more-often/)
+- [ted ed why you should read](https://lifestyle.allwomenstalk.com/reasons-why-you-should-watch-ted-talks-more-often/)
 - [10 Benefits of a Fitness Boot Camp ...](https://fitene.com/benefits-of-a-fitness-boot-camp/)
 - [7 Good Reasons to Change Careers ...](https://money.allwomenstalk.com/good-reasons-to-change-careers/)
 

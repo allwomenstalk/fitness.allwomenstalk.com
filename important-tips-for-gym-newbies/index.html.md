@@ -47,15 +47,15 @@ Sources:
 
 ## Related Posts
 
+- [why are girls pretty](https://beauty.allwomenstalk.com/secrets-that-pretty-girls-wont-tell-you/)
 - [ferris bueller fight club](https://movies.allwomenstalk.com/movies-thatll-inspire-you-to-stop-giving-a-damn/)
 - [things to accomplish by 30](https://lifestyle.allwomenstalk.com/what-every-woman-should-accomplish-before-turning/)
-- [single girls drawing](https://lifestyle.allwomenstalk.com/things-you-dont-need-a-man-in-order-to-do/)
-- [why are girls pretty](https://beauty.allwomenstalk.com/secrets-that-pretty-girls-wont-tell-you/)
+- [things to write on diary](https://lifestyle.allwomenstalk.com/unique-new-things-to-write-down-in-your-diary/)
 - [hgtv female renovators](https://diy.allwomenstalk.com/watch-these-shows-before-renovating-your-home/)
 - [girls totes](https://lifestyle.allwomenstalk.com/ways-the-struggle-is-real-for-tall-girls/)
-- [companies like ipsy](https://teen.allwomenstalk.com/subscriptions-every-college-girl-needs/)
+- [single girls drawing](https://lifestyle.allwomenstalk.com/things-you-dont-need-a-man-in-order-to-do/)
 - [fabric clipboards](https://diy.allwomenstalk.com/delightful-ways-to-give-boring-clipboards-a-makeover/)
-- [things to write on diary](https://lifestyle.allwomenstalk.com/unique-new-things-to-write-down-in-your-diary/)
+- [companies like ipsy](https://teen.allwomenstalk.com/subscriptions-every-college-girl-needs/)
 - [craving for success](https://inspiration.allwomenstalk.com/dont-let-these-things-stop-you-from-being-successful/)
 - [7 Helpful Tips for Getting into an Exercise Routin...](https://health.allwomenstalk.com/7-helpful-tips-for-getting-into-an-exercise-routine/)
 - [9 Fitness Tips for Beginners Every Girl Should Kno...](https://health.allwomenstalk.com/fitness-tips-for-beginners-every-girl-should-know/)

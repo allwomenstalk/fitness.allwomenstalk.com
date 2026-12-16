@@ -42,16 +42,16 @@ With these tips on just how you should utilize your rest day, follow along to ge
 
 ## Related Posts
 
-- [what to do before christmas](https://lifestyle.allwomenstalk.com/things-to-do-before-christmas-so-your-holidays-dont-suck/)
-- [things to add to a bucket list](https://lifestyle.allwomenstalk.com/things-to-add-to-bucket-list/)
 - [lounge in orange county](https://food.allwomenstalk.com/best-bars-in-orange-county/)
-- [graduation cookout ideas](https://diy.allwomenstalk.com/grad-party-ideas-thatll-have-your-party-the-event-of-the-season/)
-- [fun fathers day activities](https://lifestyle.allwomenstalk.com/super-exciting-activities-to-do-with-dad-on-fathers-day/)
-- [myfundate](https://love.allwomenstalk.com/fun-date-ideas/)
-- [bachelorette party girls](https://wedding.allwomenstalk.com/alternatives-to-a-bachelorette-party-for-girls-who-want-to-shake-things-up/)
-- [what to put in a easter basket](https://parenting.allwomenstalk.com/fun-things-to-put-in-your-childrens-easter-baskets-2/)
-- [fun places to go on the weekend](https://lifestyle.allwomenstalk.com/fun-things-to-do-to-have-the-best-weekend-ever/)
 - [best friend summer bucket list ideas](https://lifestyle.allwomenstalk.com/grab-your-gal-pals-and-take-on-this-ultimate-bff-bucket-list/)
+- [what to put in a easter basket](https://parenting.allwomenstalk.com/fun-things-to-put-in-your-childrens-easter-baskets-2/)
+- [fun fathers day activities](https://lifestyle.allwomenstalk.com/super-exciting-activities-to-do-with-dad-on-fathers-day/)
+- [what to do before christmas](https://lifestyle.allwomenstalk.com/things-to-do-before-christmas-so-your-holidays-dont-suck/)
+- [myfundate](https://love.allwomenstalk.com/fun-date-ideas/)
+- [graduation cookout ideas](https://diy.allwomenstalk.com/grad-party-ideas-thatll-have-your-party-the-event-of-the-season/)
+- [fun places to go on the weekend](https://lifestyle.allwomenstalk.com/fun-things-to-do-to-have-the-best-weekend-ever/)
+- [bachelorette party girls](https://wedding.allwomenstalk.com/alternatives-to-a-bachelorette-party-for-girls-who-want-to-shake-things-up/)
+- [things to add to a bucket list](https://lifestyle.allwomenstalk.com/things-to-add-to-bucket-list/)
 - [10 Cheap Ways to Stay Fit ...](https://health.allwomenstalk.com/10-cheap-ways-to-stay-fit/)
 - [10 Best Ways to Relax ...](https://allwomenstalk.com/10-best-ways-to-relax/)
 

@@ -42,16 +42,16 @@ With all of these at home workouts, it is time to get off that couch, get up and
 
 ## Related Posts
 
-- [tight upper body](https://fitness.allwomenstalk.com/exercises-to-tone-your-upper-body/)
-- [fall on your knees mac and cheese](https://fitness.allwomenstalk.com/ways-to-protect-your-knees-during-yoga/)
+- [yoga myths](https://fitness.allwomenstalk.com/crazy-yoga-myths-debunked/)
 - [a tight](https://fitness.allwomenstalk.com/best-exercises-for-a-tight-butt/)
+- [step up risers](https://fitness.allwomenstalk.com/exercises-using-a-step-bench/)
 - [billy blanks jr](https://fitness.allwomenstalk.com/benefits-of-tae-bo-that-may-turn-it-into-one-of-your-favorite-workouts/)
-- [exercises for fighting](https://fitness.allwomenstalk.com/exercises-to-fight-flab/)
+- [tight upper body](https://fitness.allwomenstalk.com/exercises-to-tone-your-upper-body/)
+- [do you even bootcamp](https://fitness.allwomenstalk.com/eye-opening-reasons-to-avoid-bootcamp-style-workouts/)
 - [are biceps or triceps more attractive](https://fitness.allwomenstalk.com/exercises-for-biceps-and-triceps-for-sexy-arms/)
 - [best exercise for upper thighs](https://fitness.allwomenstalk.com/exercises-for-toning-your-upper-thighs/)
-- [do you even bootcamp](https://fitness.allwomenstalk.com/eye-opening-reasons-to-avoid-bootcamp-style-workouts/)
-- [step up risers](https://fitness.allwomenstalk.com/exercises-using-a-step-bench/)
-- [yoga myths](https://fitness.allwomenstalk.com/crazy-yoga-myths-debunked/)
+- [exercises for fighting](https://fitness.allwomenstalk.com/exercises-to-fight-flab/)
+- [fall on your knees mac and cheese](https://fitness.allwomenstalk.com/ways-to-protect-your-knees-during-yoga/)
 - [7 Exercises You Can do Sitting down ...](https://weightloss.allwomenstalk.com/7-exercises-you-can-do-sitting-down/)
 - [10 Best Cardio Exercises ...](https://allwomenstalk.com/10-best-cardio-exercises/)
 
