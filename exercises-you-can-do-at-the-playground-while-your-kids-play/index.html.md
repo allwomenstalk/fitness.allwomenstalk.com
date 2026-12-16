@@ -3,7 +3,7 @@ title: "7 Exercises You Can do at the Playground While Your Kids Play ..."
 description: "Pull Ups; Steps; Triceps Dips; Push-Ups; Decline Sit-Ups"
 url: "https://fitness.allwomenstalk.com/exercises-you-can-do-at-the-playground-while-your-kids-play/"
 category: "fitness"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 7 Exercises You Can do at the Playground While Your Kids Play ...
@@ -42,16 +42,16 @@ It’s always a good idea to talk to your doctor before starting a new exercise 
 
 ## Related Posts
 
-- [anger management skills for kids](https://parenting.allwomenstalk.com/ways-to-teach-your-child-anger-management-skills/)
-- [aspirations for your child](https://parenting.allwomenstalk.com/ways-to-help-your-child-achieve-their-future-goals-and-aspirations/)
-- [how's your relationship with your parents](https://teen.allwomenstalk.com/ways-to-improve-your-relationship-with-your-parents/)
-- [grocery store tantrum](https://parenting.allwomenstalk.com/ways-to-avoid-toddler-tantrums-in-the-grocery-store/)
-- [computers games for toddlers](https://parenting.allwomenstalk.com/games-children-used-before-technology-came-along/)
-- [missing grandparents](https://parenting.allwomenstalk.com/ways-to-fill-in-the-gaps-left-by-far-away-or-missing-grandparents/)
-- [wearing activities](https://parenting.allwomenstalk.com/activities-that-your-kids-should-wear-a-helmet-for/)
-- [storytelling style](https://parenting.allwomenstalk.com/storytelling-styles-that-kids-enjoy/)
 - [babysitting kids games](https://teen.allwomenstalk.com/go-to-babysitting-games-to-entertain-the-kids/)
+- [aspirations for your child](https://parenting.allwomenstalk.com/ways-to-help-your-child-achieve-their-future-goals-and-aspirations/)
+- [missing grandparents](https://parenting.allwomenstalk.com/ways-to-fill-in-the-gaps-left-by-far-away-or-missing-grandparents/)
 - [maximising quality time with your child](https://parenting.allwomenstalk.com/tips-to-maximizing-time-with-your-child-as-a-working-mom/)
+- [grocery store tantrum](https://parenting.allwomenstalk.com/ways-to-avoid-toddler-tantrums-in-the-grocery-store/)
+- [storytelling style](https://parenting.allwomenstalk.com/storytelling-styles-that-kids-enjoy/)
+- [computers games for toddlers](https://parenting.allwomenstalk.com/games-children-used-before-technology-came-along/)
+- [wearing activities](https://parenting.allwomenstalk.com/activities-that-your-kids-should-wear-a-helmet-for/)
+- [how's your relationship with your parents](https://teen.allwomenstalk.com/ways-to-improve-your-relationship-with-your-parents/)
+- [anger management skills for kids](https://parenting.allwomenstalk.com/ways-to-teach-your-child-anger-management-skills/)
 - [7 Exercises You Can do Sitting down ...](https://weightloss.allwomenstalk.com/7-exercises-you-can-do-sitting-down/)
 - [8 Games You Can Play with Your Kids ...](https://parenting.allwomenstalk.com/8-games-you-can-play-with-your-kids/)
 
