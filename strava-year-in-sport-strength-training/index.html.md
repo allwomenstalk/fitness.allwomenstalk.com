@@ -3,7 +3,7 @@ title: "Strava Says Strength Training Is Booming and Gen Z Women Are Leading the
 description: "Strength moved into third place on Strava. If you want to try lifting in December, two short sessions are a manageable place to start."
 url: "https://fitness.allwomenstalk.com/strava-year-in-sport-strength-training/"
 category: "fitness"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # Strava Says Strength Training Is Booming and Gen Z Women Are Leading the Uploads

@@ -3,7 +3,7 @@ title: "7 Weird Types of Yoga You Might Not Be Aware of ..."
 description: "Co-Ed Nude Yoga; Doga; Voga; Snowga; Stiletto Yoga"
 url: "https://fitness.allwomenstalk.com/weird-types-of-yoga-you-might-not-be-aware-of/"
 category: "fitness"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 7 Weird Types of Yoga You Might Not Be Aware of ...
@@ -56,16 +56,16 @@ Some of these weird types of yoga might annoy yoga purists. However, they might 
 
 ## Related Posts
 
-- [7 undeniable benefits of kettlebell training](https://fitness.allwomenstalk.com/of-the-most-effective-exercises-to-transform-your-body/)
 - [training for fitness competition](https://fitness.allwomenstalk.com/ways-to-prepare-for-a-fitness-competition/)
-- [walking to get in shape](https://fitness.allwomenstalk.com/ways-to-get-in-shape-by-walking/)
 - [tighten core exercises](https://fitness.allwomenstalk.com/tips-to-tone-and-tighten-your-core/)
-- [yoga open hips](https://fitness.allwomenstalk.com/yoga-poses-to-open-up-your-hips-and-make-you-more-supple/)
-- [when you don't feel like working out](https://fitness.allwomenstalk.com/reasons-to-work-out-even-when-you-dont-feel-like-it/)
 - [rebecca louise 10 minute abs](https://fitness.allwomenstalk.com/xhit-workouts-worth-trying-out/)
-- [healthy activities for teens](https://teen.allwomenstalk.com/healthy-activities-for-teens-trying-to-stay-in-shape/)
-- [treadmill challenges](https://weightloss.allwomenstalk.com/ways-to-challenge-your-body-while-on-the-treadmill/)
+- [yoga open hips](https://fitness.allwomenstalk.com/yoga-poses-to-open-up-your-hips-and-make-you-more-supple/)
 - [7rewards](https://fitness.allwomenstalk.com/rewards-of-exercising-regularly/)
+- [7 undeniable benefits of kettlebell training](https://fitness.allwomenstalk.com/of-the-most-effective-exercises-to-transform-your-body/)
+- [healthy activities for teens](https://teen.allwomenstalk.com/healthy-activities-for-teens-trying-to-stay-in-shape/)
+- [when you don't feel like working out](https://fitness.allwomenstalk.com/reasons-to-work-out-even-when-you-dont-feel-like-it/)
+- [treadmill challenges](https://weightloss.allwomenstalk.com/ways-to-challenge-your-body-while-on-the-treadmill/)
+- [walking to get in shape](https://fitness.allwomenstalk.com/ways-to-get-in-shape-by-walking/)
 - [8 Yoga Styles ...](https://allwomenstalk.com/8-yoga-styles/)
 - [7 Accessories for Doing Yoga ...](https://allwomenstalk.com/7-accessories-for-doing-yoga/)
 
