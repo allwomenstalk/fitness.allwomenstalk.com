@@ -3,7 +3,7 @@ title: "17 Emotions Every First Time Gym-Goer Experiences ..."
 description: "This is Hell; All of These People Are Judging Me; So I Hate All of Them; I Have to Run for Eight Hours to Lose a Pound; All of These Machines Look Stupid"
 url: "https://fitness.allwomenstalk.com/emotions-every-first-time-gym-goer-experiences/"
 category: "fitness"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 17 Emotions Every First Time Gym\-Goer Experiences ...
@@ -108,16 +108,16 @@ I mean, it's still pretty bad, don't get me wrong, but it's not terrible. Mostly
 
 ## Related Posts
 
-- [clockwork lunges](https://fitness.allwomenstalk.com/workout-moves-that-are-a-waste-of-time/)
-- [popsugar 20 minute workout](https://fitness.allwomenstalk.com/the-20-minute-calorie-scorcher-for-beginners/)
-- [hardcore tatoo](https://beauty.allwomenstalk.com/these-tattoos-are-meant-for-hardcore-fitness-fanatics/)
-- [does rocking back and forth burn calories](https://fitness.allwomenstalk.com/these-exercises-will-burn-more-calories-than-you-can-believe/)
-- [does dancing burn more calories than running](https://fitness.allwomenstalk.com/exercises-thatll-burn-more-fat-than-running-would/)
-- [quickly calories](https://fitness.allwomenstalk.com/burn-calories-quickly-with-this-treadmill-interval-workout/)
 - [wiggles exercise](https://fitness.allwomenstalk.com/strengthen-your-core-with-the-wiggle-move/)
 - [brunette gym selfie](https://fitness.allwomenstalk.com/ladies-try-these-tips-to-bump-up-the-burn/)
+- [hardcore tatoo](https://beauty.allwomenstalk.com/these-tattoos-are-meant-for-hardcore-fitness-fanatics/)
 - [pilates addiction](https://fitness.allwomenstalk.com/follow-this-guide-to-become-an-exercise-addict/)
+- [quickly calories](https://fitness.allwomenstalk.com/burn-calories-quickly-with-this-treadmill-interval-workout/)
+- [popsugar 20 minute workout](https://fitness.allwomenstalk.com/the-20-minute-calorie-scorcher-for-beginners/)
+- [clockwork lunges](https://fitness.allwomenstalk.com/workout-moves-that-are-a-waste-of-time/)
 - [home yoga essentials](https://fitness.allwomenstalk.com/these-yoga-essentials-will-get-you-started-in-the-studio/)
+- [does dancing burn more calories than running](https://fitness.allwomenstalk.com/exercises-thatll-burn-more-fat-than-running-would/)
+- [does rocking back and forth burn calories](https://fitness.allwomenstalk.com/these-exercises-will-burn-more-calories-than-you-can-believe/)
 - [7 Reasons to Change Gyms ...](https://allwomenstalk.com/7-reasons-to-change-gyms/)
 - [7 Ways to Motivate Yourself at the Gym ...](https://allwomenstalk.com/7-ways-to-motivate-yourself-at-the-gym/)
 
