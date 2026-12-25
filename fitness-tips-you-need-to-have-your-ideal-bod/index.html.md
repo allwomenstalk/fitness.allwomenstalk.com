@@ -16,7 +16,7 @@ We all want to be able to achieve our ultimate body; the one we feel sexy and co
 
 ![clothing, muscle, supermodel, model, thigh,](https://resize.allw.mn/1028x0/filters:format(webp)/filters:quality(70)/content/u7/ko/c3vfe5xe5939477ba90ad844675138_600x750.jpg)
 
-If motivation is your hang-up, change your exercise routine every 14 days. A University of Florida study discovered that people who modified their workouts twice a month were more likely than to stick to their plans compared to those who changed their regimens whenever they wanted to. Boredom didn’t appear to be a factor; it seems people simply enjoyed the variety more.
+If motivation is your hang-up, change your exercise routine every 14 days. A University of Florida study discovered that people who modified their workouts twice a month were more likely than to stick to their plans compared to those who changed their regimens whenever they wanted to. Boredom didn���t appear to be a factor; it seems people simply enjoyed the variety more.
 
 ## 2. Bring up Your Rear
 
