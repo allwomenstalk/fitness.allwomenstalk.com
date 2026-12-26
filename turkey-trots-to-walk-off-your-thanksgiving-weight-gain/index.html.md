@@ -1,12 +1,12 @@
 ---
-title: "7 Turkey Trots to Walk off Your Thanksgiving Weight Gain ..."
-description: "Dana Point Turkey Trot; Applied Materials Silicon Valley Turkey Trot; Run to Feed the Hungry; Mile High United Way Turkey Trot; A8k"
+title: "7 Turkey Trots to Walk off Your Thanksgiving Weight Gain"
+description: "If you think the only race on thanksgiving is the race to the dinner table, think again."
 url: "https://fitness.allwomenstalk.com/turkey-trots-to-walk-off-your-thanksgiving-weight-gain/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2021-11-16"
 ---
 
-# 7 Turkey Trots to Walk off Your Thanksgiving Weight Gain ...
+# 7 Turkey Trots to Walk off Your Thanksgiving Weight Gain
 
 If you think the only race on thanksgiving is the race to the dinner table, think again. Around the world, majorly in the Unites States, there are countless Thanksgiving Day races. Most of these races range from the 5k to 5 mile or somewhere in between, and the focus in on charity, united friends, family and having a blast. What better way to start your high calorie consumption day than with a race. And if you are like the average person you will consume close to 2600 calories on this day. Yikes! So start your day right burning some calories you will certainly have with your holiday celebration. And the prizes in these races are usually pretty clever ranging from a turkey to a pie. So grab your turkey costume and head to one of these races or find one closer to you! And have a happy and healthy Thanksgiving!
 
@@ -42,18 +42,18 @@ So start your gobble day the right way with a turkey trot near you. This is the 
 
 ## Related Posts
 
-- [zumba steps for beginners](https://fitness.allwomenstalk.com/copy-these-zumba-moves-to-lose-weight/)
-- [losing weight snacks](https://food.allwomenstalk.com/these-weight-loss-snacks-will-keep-the-pounds-off/)
 - [calorie bomb](https://diet.allwomenstalk.com/how-to-detox-from-that-huge-calorie-bomb/)
-- [walk your way to weight loss](https://weightloss.allwomenstalk.com/how-to-walk-your-way-to-weight-loss/)
-- [weight loss rules to follow](https://weightloss.allwomenstalk.com/weight-loss-rules-thatll-keep-you-fit-for-good/)
-- [gif tequila shots](https://food.allwomenstalk.com/can-tequila-actually-help-you-lose-weight/)
-- [how to loose one pound a week](https://weightloss.allwomenstalk.com/the-trick-to-losing-one-pound-every-single-week/)
-- [How to Burn off All of Your Favorite Foods ...](https://fitness.allwomenstalk.com/how-to-burn-off-all-of-your-favorite-foods/)
+- [zumba steps for beginners](https://fitness.allwomenstalk.com/copy-these-zumba-moves-to-lose-weight/)
 - [healthy bulk](https://diet.allwomenstalk.com/this-is-how-to-gain-weight-the-healthy-way/)
+- [walk your way to weight loss](https://weightloss.allwomenstalk.com/how-to-walk-your-way-to-weight-loss/)
+- [losing weight snacks](https://food.allwomenstalk.com/these-weight-loss-snacks-will-keep-the-pounds-off/)
+- [How to Burn off All of Your Favorite Foods](https://fitness.allwomenstalk.com/how-to-burn-off-all-of-your-favorite-foods/)
 - [super fitness weight loss challenge](https://lifestyle.allwomenstalk.com/this-week-challenge-weightloosetips/)
-- [12 Easy Ways to Not Put Weight during Holidays ...](https://allwomenstalk.com/12-easy-ways-not-to-put-weight-during-holidays/)
-- [7 Tips for Losing Weight ...](https://allwomenstalk.com/7-tips-for-losing-weight/)
+- [gif tequila shots](https://food.allwomenstalk.com/can-tequila-actually-help-you-lose-weight/)
+- [weight loss rules to follow](https://weightloss.allwomenstalk.com/weight-loss-rules-thatll-keep-you-fit-for-good/)
+- [how to loose one pound a week](https://weightloss.allwomenstalk.com/the-trick-to-losing-one-pound-every-single-week/)
+- [12 Easy Ways to Not Put Weight during Holidays](https://allwomenstalk.com/12-easy-ways-not-to-put-weight-during-holidays/)
+- [7 Tips for Losing Weight](https://allwomenstalk.com/7-tips-for-losing-weight/)
 
 ## Site Information
 

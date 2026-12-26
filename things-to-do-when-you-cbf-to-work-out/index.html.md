@@ -1,12 +1,12 @@
 ---
-title: "3 Things to do when You CBF to Work out ..."
-description: "Walk the Dog; Ad Break Challenge; Meditation"
+title: "3 Things to do when You CBF to Work out"
+description: "Listen, we’ve all been there. You know that the thing you should be doing is working out, but you just can’t bring yourself to get going!"
 url: "https://fitness.allwomenstalk.com/things-to-do-when-you-cbf-to-work-out/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2019-02-22"
 ---
 
-# 3 Things to do when You CBF to Work out ...
+# 3 Things to do when You CBF to Work out
 
 Listen, we’ve all been there. You know that the thing you should be doing is working out, but you just can’t bring yourself to get going! Motivation and inspiration isn’t always easy to come by, which can make exercise a real chore and struggle. However, not being motivated to go to the gym doesn’t mean you can’t be a little bit active! Here are three **things to do when you can’t be f***ed to work out**.
 
@@ -24,18 +24,18 @@ Why not work on your mind if you can’t be motivated to work on your body? Find
 
 ## Related Posts
 
-- [Use It or Lose It](https://allwomenstalk.com/use-it-or-lose-it/)
+- [need the gym](https://fitness.allwomenstalk.com/reasons-why-you-dont-need-the-gym-to-keep-fit/)
+- [good body girls](https://fitness.allwomenstalk.com/fitness-inspo-for-girls-who-are-feeling-demotivated/)
 - [guys at gym](https://fitness.allwomenstalk.com/hot-guys-who-will-make-you-want-to-hit-the-gym/)
 - [selecting a fitness facility test](https://allwomenstalk.com/things-to-consider-selecting-fitness-facility/)
 - [do headbands keep sweat out of eyes](https://lifestyle.allwomenstalk.com/best-headbands-to-workout-for-serious-sweating/)
-- [good body girls](https://fitness.allwomenstalk.com/fitness-inspo-for-girls-who-are-feeling-demotivated/)
 - [how to create a fitness brand](https://allwomenstalk.com/how-to-start-a-fitness-brand/)
-- [Workin on My Fitness ...](https://allwomenstalk.com/workin-on-my-fitness/)
-- [need the gym](https://fitness.allwomenstalk.com/reasons-why-you-dont-need-the-gym-to-keep-fit/)
-- [20 Great Fitness Quotes to Help Motivate Your Work...](https://health.allwomenstalk.com/great-fitness-quotes-to-help-motivate-your-work-out/)
+- [Use It or Lose It](https://allwomenstalk.com/use-it-or-lose-it/)
 - [Run Stairs to Build Strength and Endurance](https://allwomenstalk.com/run-stairs-to-build-strength-and-endurance/)
-- [7 Reasons to Skip a Work-out ...](https://allwomenstalk.com/7-reasons-to-skip-a-work-out/)
-- [7 Reasons to Update Your Work-out ...](https://allwomenstalk.com/7-reasons-to-update-your-work-out/)
+- [Workin on My Fitness](https://allwomenstalk.com/workin-on-my-fitness/)
+- [20 Great Fitness Quotes to Help Motivate Your Work out](https://health.allwomenstalk.com/great-fitness-quotes-to-help-motivate-your-work-out/)
+- [7 Reasons to Skip a Work-out](https://allwomenstalk.com/7-reasons-to-skip-a-work-out/)
+- [7 Reasons to Update Your Work-out](https://allwomenstalk.com/7-reasons-to-update-your-work-out/)
 
 ## Site Information
 

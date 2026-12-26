@@ -1,12 +1,12 @@
 ---
-title: "7 Best Exercises to Banish Those Bingo Wings ..."
-description: "Triceps Dip; Dumbbell Extension; Half Press-Ups; Triceps Extension; Bicep Curl"
+title: "7 Best Exercises to Banish Those Bingo Wings"
+description: "Now that the summer is slowly creeping upon us, you may be thinking about specific areas you would like to tone up and there are some great exercises to…"
 url: "https://fitness.allwomenstalk.com/best-exercises-to-banish-those-bingo-wings/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Best Exercises to Banish Those Bingo Wings ...
+# 7 Best Exercises to Banish Those Bingo Wings
 
 Now that the summer is slowly creeping upon us, you may be thinking about specific areas you would like to tone up and there are some great exercises to banish those bingo wings and give you arms Michelle Obama would be proud of. For those of you who haven't heard of this term, 'bingo wings' basically refers to the flesh on the upper arms. The term was coined here in Britain and refers to women who would extend their less than toned arms when they won a game of Bingo. I know, it's a bit cruel but it's something that's stuck here in the UK.
 
@@ -46,16 +46,16 @@ These are just a few exercises I love to do to tone up my arms. What are your fa
 
 - [how to push yourself to workout](https://fitness.allwomenstalk.com/reasons-to-push-yourself-in-your-workout/)
 - [what to workout on saturday](https://fitness.allwomenstalk.com/fitness-tips-for-great-weekend-workouts/)
-- [yoga typea](https://fitness.allwomenstalk.com/weird-types-of-yoga-you-might-not-be-aware-of/)
-- [when you don't feel like working out](https://fitness.allwomenstalk.com/reasons-to-work-out-even-when-you-dont-feel-like-it/)
-- [7rewards](https://fitness.allwomenstalk.com/rewards-of-exercising-regularly/)
-- [assisted quad stretch](https://fitness.allwomenstalk.com/at-home-exercises-for-a-killer-body/)
-- [tighten core exercises](https://fitness.allwomenstalk.com/tips-to-tone-and-tighten-your-core/)
-- [cheap womens gym wear](https://fitness.allwomenstalk.com/inexpensive-places-to-buy-workout-clothes/)
-- [training for fitness competition](https://fitness.allwomenstalk.com/ways-to-prepare-for-a-fitness-competition/)
 - [exercises that burn most calories](https://fitness.allwomenstalk.com/fun-workouts-that-burn-the-most-calories/)
-- [10 Effective Exercises to Try ...](https://fitene.com/10-effective-exercises-to-try/)
-- [7 Top Most Effective Exercises ...](https://allwomenstalk.com/top-7-most-effective-exercises/)
+- [cheap womens gym wear](https://fitness.allwomenstalk.com/inexpensive-places-to-buy-workout-clothes/)
+- [assisted quad stretch](https://fitness.allwomenstalk.com/at-home-exercises-for-a-killer-body/)
+- [yoga typea](https://fitness.allwomenstalk.com/weird-types-of-yoga-you-might-not-be-aware-of/)
+- [training for fitness competition](https://fitness.allwomenstalk.com/ways-to-prepare-for-a-fitness-competition/)
+- [tighten core exercises](https://fitness.allwomenstalk.com/tips-to-tone-and-tighten-your-core/)
+- [7rewards](https://fitness.allwomenstalk.com/rewards-of-exercising-regularly/)
+- [when you don't feel like working out](https://fitness.allwomenstalk.com/reasons-to-work-out-even-when-you-dont-feel-like-it/)
+- [10 Effective Exercises to Try](https://fitene.com/10-effective-exercises-to-try/)
+- [7 Top Most Effective Exercises](https://allwomenstalk.com/top-7-most-effective-exercises/)
 
 ## Site Information
 

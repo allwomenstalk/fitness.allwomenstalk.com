@@ -1,12 +1,12 @@
 ---
-title: "You Will Not Believe What These 8 Athletes Have Done ..."
-description: "Lance Armstrong; Mike Tyson; Diego Maradona; Tonya Harding; Luis Suarez"
+title: "You Will Not Believe What These 8 Athletes Have Done"
+description: "Many tough battles are waged in the world of sports each day, and sometimes it's the most famous athletes that fail to play fair."
 url: "https://fitness.allwomenstalk.com/you-will-not-believe-what-these-athletes-have-done/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2022-07-30"
 ---
 
-# You Will Not Believe What These 8 Athletes Have Done ...
+# You Will Not Believe What These 8 Athletes Have Done
 
 Many tough battles are waged in the world of sports each day, and sometimes it's the most famous athletes that fail to play fair. You'll definitely be surprised to see just how much some sporting legends and athletes have managed to get away with over the years.
 
@@ -67,18 +67,18 @@ Sources:
 
 ## Related Posts
 
-- [tim burton personality type](https://movies.allwomenstalk.com/of-tim-burtons-greatest-characters/)
-- [best shows to learn history](https://movies.allwomenstalk.com/history-buffs-will-love-these-tv-series/)
-- [funny logos](https://funny.allwomenstalk.com/funniest-logo-design-fails-ever-who-designed-these/)
-- [harry potter book eight](https://books.allwomenstalk.com/things-we-now-know-about-harry-potter-and-the-cursed-child/)
-- [periods pain image](https://funny.allwomenstalk.com/cartoons-that-portray-what-our-periods-are-really-like/)
-- [kcd elements](https://lifestyle.allwomenstalk.com/get-your-science-on-with-these-sweet-sketches/)
-- [jk rowling twotter](https://apps.allwomenstalk.com/times-j-k-rowling-owned-twitter/)
-- [romance disney movies](https://love.allwomenstalk.com/shock-here-are-the-lies-that-disney-told-us-about-romance/)
 - [the finder cancelled](https://movies.allwomenstalk.com/cancelled-tv-shows-that-should-definitely-come-back/)
+- [best shows to learn history](https://movies.allwomenstalk.com/history-buffs-will-love-these-tv-series/)
+- [tim burton personality type](https://movies.allwomenstalk.com/of-tim-burtons-greatest-characters/)
+- [jk rowling twotter](https://apps.allwomenstalk.com/times-j-k-rowling-owned-twitter/)
 - [best black and white romantic movies](https://movies.allwomenstalk.com/epic-black-and-white-romances/)
-- [8 Enduring Celebrity Myths ...](https://celebs.allwomenstalk.com/enduring-celebrity-myths/)
-- [8 Surprisingly Good Books by Celebrities ...](https://celebs.allwomenstalk.com/surprisingly-good-books-by-celebrities/)
+- [funny logos](https://funny.allwomenstalk.com/funniest-logo-design-fails-ever-who-designed-these/)
+- [romance disney movies](https://love.allwomenstalk.com/shock-here-are-the-lies-that-disney-told-us-about-romance/)
+- [periods pain image](https://funny.allwomenstalk.com/cartoons-that-portray-what-our-periods-are-really-like/)
+- [harry potter book eight](https://books.allwomenstalk.com/things-we-now-know-about-harry-potter-and-the-cursed-child/)
+- [kcd elements](https://lifestyle.allwomenstalk.com/get-your-science-on-with-these-sweet-sketches/)
+- [8 Enduring Celebrity Myths](https://celebs.allwomenstalk.com/enduring-celebrity-myths/)
+- [8 Surprisingly Good Books by Celebrities](https://celebs.allwomenstalk.com/surprisingly-good-books-by-celebrities/)
 
 ## Site Information
 

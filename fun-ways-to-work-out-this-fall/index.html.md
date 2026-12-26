@@ -1,12 +1,12 @@
 ---
-title: "Fun Workouts for Girls Who Want to Get in Shape This Fall ..."
-description: "Ride Your Bike; Run; Yard Work; Walk Your Dog; Basketball"
+title: "Fun Workouts for Girls Who Want to Get in Shape This Fall"
+description: "Now that we're almost done with the searing heat and wretched humidity of summer, we can start exercising without the sting of sweat in our eyes."
 url: "https://fitness.allwomenstalk.com/fun-ways-to-work-out-this-fall/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2017-10-25"
 ---
 
-# Fun Workouts for Girls Who Want to Get in Shape This Fall ...
+# Fun Workouts for Girls Who Want to Get in Shape This Fall
 
 Now that we're almost done with the searing heat and wretched humidity of summer, we can start exercising without the sting of sweat in our eyes. Finally! It's cool enough to do all the things you've wanted to do, but not while it's so you-meltingly hot out. Here are some fab ways to work out this fall, outside, in air you can actually breathe.
 
@@ -100,18 +100,18 @@ Yes, cheer is very, very athletic!
 
 ## Related Posts
 
-- [tiptophealth](https://fitness.allwomenstalk.com/super-stretches-you-should-start-the-day-with/)
-- [how to smell good after sweating at school](https://beauty.allwomenstalk.com/how-to-freshen-up-after-gym-class/)
-- [best exercises for saddlebags](https://fitness.allwomenstalk.com/exercises-to-get-rid-of-saddlebags/)
-- [yoga for tight hips and hamstrings](https://fitness.allwomenstalk.com/yoga-poses-to-loosen-tight-hips-and-hamstrings/)
-- [what to wear for gym class](https://fitness.allwomenstalk.com/how-you-can-actually-get-fit-during-your-pe-class/)
 - [victoria secret model legs](https://fitness.allwomenstalk.com/workouts-that-victoria-secret-models-swear-by/)
-- [working out after binge eating](https://fitness.allwomenstalk.com/this-is-why-you-shouldnt-binge-exercise/)
+- [yoga for tight hips and hamstrings](https://fitness.allwomenstalk.com/yoga-poses-to-loosen-tight-hips-and-hamstrings/)
 - [basic exercise moves](https://fitness.allwomenstalk.com/basic-moves-every-fitness-beginner-should-learn/)
 - [what should i sculpt](https://fitness.allwomenstalk.com/thigh-sculpting-exercises-you-should-add-to-your-routine/)
 - [self-massage techniques for legs](https://fitness.allwomenstalk.com/self-massage-techniques-to-feel-better-after-a-workout/)
-- [8 Best Workouts for Women in Their 20's ...](https://allwomenstalk.com/8-best-workouts-for-women-in-their-20s/)
-- [7 Quick Exercises to Get You in Shape ...](https://weightloss.allwomenstalk.com/quick-exercises-to-get-you-in-shape/)
+- [working out after binge eating](https://fitness.allwomenstalk.com/this-is-why-you-shouldnt-binge-exercise/)
+- [what to wear for gym class](https://fitness.allwomenstalk.com/how-you-can-actually-get-fit-during-your-pe-class/)
+- [tiptophealth](https://fitness.allwomenstalk.com/super-stretches-you-should-start-the-day-with/)
+- [how to smell good after sweating at school](https://beauty.allwomenstalk.com/how-to-freshen-up-after-gym-class/)
+- [best exercises for saddlebags](https://fitness.allwomenstalk.com/exercises-to-get-rid-of-saddlebags/)
+- [8 Best Workouts for Women in Their 20's](https://allwomenstalk.com/8-best-workouts-for-women-in-their-20s/)
+- [7 Quick Exercises to Get You in Shape](https://weightloss.allwomenstalk.com/quick-exercises-to-get-you-in-shape/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Multitask While You're Doing Squats ..."
-description: "Brush Your Teeth; On the Phone; Waiting for the Train; Doing Bills; Online Shopping"
+title: "7 Ways to Multitask While You're Doing Squats"
+description: "Want to multitask while you’re doing squats?"
 url: "https://fitness.allwomenstalk.com/ways-to-multitask-while-youre-doing-squats/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways to Multitask While You're Doing Squats ...
+# 7 Ways to Multitask While You're Doing Squats
 
 Want to multitask while you’re doing squats? Squats are one of the most effective exercises in working the lower body, so you wouldn’t want to miss doing them, right? Sometimes, with limited time and busy schedules, this may be the first exercise that is forgotten - but not any longer! I have some solutions for those of you with limited time. Here are several ways that you can multitask while you’re doing squats:
 
@@ -42,18 +42,18 @@ Now that you have some great ways to multitask while squatting, get going in per
 
 ## Related Posts
 
-- [gryotonic](https://fitness.allwomenstalk.com/reasons-the-gyrotonic-method-is-a-wonderful-way-to-get-in-shape/)
 - [memorable milestones in your fitness journey](https://fitness.allwomenstalk.com/fabulous-fitness-milestones-to-mark-your-journey/)
 - [game changing fitness hacks](https://fitness.allwomenstalk.com/tips-on-how-to-gain-muscle/)
 - [six pack feet](https://fitness.allwomenstalk.com/ways-to-work-out-your-abs-while-standing/)
-- [allintitle:ways fitness](https://fitness.allwomenstalk.com/ways-to-find-love-and-passion-for-fitness/)
-- [side bra fat exercises](https://fitness.allwomenstalk.com/simple-exercises-to-eliminate-pesky-bra-fat/)
-- [awesomecouple](https://fitness.allwomenstalk.com/awesome-couple-sports-to-stay-healthy/)
 - [inspirational tank tops](https://fitness.allwomenstalk.com/inspirational-workout-tanks-to-get-you-motivated/)
 - [how to have thigh gap](https://fitness.allwomenstalk.com/exercises-for-a-lean-thigh-gap/)
 - [getting in better shape](https://fitness.allwomenstalk.com/amazing-things-that-happen-when-you-get-in-shape/)
-- [7 Exercises You Can do Sitting down ...](https://weightloss.allwomenstalk.com/7-exercises-you-can-do-sitting-down/)
-- [7 Ways to Spice up Your Workout ...](https://health.allwomenstalk.com/7-ways-to-spice-up-your-workout/)
+- [awesomecouple](https://fitness.allwomenstalk.com/awesome-couple-sports-to-stay-healthy/)
+- [allintitle:ways fitness](https://fitness.allwomenstalk.com/ways-to-find-love-and-passion-for-fitness/)
+- [gryotonic](https://fitness.allwomenstalk.com/reasons-the-gyrotonic-method-is-a-wonderful-way-to-get-in-shape/)
+- [side bra fat exercises](https://fitness.allwomenstalk.com/simple-exercises-to-eliminate-pesky-bra-fat/)
+- [7 Exercises You Can do Sitting down](https://weightloss.allwomenstalk.com/7-exercises-you-can-do-sitting-down/)
+- [7 Ways to Spice up Your Workout](https://health.allwomenstalk.com/7-ways-to-spice-up-your-workout/)
 
 ## Site Information
 

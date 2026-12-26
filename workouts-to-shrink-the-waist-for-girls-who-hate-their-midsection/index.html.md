@@ -1,12 +1,12 @@
 ---
-title: "7 Core-Focused Workouts for People Building Midsection Strength ..."
-description: "Swinging Plank; Plank Leg Lift; Pike and Dip; JackKnifes; Dancing Plank"
+title: "7 Core-Focused Workouts for People Building Midsection Strength"
+description: "If you are tired of hiding your midsection with high-waisted pants and not feeling your best, it is time to take action to combat this."
 url: "https://fitness.allwomenstalk.com/workouts-to-shrink-the-waist-for-girls-who-hate-their-midsection/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2022-11-30"
 ---
 
-# 7 Core\-Focused Workouts for People Building Midsection Strength ...
+# 7 Core\-Focused Workouts for People Building Midsection Strength
 
 If you are tired of hiding your midsection with high-waisted pants and not feeling your best, it is time to take action to combat this. You may have tried bettering your diet and exercise with little results but relax. As your trainer I have exercises that are certain to shrink your waistline. So stop hiding your waist, feeling uncomfortable and dreading what you will wear next and take action with these moves starting today!
 
@@ -42,18 +42,18 @@ With all the great ideas to help you slim down your midsection, be sure you eat 
 
 ## Related Posts
 
-- [arielle loewen age](https://fitness.allwomenstalk.com/real-cross-fit-enthusiasts-you-should-be-amazed-by/)
-- [is inshape open on thanksgiving](https://weightloss.allwomenstalk.com/top-exercises-to-whip-you-back-in-shape-for-girls-who-put-on-weight-after-thanksgiving/)
-- [Girl's Guide to a Perkier Butt and Tighter Thighs ...](https://fitness.allwomenstalk.com/girls-guide-to-a-perkier-butt-and-tighter-thighs-just-from-running/)
-- [standing on head benefits](https://fitness.allwomenstalk.com/you-wont-believe-the-awesome-benefits-of-doing-a-headstand-everyday/)
-- [how to not embarrass yourself at the gym](https://fitness.allwomenstalk.com/awesome-tips-to-stop-your-gym-embarrassment-for-girls-wanting-to-get-fit/)
-- [fat blasting workouts](https://fitness.allwomenstalk.com/sensational-fat-blasting-workouts-straight-from-boot-camp/)
 - [are ballerinas healthy](https://fitness.allwomenstalk.com/top-tips-from-professional-ballerinas-for-staying-in-shape/)
+- [fat blasting workouts](https://fitness.allwomenstalk.com/sensational-fat-blasting-workouts-straight-from-boot-camp/)
+- [Girl's Guide to a Perkier Butt and Tighter Thighs Just from Running](https://fitness.allwomenstalk.com/girls-guide-to-a-perkier-butt-and-tighter-thighs-just-from-running/)
+- [standing on head benefits](https://fitness.allwomenstalk.com/you-wont-believe-the-awesome-benefits-of-doing-a-headstand-everyday/)
+- [is inshape open on thanksgiving](https://weightloss.allwomenstalk.com/top-exercises-to-whip-you-back-in-shape-for-girls-who-put-on-weight-after-thanksgiving/)
 - [bails workout](https://fitness.allwomenstalk.com/ask-yourself-these-questions-before-you-bail-on-a-workout/)
+- [arielle loewen age](https://fitness.allwomenstalk.com/real-cross-fit-enthusiasts-you-should-be-amazed-by/)
 - [busy girl workouts](https://fitness.allwomenstalk.com/workouts-you-can-do-in-minute-for-super-busy-girls/)
 - [gym fails videos](https://funny.allwomenstalk.com/hilarious-gym-fails-we-all-cant-help-but-laugh-at-and-maybe-relate-to/)
-- [7 Exercises Targeted at That Terrible Tummy ...](https://weightloss.allwomenstalk.com/7-exercises-targeted-at-that-terrible-tummy/)
-- [Top 10 Exercises for a Slim Waist ...](https://weightloss.allwomenstalk.com/top-exercises-for-a-slim-waist/)
+- [how to not embarrass yourself at the gym](https://fitness.allwomenstalk.com/awesome-tips-to-stop-your-gym-embarrassment-for-girls-wanting-to-get-fit/)
+- [7 Exercises Targeted at That Terrible Tummy](https://weightloss.allwomenstalk.com/7-exercises-targeted-at-that-terrible-tummy/)
+- [Top 10 Exercises for a Slim Waist](https://weightloss.allwomenstalk.com/top-exercises-for-a-slim-waist/)
 
 ## Site Information
 

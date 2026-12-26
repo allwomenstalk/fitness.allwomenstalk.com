@@ -1,12 +1,12 @@
 ---
-title: "What to do when You Hate Exercise but Want to Be Fit ..."
-description: "Don't Call It Exercise; Don't Compare Yourself; Slow and Steady Wins the Race; Get an Accountability Partner; Attempt Something Different"
+title: "What to do when You Hate Exercise but Want to Be Fit"
+description: "Are you wondering what to do when you hate exercise? You certainly aren't alone."
 url: "https://fitness.allwomenstalk.com/what-to-do-when-you-hate-exercise/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2022-07-31"
 ---
 
-# What to do when You Hate Exercise but Want to Be Fit ...
+# What to do when You Hate Exercise but Want to Be Fit
 
 Are you wondering **what to do when you hate exercise?** You certainly aren't alone.
 
@@ -91,17 +91,17 @@ Sources
 ## Related Posts
 
 - [working out feels like a chore](https://apps.allwomenstalk.com/fitness-apps-that-make-working-out-easier/)
-- [working out girls](https://fitness.allwomenstalk.com/ways-to-make-morning-workouts-easier/)
-- [health fitness products](https://fitness.allwomenstalk.com/fitness-products-that-inspire-healthy-habits/)
-- [advice for beginners at the gym](https://fitness.allwomenstalk.com/practical-gym-tips-for-beginners/)
-- [unique pilates](https://fitness.allwomenstalk.com/pilates-exercises-without-a-reformer/)
-- [energizing workout](https://fitness.allwomenstalk.com/morning-workouts-to-energize-your-day/)
 - [gym girls](https://fitness.allwomenstalk.com/science-behind-fitness/)
-- [skips shoes](https://fitness.allwomenstalk.com/times-its-ok-to-skip-your-workout/)
 - [fitness myths debunked](https://fitness.allwomenstalk.com/most-common-fitness-myths-debunked/)
+- [working out girls](https://fitness.allwomenstalk.com/ways-to-make-morning-workouts-easier/)
+- [advice for beginners at the gym](https://fitness.allwomenstalk.com/practical-gym-tips-for-beginners/)
+- [skips shoes](https://fitness.allwomenstalk.com/times-its-ok-to-skip-your-workout/)
 - [jobs for two days a week](https://fitness.allwomenstalk.com/ways-to-get-paid-to-work-out/)
-- [Practical Reasons to Skip the Gym and Find Another...](https://fitness.allwomenstalk.com/great-reasons-to-skip-the-gym-and-find-alternatives/)
-- [Exercise Today! Even if You Don't Want to ...](https://fitness.allwomenstalk.com/reasons-to-exercise-today-even-if-you-dont-want-to/)
+- [energizing workout](https://fitness.allwomenstalk.com/morning-workouts-to-energize-your-day/)
+- [unique pilates](https://fitness.allwomenstalk.com/pilates-exercises-without-a-reformer/)
+- [health fitness products](https://fitness.allwomenstalk.com/fitness-products-that-inspire-healthy-habits/)
+- [Practical Reasons to Skip the Gym and Find Another Way to Exercise](https://fitness.allwomenstalk.com/great-reasons-to-skip-the-gym-and-find-alternatives/)
+- [Exercise Today! Even if You Don't Want to](https://fitness.allwomenstalk.com/reasons-to-exercise-today-even-if-you-dont-want-to/)
 
 ## Site Information
 

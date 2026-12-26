@@ -1,12 +1,12 @@
 ---
-title: "Mood BoostingWorkouts for Girls Dealing with a Breakup ..."
-description: "Yoga; Pilates; High Intensity Workout; Box It out; Bootcamp"
+title: "Mood BoostingWorkouts for Girls Dealing with a Breakup"
+description: "Going through a break up can be super hard because all of a sudden you have loads of free time to think, cry and have break downs."
 url: "https://fitness.allwomenstalk.com/mood-boostingworkouts-for-girls-dealing-with-a-breakup/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2023-08-22"
 ---
 
-# Mood BoostingWorkouts for Girls Dealing with a Breakup ...
+# Mood BoostingWorkouts for Girls Dealing with a Breakup
 
 Going through a break up can be super hard because all of a sudden you have loads of free time to think, cry and have break downs. Some days you may just feel so darn depressed, as if you are not even the same person you were before. Then you have a meltdown again! That's when calories, the unhealthy kind, become your best friend. We all know this is not a good way to treat your waistline. Yikes! Before you throw in the towel and let yourself go, let me share with you those exercises that have helped me in my past breakups. They can seriously be your savior! Just think the same way and get moving.
 
@@ -42,18 +42,18 @@ So, say see you later to any breakup stress because exercise can seriously help 
 
 ## Related Posts
 
-- [ways to win back your ex](https://love.allwomenstalk.com/ways-to-win-back-your-ex/)
-- [how to survive being cheated on](https://love.allwomenstalk.com/tips-for-dealing-with-being-cheated-on/)
-- [How to Get over a FuckBoy ...](https://love.allwomenstalk.com/how-to-get-over-a-fuck-boy/)
-- [how to recover breakup](https://love.allwomenstalk.com/how-to-recover-from-a-breakup/)
-- [how to be single quotes](https://love.allwomenstalk.com/ways-to-overcome-a-break-up/)
-- [disadvantages of going back to your ex](https://love.allwomenstalk.com/the-ultimate-pros-and-cons-of-getting-back-with-your-ex/)
-- [dating a broken girl](https://love.allwomenstalk.com/ways-a-broken-girl-loves-differently/)
-- [different types of breakups](https://love.allwomenstalk.com/types-of-breakups-you-may-experience-in-your-life/)
 - [how to make him miss me after breakup](https://love.allwomenstalk.com/how-to-make-him-chase-you-after-a-breakup/)
+- [different types of breakups](https://love.allwomenstalk.com/types-of-breakups-you-may-experience-in-your-life/)
+- [dating a broken girl](https://love.allwomenstalk.com/ways-a-broken-girl-loves-differently/)
+- [disadvantages of going back to your ex](https://love.allwomenstalk.com/the-ultimate-pros-and-cons-of-getting-back-with-your-ex/)
+- [how to be single quotes](https://love.allwomenstalk.com/ways-to-overcome-a-break-up/)
+- [how to recover breakup](https://love.allwomenstalk.com/how-to-recover-from-a-breakup/)
+- [How to Get over a FuckBoy](https://love.allwomenstalk.com/how-to-get-over-a-fuck-boy/)
+- [how to survive being cheated on](https://love.allwomenstalk.com/tips-for-dealing-with-being-cheated-on/)
+- [ways to win back your ex](https://love.allwomenstalk.com/ways-to-win-back-your-ex/)
 - [devastated after breakup](https://love.allwomenstalk.com/ways-to-avoid-depression-after-a-breakup/)
-- [How to Pick Yourself up after a Breakup and Feel l...](https://love.allwomenstalk.com/how-to-pick-yourself-up-after-a-breakup-and-feel-like-a-new-improved-woman/)
-- [Here's How to Feel Whole Again after a Breakup ...](https://love.allwomenstalk.com/heres-how-to-feel-whole-again-after-a-breakup/)
+- [How to Pick Yourself up after a Breakup and Feel like a New Improved Woman](https://love.allwomenstalk.com/how-to-pick-yourself-up-after-a-breakup-and-feel-like-a-new-improved-woman/)
+- [Here's How to Feel Whole Again after a Breakup](https://love.allwomenstalk.com/heres-how-to-feel-whole-again-after-a-breakup/)
 
 ## Site Information
 

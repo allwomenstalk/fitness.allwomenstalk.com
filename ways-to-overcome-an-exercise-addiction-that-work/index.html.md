@@ -1,12 +1,12 @@
 ---
-title: "9 Ways to Overcome an Exercise Addiction That Work ..."
-description: "Reduce It by Half; Remind Yourself of the Why; Keep a Timer; Try a New Form; Find a Hobby"
+title: "9 Ways to Overcome an Exercise Addiction That Work"
+description: "There are some easy ways to overcome exercise addiction if you’re a victim."
 url: "https://fitness.allwomenstalk.com/ways-to-overcome-an-exercise-addiction-that-work/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2013-12-13"
 ---
 
-# 9 Ways to Overcome an Exercise Addiction That Work ...
+# 9 Ways to Overcome an Exercise Addiction That Work
 
 There are some easy ways to overcome exercise addiction if you’re a victim. As difficult as it is for some people to enjoy exercise, it’s also just as difficult for someone who’s addicted to exercise to stop. Coming from exerience with this issue, I have some hopeful news for you. After being addicted for 10 years to exercise after formally never exercising at all, I promise you that balance is possible. Try some of my personal favorite ways to overcome an exercise addiction that have worked wonders for me. Before, my life was ruled by the gym, multiple times per day, or for extended periods of time. I’m so happy to say that isn’t me anymore and now, I”m able to enjoy exercise in moderation, and still stay very fit and healthy. I hope these tips might help some of you, and save you from some serious physical and mental stress too.
 
@@ -53,15 +53,15 @@ I hope if you have an addiction to exercise you realize that you’re only doing
 - [pilates or gym for toning](https://fitness.allwomenstalk.com/crucial-ways-pilates-tones-you-better-than-weights-do/)
 - [family guy great way to stay in shape](https://fitness.allwomenstalk.com/ways-to-stay-in-shape-while-studying-abroad/)
 - [fun ways to get fit](https://fitness.allwomenstalk.com/unusual-ways-to-get-fit-in/)
-- [get ready for work](https://fitness.allwomenstalk.com/things-to-remember-if-you-have-to-get-ready-at-the-gym/)
-- [good excersises](https://fitness.allwomenstalk.com/fab-ab-tips-so-you-can-achieve-a-flat-stomach/)
 - [cool exercise gear](https://fitness.allwomenstalk.com/cool-fitness-gear-i-love-to-workout-in/)
-- [oblivion pre workout](https://fitness.allwomenstalk.com/fat-burning-exercises-to-blast-those-bulges-into-oblivion/)
-- [how to make your man obsessed with you](https://fitness.allwomenstalk.com/things-you-can-do-if-your-boyfriend-is-obsessed-with-working-out/)
 - [fitness tips for women](https://fitness.allwomenstalk.com/excellent-exercise-tips-for-women-in-their-20s/)
 - [balancing yoga sequence](https://health.allwomenstalk.com/yoga-poses-for-balance-that-youve-got-to-try/)
-- [9 Techniques to Make Yourself Exercise ...](https://weightloss.allwomenstalk.com/9-techniques-to-make-yourself-exercise/)
-- [9 Quick Exercises to Lose Weight ...](https://fitene.com/quick-exercises-to-lose-weight/)
+- [how to make your man obsessed with you](https://fitness.allwomenstalk.com/things-you-can-do-if-your-boyfriend-is-obsessed-with-working-out/)
+- [oblivion pre workout](https://fitness.allwomenstalk.com/fat-burning-exercises-to-blast-those-bulges-into-oblivion/)
+- [get ready for work](https://fitness.allwomenstalk.com/things-to-remember-if-you-have-to-get-ready-at-the-gym/)
+- [good excersises](https://fitness.allwomenstalk.com/fab-ab-tips-so-you-can-achieve-a-flat-stomach/)
+- [9 Techniques to Make Yourself Exercise](https://weightloss.allwomenstalk.com/9-techniques-to-make-yourself-exercise/)
+- [9 Quick Exercises to Lose Weight](https://fitene.com/quick-exercises-to-lose-weight/)
 
 ## Site Information
 

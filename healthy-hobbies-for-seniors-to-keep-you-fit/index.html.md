@@ -1,12 +1,12 @@
 ---
-title: "7 Healthy Hobbies for Seniors to Keep You Fit ..."
-description: "Gardening; Bowls; Tai Chi; Swimming; Bird Watching"
+title: "7 Healthy Hobbies for Seniors to Keep You Fit"
+description: "You might be a more mature woman but looking after yourself remains important and there are some fun and healthy hobbies for seniors that will keep you…"
 url: "https://fitness.allwomenstalk.com/healthy-hobbies-for-seniors-to-keep-you-fit/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2024-11-06"
 ---
 
-# 7 Healthy Hobbies for Seniors to Keep You Fit ...
+# 7 Healthy Hobbies for Seniors to Keep You Fit
 
 You might be a more mature woman but looking after yourself remains important and there are some fun and healthy hobbies for seniors that will keep you fit and entertained. Some healthy hobbies for seniors will also keep you sociable and engaged – an important factor in living life to its fullest whatever your age. (And younger readers – you might find these ideas useful for a bored parent!)
 
@@ -42,18 +42,18 @@ I’ve picked out healthy hobbies for seniors that do not take much long term co
 
 ## Related Posts
 
-- [jackie warner workout](https://fitness.allwomenstalk.com/tips-from-fitness-gurus-to-start-following-today/)
-- [thinner thigh exercise](https://fitness.allwomenstalk.com/minutes-to-thinner-thighs/)
-- [jennifer aniston fit](https://fitness.allwomenstalk.com/fitness-tips-from-jennifer-aniston/)
+- [yoga stretches at your desk](https://fitness.allwomenstalk.com/simple-yoga-stretches-to-perform-at-your-desk/)
+- [get in shape by walking](https://fitness.allwomenstalk.com/of-the-best-ways-to-get-in-shape-walking/)
+- [gym post captions](https://fitness.allwomenstalk.com/surprising-benefits-of-post-workout-selfies/)
+- [how to get rid of cankles naturally](https://fitness.allwomenstalk.com/awesome-activities-for-slimming-your-cankles/)
 - [fitness tips](https://fitness.allwomenstalk.com/global-fitness-tips-that-work/)
 - [fitness inspiration](https://fitness.allwomenstalk.com/ways-to-get-inspired-to-be-fit-right-now/)
-- [yoga stretches at your desk](https://fitness.allwomenstalk.com/simple-yoga-stretches-to-perform-at-your-desk/)
-- [gym post captions](https://fitness.allwomenstalk.com/surprising-benefits-of-post-workout-selfies/)
-- [what type of yoga is most commonly practiced in am...](https://fitness.allwomenstalk.com/classic-styles-of-yoga-to-try/)
-- [get in shape by walking](https://fitness.allwomenstalk.com/of-the-best-ways-to-get-in-shape-walking/)
-- [how to get rid of cankles naturally](https://fitness.allwomenstalk.com/awesome-activities-for-slimming-your-cankles/)
-- [7 Fun Ways a Busy Mom Can Exercise ...](https://parenting.allwomenstalk.com/7-fun-ways-a-busy-mom-can-exercise/)
-- [7 Ways to Exercise with Your Kids ...](https://allwomenstalk.com/7-ways-to-exercise-with-your-kids/)
+- [jackie warner workout](https://fitness.allwomenstalk.com/tips-from-fitness-gurus-to-start-following-today/)
+- [jennifer aniston fit](https://fitness.allwomenstalk.com/fitness-tips-from-jennifer-aniston/)
+- [what type of yoga is most commonly practiced in america](https://fitness.allwomenstalk.com/classic-styles-of-yoga-to-try/)
+- [thinner thigh exercise](https://fitness.allwomenstalk.com/minutes-to-thinner-thighs/)
+- [7 Fun Ways a Busy Mom Can Exercise](https://parenting.allwomenstalk.com/7-fun-ways-a-busy-mom-can-exercise/)
+- [7 Ways to Exercise with Your Kids](https://allwomenstalk.com/7-ways-to-exercise-with-your-kids/)
 
 ## Site Information
 

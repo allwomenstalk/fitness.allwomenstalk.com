@@ -1,12 +1,12 @@
 ---
-title: "This is Why Gabby Douglas is My Fitness and Fashion Hero ..."
-description: "Balance Beam; Behind the TIME Cover; That Smile!; Upside down; Clarity"
+title: "This is Why Gabby Douglas is My Fitness and Fashion Hero"
+description: "Since her big gold-medal win in London, Gabby Douglas has been everywhere, inspiring us all to be fit, while at the same time being totally on-trend and…"
 url: "https://fitness.allwomenstalk.com/this-is-why-gabby-douglas-is-my-fitness-and-fashion-hero/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# This is Why Gabby Douglas is My Fitness and Fashion Hero ...
+# This is Why Gabby Douglas is My Fitness and Fashion Hero
 
 Since her big gold-medal win in London, Gabby Douglas has been everywhere, inspiring us all to be fit, while at the same time being totally on-trend and sartorially savvy. How does she do it? Here are some photos of her doing her thing, mixed in with photos of her looking her best. Amazing!
 
@@ -206,18 +206,18 @@ Source: [Gabby Douglas' greatest 2012 Olympic](https://thegrio.com/2012/08/01/ga
 
 ## Related Posts
 
-- [gigi fab](https://fashion.allwomenstalk.com/fabulous-looks-from-gigi-hadid/)
+- [elizabeth and james kohl's discontinued](https://fashion.allwomenstalk.com/the-best-celebrity-fashion-lines-out-there/)
+- [most prestigious job](https://money.allwomenstalk.com/these-are-the-hottest-careers-for-women-in-fashion-which-one-is-right-for-you/)
 - [khloe summer](https://celebs.allwomenstalk.com/get-some-style-inspiration-with-khloe-kardashians-best-looks-so-far/)
-- [calvin harris body](https://fashion.allwomenstalk.com/calvin-harris-and-taylor-swifts-most-stylish-moments/)
 - [afropunk makeup](https://beauty.allwomenstalk.com/the-best-in-hair-and-beauty-at-afropunk-fest-ny/)
 - [chicheres](https://celebs.allwomenstalk.com/shes-so-chic-heres-rita-oras-lookbook/)
 - [nyfw models](https://fashion.allwomenstalk.com/the-most-breathtaking-nyfw-models/)
-- [most prestigious job](https://money.allwomenstalk.com/these-are-the-hottest-careers-for-women-in-fashion-which-one-is-right-for-you/)
-- [quotes about fashion models](https://fashion.allwomenstalk.com/inspiring-quotes-from-fashion-models/)
 - [kendall and kourtney height meme](https://fashion.allwomenstalk.com/the-kardashian-kids-cutest-outfits-yet/)
-- [elizabeth and james kohl's discontinued](https://fashion.allwomenstalk.com/the-best-celebrity-fashion-lines-out-there/)
-- [7 Reasons I Adore Lady Gaga ...](https://celebs.allwomenstalk.com/7-reasons-i-adore-lady-gaga/)
-- [Tyra Banks is a Spartan ...](https://allwomenstalk.com/tyra-banks-is-a-spartan/)
+- [calvin harris body](https://fashion.allwomenstalk.com/calvin-harris-and-taylor-swifts-most-stylish-moments/)
+- [quotes about fashion models](https://fashion.allwomenstalk.com/inspiring-quotes-from-fashion-models/)
+- [gigi fab](https://fashion.allwomenstalk.com/fabulous-looks-from-gigi-hadid/)
+- [7 Reasons I Adore Lady Gaga](https://celebs.allwomenstalk.com/7-reasons-i-adore-lady-gaga/)
+- [Tyra Banks is a Spartan](https://allwomenstalk.com/tyra-banks-is-a-spartan/)
 
 ## Site Information
 

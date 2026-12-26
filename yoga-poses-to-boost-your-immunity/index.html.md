@@ -1,12 +1,12 @@
 ---
-title: "7 Yoga Poses to Boost Your Immunity ..."
-description: "Hero Pose; Wide Legged Standing Forward Bend; Revolved Half Moon; Upward Salute; Extended Hand to Big Toe Pose"
+title: "7 Yoga Poses to Boost Your Immunity"
+description: "Boost your immunity and beat a cold, flu and other illnesses this season with some great yoga poses."
 url: "https://fitness.allwomenstalk.com/yoga-poses-to-boost-your-immunity/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Yoga Poses to Boost Your Immunity ...
+# 7 Yoga Poses to Boost Your Immunity
 
 Boost your immunity and beat a cold, flu and other illnesses this season with some great yoga poses. Did you know this twists, balances and stretches can actually help kick up your immune system and stay well? All you have to do is concentrate and master better balance. And did you know certain poses can help you to do just this. Yes it is true, there are certain poses that help clean your immune system, get rid of congestion and help your body to perform at tip top shape. So are you ready to open your mind, body and airways to boost your immunity with these great poses? Then start with these few poses and have a kick your immune system in the behind so it performs at its best!
 
@@ -42,18 +42,18 @@ Hope you have enjoyed all these great yoga poses and you have stretched your way
 
 ## Related Posts
 
-- [perfect skin and body therapy flat tummy](https://fitness.allwomenstalk.com/want-to-have-perfect-abs-flat-stomach-infographics-that-will-change-your-life/)
-- [partner pushups](https://fitness.allwomenstalk.com/strength-training-exercises-to-do-with-your-man/)
-- [november plank challenge](https://fitness.allwomenstalk.com/all-of-the-fitspo-you-need-for/)
-- [yoga for strength and toning](https://fitness.allwomenstalk.com/yoga-poses-for-muscle-toning/)
-- [are beachbody workouts effective](https://fitness.allwomenstalk.com/beach-body-workouts-to-transformyou/)
-- [should i workout before a date](https://fitness.allwomenstalk.com/workouts-to-get-you-ready-for-your-next-date/)
-- [but busters](https://fitness.allwomenstalk.com/new-butt-buster-workouts/)
-- [pool exercises for abs](https://fitness.allwomenstalk.com/exercises-to-do-in-water/)
-- [gorgeous teen body](https://fitness.allwomenstalk.com/olympic-level-workouts-to-put-your-body-to-the-test/)
 - [breast lifting workouts](https://fitness.allwomenstalk.com/exercises-to-lift-and-firm-breasts/)
-- [7 Yoga Poses for Beginners ...](https://health.allwomenstalk.com/yoga-poses-for-beginners/)
-- [7 Yoga Poses to Help You Sleep ...](https://allwomenstalk.com/7-yoga-poses-to-help-you-sleep/)
+- [pool exercises for abs](https://fitness.allwomenstalk.com/exercises-to-do-in-water/)
+- [are beachbody workouts effective](https://fitness.allwomenstalk.com/beach-body-workouts-to-transformyou/)
+- [yoga for strength and toning](https://fitness.allwomenstalk.com/yoga-poses-for-muscle-toning/)
+- [partner pushups](https://fitness.allwomenstalk.com/strength-training-exercises-to-do-with-your-man/)
+- [should i workout before a date](https://fitness.allwomenstalk.com/workouts-to-get-you-ready-for-your-next-date/)
+- [november plank challenge](https://fitness.allwomenstalk.com/all-of-the-fitspo-you-need-for/)
+- [but busters](https://fitness.allwomenstalk.com/new-butt-buster-workouts/)
+- [gorgeous teen body](https://fitness.allwomenstalk.com/olympic-level-workouts-to-put-your-body-to-the-test/)
+- [perfect skin and body therapy flat tummy](https://fitness.allwomenstalk.com/want-to-have-perfect-abs-flat-stomach-infographics-that-will-change-your-life/)
+- [7 Yoga Poses for Beginners](https://health.allwomenstalk.com/yoga-poses-for-beginners/)
+- [7 Yoga Poses to Help You Sleep](https://allwomenstalk.com/7-yoga-poses-to-help-you-sleep/)
 
 ## Site Information
 

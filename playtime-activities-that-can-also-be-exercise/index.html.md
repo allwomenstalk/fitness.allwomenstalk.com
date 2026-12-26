@@ -1,12 +1,12 @@
 ---
-title: "9 Playtime Activities That Can Also Be Exercise ..."
-description: "Chase; Bike Rides; Hopscotch; Trampoline; Hula Hooping"
+title: "9 Playtime Activities That Can Also Be Exercise"
+description: "Some people say that kids naturally keep you fit with all the running around you have to do, but there are some playtime activities that can also be…"
 url: "https://fitness.allwomenstalk.com/playtime-activities-that-can-also-be-exercise/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 9 Playtime Activities That Can Also Be Exercise ...
+# 9 Playtime Activities That Can Also Be Exercise
 
 Some people say that kids naturally keep you fit with all the running around you have to do, but there are some playtime activities that can also be exercise if you don’t feel your kids give you a hard enough workout. Moms are busy people and are pulled in all sorts of directions, so finding time for yourself is a struggle. Finding time to fit in a workout is a challenge but the next time you find yourself wishing for some cardio or fat burning time, get out, get down with the kids and enjoy some playtime activities that can also be exercise. You’ll all feel better for it.
 
@@ -50,18 +50,18 @@ If you really don’t enjoy working out, playtime activities that can also be ex
 
 ## Related Posts
 
-- [7 Ways to Properly Welcome the Year of the Horse ....](https://lifestyle.allwomenstalk.com/ways-to-properly-welcome-the-year-of-the-horse/)
-- [new year new hobbies](https://diy.allwomenstalk.com/hobbies-to-take-up-in-the-new-year-to-boost-your-creativity/)
-- [what to do on your day off](https://lifestyle.allwomenstalk.com/things-to-do-on-your-day-off/)
+- [7 Rainy Day Family Activities That You Will Love](https://parenting.allwomenstalk.com/rainy-day-family-activities-that-you-will-love/)
+- [9 Fun Holiday Traditions to do with Your Family](https://lifestyle.allwomenstalk.com/fun-holiday-traditions-to-do-with-your-family/)
+- [7 Ways to Properly Welcome the Year of the Horse](https://lifestyle.allwomenstalk.com/ways-to-properly-welcome-the-year-of-the-horse/)
 - [fun ways to ring in the new year](https://parenting.allwomenstalk.com/fun-ways-to-ring-in-the-new-year-with-kids/)
-- [9 Fun Holiday Traditions to do with Your Family .....](https://lifestyle.allwomenstalk.com/fun-holiday-traditions-to-do-with-your-family/)
-- [7 Brilliant Picnic Ideas for a Crowd ...](https://lifestyle.allwomenstalk.com/brilliant-picnic-ideas-for-a-crowd/)
-- [easy hobbies](https://lifestyle.allwomenstalk.com/easy-hobbies-you-can-start-right-now/)
-- [are there any interesting places to visit in your ...](https://travel.allwomenstalk.com/ways-to-explore-your-hometown-for-free/)
+- [new year new hobbies](https://diy.allwomenstalk.com/hobbies-to-take-up-in-the-new-year-to-boost-your-creativity/)
 - [fun things to do at home alone](https://lifestyle.allwomenstalk.com/fun-activities-for-when-youre-home-alone/)
-- [7 Rainy Day Family Activities That You Will Love ....](https://parenting.allwomenstalk.com/rainy-day-family-activities-that-you-will-love/)
-- [8 Fun Ways to Exercise This Summer ...](https://weightloss.allwomenstalk.com/fun-ways-to-exercise-this-summer/)
-- [7 Fun Ways a Busy Mom Can Exercise ...](https://parenting.allwomenstalk.com/7-fun-ways-a-busy-mom-can-exercise/)
+- [easy hobbies](https://lifestyle.allwomenstalk.com/easy-hobbies-you-can-start-right-now/)
+- [7 Brilliant Picnic Ideas for a Crowd](https://lifestyle.allwomenstalk.com/brilliant-picnic-ideas-for-a-crowd/)
+- [are there any interesting places to visit in your hometown](https://travel.allwomenstalk.com/ways-to-explore-your-hometown-for-free/)
+- [what to do on your day off](https://lifestyle.allwomenstalk.com/things-to-do-on-your-day-off/)
+- [8 Fun Ways to Exercise This Summer](https://weightloss.allwomenstalk.com/fun-ways-to-exercise-this-summer/)
+- [7 Fun Ways a Busy Mom Can Exercise](https://parenting.allwomenstalk.com/7-fun-ways-a-busy-mom-can-exercise/)
 
 ## Site Information
 

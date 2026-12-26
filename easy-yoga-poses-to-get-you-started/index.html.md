@@ -1,12 +1,12 @@
 ---
-title: "7 Easy Yoga Poses to Get You Started ..."
-description: "Table Pose; Downward Dog; Crescent Pose; Chair Pose; Upward Dog"
+title: "7 Easy Yoga Poses to Get You Started"
+description: "Easy yoga poses are the perfect way to get started toward a healthier lifestyle."
 url: "https://fitness.allwomenstalk.com/easy-yoga-poses-to-get-you-started/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Easy Yoga Poses to Get You Started ...
+# 7 Easy Yoga Poses to Get You Started
 
 Easy yoga poses are the perfect way to get started toward a healthier lifestyle. In a season when most of our time is spent sitting indoors all bundled up eating rich and tasty food, some good stretching couldnâ€™t hurt! Here are seven easy yoga poses to get you started.
 
@@ -58,16 +58,16 @@ Now you know seven great yoga poses that are simple enough to do every day. Itâ€
 
 - [overcoming exercise addiction](https://fitness.allwomenstalk.com/ways-to-overcome-an-exercise-addiction-that-work/)
 - [pilates or gym for toning](https://fitness.allwomenstalk.com/crucial-ways-pilates-tones-you-better-than-weights-do/)
-- [get ready for work](https://fitness.allwomenstalk.com/things-to-remember-if-you-have-to-get-ready-at-the-gym/)
 - [family guy great way to stay in shape](https://fitness.allwomenstalk.com/ways-to-stay-in-shape-while-studying-abroad/)
 - [fun ways to get fit](https://fitness.allwomenstalk.com/unusual-ways-to-get-fit-in/)
-- [how to make your man obsessed with you](https://fitness.allwomenstalk.com/things-you-can-do-if-your-boyfriend-is-obsessed-with-working-out/)
 - [cool exercise gear](https://fitness.allwomenstalk.com/cool-fitness-gear-i-love-to-workout-in/)
-- [oblivion pre workout](https://fitness.allwomenstalk.com/fat-burning-exercises-to-blast-those-bulges-into-oblivion/)
-- [balancing yoga sequence](https://health.allwomenstalk.com/yoga-poses-for-balance-that-youve-got-to-try/)
 - [fitness tips for women](https://fitness.allwomenstalk.com/excellent-exercise-tips-for-women-in-their-20s/)
-- [7 Yoga Poses for Beginners ...](https://health.allwomenstalk.com/yoga-poses-for-beginners/)
-- [10 Fab Yoga Poses ...](https://allwomenstalk.com/10-fab-yoga-poses/)
+- [balancing yoga sequence](https://health.allwomenstalk.com/yoga-poses-for-balance-that-youve-got-to-try/)
+- [how to make your man obsessed with you](https://fitness.allwomenstalk.com/things-you-can-do-if-your-boyfriend-is-obsessed-with-working-out/)
+- [oblivion pre workout](https://fitness.allwomenstalk.com/fat-burning-exercises-to-blast-those-bulges-into-oblivion/)
+- [get ready for work](https://fitness.allwomenstalk.com/things-to-remember-if-you-have-to-get-ready-at-the-gym/)
+- [7 Yoga Poses for Beginners](https://health.allwomenstalk.com/yoga-poses-for-beginners/)
+- [10 Fab Yoga Poses](https://allwomenstalk.com/10-fab-yoga-poses/)
 
 ## Site Information
 

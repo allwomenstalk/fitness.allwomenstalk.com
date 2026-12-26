@@ -1,12 +1,12 @@
 ---
-title: "7 Excellent Yoga Poses to Help You Sleep Better ..."
-description: "Balasana – Wide Legged Child's Pose; Viparita Karani – Leg Wall Pose; Uttanasana – Standing Forward Bend; Halasana – Plow Pose"
+title: "7 Excellent Yoga Poses to Help You Sleep Better"
+description: "As someone who suffers from insomnia, I decided to put some yoga poses to help you sleep better to the test."
 url: "https://fitness.allwomenstalk.com/excellent-yoga-poses-to-help-you-sleep-better/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Excellent Yoga Poses to Help You Sleep Better ...
+# 7 Excellent Yoga Poses to Help You Sleep Better
 
 As someone who suffers from insomnia, I decided to put some yoga poses to help you sleep better to the test. While you might think any yoga will help your sleep, some are designed to energize you. For best results, try some of these yoga poses to help you sleep better within a hour of bedtime. You'll feel more relaxed, fall asleep quicker and even have a more restful night. The poses only take 10 minutes or less, which we all have time for.
 
@@ -42,18 +42,18 @@ Yoga can be extremely energizing or highly relaxing. While it may not cure your 
 
 ## Related Posts
 
-- [7 Ways to Fight Stress Induced Insomnia in 3 Days ...](https://sleep.allwomenstalk.com/ways-to-fight-stress-induced-insomnia-in-3-days/)
-- [night out for a better morning after](https://health.allwomenstalk.com/things-to-do-after-a-big-night-out/)
-- [9 Things to Avoid when You Can't Sleep ...](https://health.allwomenstalk.com/things-to-avoid-when-you-cant-sleep/)
-- [7 Tips for Feeling More Awake if You're Not a Morn...](https://health.allwomenstalk.com/tips-for-feeling-more-awake-if-youre-not-a-morning-person/)
+- [7 Tips for Feeling More Refreshed in the Morning](https://lifestyle.allwomenstalk.com/tips-for-feeling-more-refreshed-in-the-morning/)
 - [pillows without chemicals](https://health.allwomenstalk.com/types-of-non-toxic-pillows-that-will-make-you-think-you-are-sleeping-on-a-cloud/)
-- [7 New Reasons You Just Can't Sleep ...](https://health.allwomenstalk.com/new-reasons-you-just-cant-sleep/)
-- [7 Tips for Feeling More Refreshed in the Morning ....](https://lifestyle.allwomenstalk.com/tips-for-feeling-more-refreshed-in-the-morning/)
-- [7 Tips for Choosing the Perfect Bed ...](https://health.allwomenstalk.com/tips-for-choosing-the-perfect-bed/)
-- [These Weekend Activities Will Make You Feel More R...](https://lifestyle.allwomenstalk.com/these-weekend-activities-will-make-you-feel-more-rested-than-ever/)
-- [Here is What You Need to do to Have More Energy - ...](https://health.allwomenstalk.com/here-is-what-you-need-to-do-to-have-more-energy-from-morning-to-night/)
-- [7 Yoga Poses to Help You Sleep ...](https://allwomenstalk.com/7-yoga-poses-to-help-you-sleep/)
-- [7 Bedtime Rituals to Help You Sleep Better ...](https://allwomenstalk.com/7-bedtime-rituals-to-help-you-sleep-better/)
+- [night out for a better morning after](https://health.allwomenstalk.com/things-to-do-after-a-big-night-out/)
+- [7 Tips for Choosing the Perfect Bed](https://health.allwomenstalk.com/tips-for-choosing-the-perfect-bed/)
+- [9 Things to Avoid when You Can't Sleep](https://health.allwomenstalk.com/things-to-avoid-when-you-cant-sleep/)
+- [7 Tips for Feeling More Awake if You're Not a Morning Person](https://health.allwomenstalk.com/tips-for-feeling-more-awake-if-youre-not-a-morning-person/)
+- [7 New Reasons You Just Can't Sleep](https://health.allwomenstalk.com/new-reasons-you-just-cant-sleep/)
+- [7 Ways to Fight Stress Induced Insomnia in 3 Days](https://sleep.allwomenstalk.com/ways-to-fight-stress-induced-insomnia-in-3-days/)
+- [These Weekend Activities Will Make You Feel More Rested than Ever](https://lifestyle.allwomenstalk.com/these-weekend-activities-will-make-you-feel-more-rested-than-ever/)
+- [Here is What You Need to do to Have More Energy - from Morning to Night](https://health.allwomenstalk.com/here-is-what-you-need-to-do-to-have-more-energy-from-morning-to-night/)
+- [7 Yoga Poses to Help You Sleep](https://allwomenstalk.com/7-yoga-poses-to-help-you-sleep/)
+- [7 Bedtime Rituals to Help You Sleep Better](https://allwomenstalk.com/7-bedtime-rituals-to-help-you-sleep-better/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Times You Should Take a Day off from Working out ..."
-description: "You’re Sick; You Are Injured; You Don’t Have a Rest Day; You’re Exhausted; You Need Balance"
+title: "7 Times You Should Take a Day off from Working out"
+description: "Exercise is a very important to good health but there are times when you should take the day off from working out."
 url: "https://fitness.allwomenstalk.com/times-you-should-take-a-day-off-from-working-out/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Times You Should Take a Day off from Working out ...
+# 7 Times You Should Take a Day off from Working out
 
 Exercise is a very important to good health but there are times when you should take the day off from working out. It is wonderful to be dedicated to a fitness routine however, sometimes you do yourself more harm than good when you push yourself through a workout. These are some times when you should take a day off from working out.
 
@@ -42,18 +42,18 @@ These are some times when you should really take the day off from working out. W
 
 ## Related Posts
 
-- [7 Workouts to do on Days when You Don't Feel like ...](https://fitness.allwomenstalk.com/workouts-to-do-on-days-when-you-dont-feel-like-working-out/)
-- [7 Ways to Pace Your Runs the Right Way ...](https://running.allwomenstalk.com/ways-to-pace-your-runs-the-right-way/)
-- [7 Ways to Transition from Treadmill to Outdoor Run...](https://running.allwomenstalk.com/ways-to-transition-from-treadmill-to-outdoor-running-2/)
+- [7 Everyday Habits of Fit People](https://fitness.allwomenstalk.com/everyday-habits-of-fit-people/)
+- [7 Funny Pieces of Advice That Will Help You Get in Shape](https://funny.allwomenstalk.com/funny-pieces-of-advice-that-will-help-you-get-in-shape/)
+- [7 Things That Occur when You First Join a Gym and the Solutions](https://fitness.allwomenstalk.com/things-that-occur-when-you-first-join-a-gym-and-the-solutions/)
+- [7 Exercise Mistakes That Could Cost You](https://fitness.allwomenstalk.com/exercise-mistakes-that-could-cost-you/)
 - [hit the gym meme](https://fitness.allwomenstalk.com/these-might-not-inspire-you-to-hit-the-gym-but-theyre-really-funny/)
-- [7 Exercise Mistakes That Could Cost You ...](https://fitness.allwomenstalk.com/exercise-mistakes-that-could-cost-you/)
-- [7 Things That Occur when You First Join a Gym and ...](https://fitness.allwomenstalk.com/things-that-occur-when-you-first-join-a-gym-and-the-solutions/)
-- [7 Ways to Experience the Joy of Running ...](https://running.allwomenstalk.com/ways-to-experience-the-joy-of-running/)
-- [7 Funny Pieces of Advice That Will Help You Get in...](https://funny.allwomenstalk.com/funny-pieces-of-advice-that-will-help-you-get-in-shape/)
-- [All the Workouts You Need to Get a Grand Slam Body...](https://weightloss.allwomenstalk.com/workouts-for-a-grand-slam-body/)
-- [7 Everyday Habits of Fit People ...](https://fitness.allwomenstalk.com/everyday-habits-of-fit-people/)
-- [7 Ways to Avoid Illness in the Gym ...](https://health.allwomenstalk.com/7-ways-to-avoid-illness-in-the-gym/)
-- [7 Dumb Excuses to Avoid Exercise ...](https://health.allwomenstalk.com/dumb-excuses-to-avoid-exercise/)
+- [7 Ways to Pace Your Runs the Right Way](https://running.allwomenstalk.com/ways-to-pace-your-runs-the-right-way/)
+- [7 Ways to Experience the Joy of Running](https://running.allwomenstalk.com/ways-to-experience-the-joy-of-running/)
+- [7 Workouts to do on Days when You Don't Feel like Working out](https://fitness.allwomenstalk.com/workouts-to-do-on-days-when-you-dont-feel-like-working-out/)
+- [7 Ways to Transition from Treadmill to Outdoor Running](https://running.allwomenstalk.com/ways-to-transition-from-treadmill-to-outdoor-running-2/)
+- [All the Workouts You Need to Get a Grand Slam Body](https://weightloss.allwomenstalk.com/workouts-for-a-grand-slam-body/)
+- [7 Ways to Avoid Illness in the Gym](https://health.allwomenstalk.com/7-ways-to-avoid-illness-in-the-gym/)
+- [7 Dumb Excuses to Avoid Exercise](https://health.allwomenstalk.com/dumb-excuses-to-avoid-exercise/)
 
 ## Site Information
 

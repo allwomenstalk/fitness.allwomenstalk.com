@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Find Time to Exercise when You Are a Busy College Student ..."
-description: "Study While You Workout; Speed Walk to Your Classes; Join a Sports Club; Rise Earlier; Time Management"
+title: "7 Ways to Find Time to Exercise when You Are a Busy College Student"
+description: "With morning classes, evening classes and a double major, you may be searching for ways to find time to exercise."
 url: "https://fitness.allwomenstalk.com/ways-to-find-time-to-exercise-when-you-are-a-busy-college-student/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways to Find Time to Exercise when You Are a Busy College Student ...
+# 7 Ways to Find Time to Exercise when You Are a Busy College Student
 
 With morning classes, evening classes and a double major, you may be searching for ways to find time to exercise. And if you add a commute along with a job into this already busy college load, your fitness may be lagging at the bottom of your priority list. But if you find time for your fitness, you may be surprised to find you will have more energy and achieve more. You will also get sick less because exercise boosts your immunity. So how do you find the time in your already jam packed schedule? Let me share with you the ways to find time to exercise:
 
@@ -42,18 +42,18 @@ With so many tips to help you find time to exercise, there is no way for an excu
 
 ## Related Posts
 
-- [websites you need for school](https://teen.allwomenstalk.com/helpful-websites-you-need-to-make-it-through-the-school-year/)
-- [essentials for high school](https://parenting.allwomenstalk.com/back-to-school-essentials-for-students-starting-junior-high/)
-- [biggest college radio stations](https://music.allwomenstalk.com/of-the-hottest-college-radio-stations/)
-- [easy things to go to school for](https://lifestyle.allwomenstalk.com/alternative-things-to-do-instead-of-going-to-college/)
-- [ivy league bound](https://teen.allwomenstalk.com/tips-for-ivy-league-bound-students/)
-- [new educational thoughts](https://teen.allwomenstalk.com/education-quotes-that-will-motivate-you-for-the-new-school-year/)
-- [how to improve leadership skills as a student](https://teen.allwomenstalk.com/ways-to-develop-leadership-skills-in-high-school/)
 - [get a degree without going to university](https://money.allwomenstalk.com/ways-to-get-a-degree-without-going-broke/)
+- [essentials for high school](https://parenting.allwomenstalk.com/back-to-school-essentials-for-students-starting-junior-high/)
+- [websites you need for school](https://teen.allwomenstalk.com/helpful-websites-you-need-to-make-it-through-the-school-year/)
 - [biggest mistakes college students](https://lifestyle.allwomenstalk.com/mistakes-college-students-make-and-why-you-should-avoid-them/)
+- [easy things to go to school for](https://lifestyle.allwomenstalk.com/alternative-things-to-do-instead-of-going-to-college/)
+- [new educational thoughts](https://teen.allwomenstalk.com/education-quotes-that-will-motivate-you-for-the-new-school-year/)
+- [biggest college radio stations](https://music.allwomenstalk.com/of-the-hottest-college-radio-stations/)
 - [college freshman vs senior](https://funny.allwomenstalk.com/major-differences-between-freshman-and-seniors/)
-- [7 Ways to Stick to an Exercise Schedule ...](https://weightloss.allwomenstalk.com/7-ways-to-stick-to-an-exercise-schedule/)
-- [7 Ways to Exercise during a Busy Day ...](https://health.allwomenstalk.com/ways-to-exercise-during-a-busy-day/)
+- [how to improve leadership skills as a student](https://teen.allwomenstalk.com/ways-to-develop-leadership-skills-in-high-school/)
+- [ivy league bound](https://teen.allwomenstalk.com/tips-for-ivy-league-bound-students/)
+- [7 Ways to Stick to an Exercise Schedule](https://weightloss.allwomenstalk.com/7-ways-to-stick-to-an-exercise-schedule/)
+- [7 Ways to Exercise during a Busy Day](https://health.allwomenstalk.com/ways-to-exercise-during-a-busy-day/)
 
 ## Site Information
 

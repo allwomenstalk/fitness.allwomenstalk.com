@@ -1,12 +1,12 @@
 ---
-title: "7 Exercises to Help You Build up Your Running Distance & Increase Speed Fitness ..."
-description: "Running; Lunges; Burpees; Plyometrics; Plank"
+title: "7 Exercises to Help You Build up Your Running Distance & Increase Speed Fitness"
+description: "If you are training for a distance race and looking to become a faster runner, then you have come to the right place."
 url: "https://fitness.allwomenstalk.com/exercises-to-help-you-build-up-your-running-distance-increase-speed-fitness/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2024-02-19"
 ---
 
-# 7 Exercises to Help You Build up Your Running Distance & Increase Speed Fitness ...
+# 7 Exercises to Help You Build up Your Running Distance & Increase Speed Fitness
 
 If you are training for a distance race and looking to become a faster runner, then you have come to the right place. As a distance runner, trainer and coach for well over a decade, I have helped thousands achieve their running dreams and I can help you too. If you have not honed in on healthier eating, this should be the first step in your journey. And next there are a number of exercises that can help you to increase your speed and become faster. These exercises will help you to show you have what it takes to go the distance and do it super speedy. So are you ready to get started? Then before you lace up your running shoes, make sure you perform these exercises in your weekly routine!
 
@@ -42,18 +42,18 @@ So tell me what distance are you training for and what is your race time goal? W
 
 ## Related Posts
 
-- [7 Fitness Inspirations for 2015 ...](https://inspiration.allwomenstalk.com/fitness-inspirations-for/)
-- [The Busy Girl's Guide to Starting Yoga ...](https://health.allwomenstalk.com/the-busy-girls-guide-to-starting-yoga/)
-- [7 Resolutions to Commit to That Will Take Your Wor...](https://fitness.allwomenstalk.com/resolutions-to-commit-to-that-willtake-your-workout-to-the-next-level/)
+- [The Busy Girl's Guide to Starting Yoga](https://health.allwomenstalk.com/the-busy-girls-guide-to-starting-yoga/)
+- [7 Resolutions to Commit to That Will Take Your Workout to the Next Level](https://fitness.allwomenstalk.com/resolutions-to-commit-to-that-willtake-your-workout-to-the-next-level/)
+- [7 Exercises to up the Intensity of Your Workouts](https://fitness.allwomenstalk.com/exercises-to-up-the-intensity-of-your-workouts/)
+- [7 Fitness Inspirations for 2015](https://inspiration.allwomenstalk.com/fitness-inspirations-for/)
+- [13 Awesome Pieces of Home Exercise Equipment](https://fitness.allwomenstalk.com/awesome-pieces-of-home-exercise-equipment/)
+- [7 Ways Exercise Can Boost Other Areas of Your Life Too](https://health.allwomenstalk.com/ways-exercise-can-boost-other-areas-of-your-life-too/)
+- [7 Workouts for a Body to Rock Any Outfit like a Celebrity](https://fitness.allwomenstalk.com/workouts-for-a-body-to-rock-any-outfit-like-a-celebrity/)
 - [cool workout gadgets](https://fitness.allwomenstalk.com/workout-gadgets-you-should-consider/)
-- [7 Exercises to up the Intensity of Your Workouts ....](https://fitness.allwomenstalk.com/exercises-to-up-the-intensity-of-your-workouts/)
-- [13 Awesome Pieces of Home Exercise Equipment ...](https://fitness.allwomenstalk.com/awesome-pieces-of-home-exercise-equipment/)
-- [7 Workouts for a Body to Rock Any Outfit like a Ce...](https://fitness.allwomenstalk.com/workouts-for-a-body-to-rock-any-outfit-like-a-celebrity/)
-- [7 Ways Exercise Can Boost Other Areas of Your Life...](https://health.allwomenstalk.com/ways-exercise-can-boost-other-areas-of-your-life-too/)
+- [7 Exercises That Can Be Done with or without Weights](https://fitness.allwomenstalk.com/exercises-that-can-be-done-with-or-without-weights/)
 - [quick workouts](https://fitness.allwomenstalk.com/quick-workouts-to-squeeze-into-your-day/)
-- [7 Exercises That Can Be Done with or without Weigh...](https://fitness.allwomenstalk.com/exercises-that-can-be-done-with-or-without-weights/)
-- [7 Apps to Help You Train for a Marathon ...](https://health.allwomenstalk.com/apps-to-help-you-train-for-a-marathon/)
-- [8 Steps to Train Yourself to Run ...](https://health.allwomenstalk.com/steps-to-train-yourself-to-run/)
+- [7 Apps to Help You Train for a Marathon](https://health.allwomenstalk.com/apps-to-help-you-train-for-a-marathon/)
+- [8 Steps to Train Yourself to Run](https://health.allwomenstalk.com/steps-to-train-yourself-to-run/)
 
 ## Site Information
 

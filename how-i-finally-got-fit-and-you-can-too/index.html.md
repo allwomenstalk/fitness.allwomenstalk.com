@@ -1,12 +1,12 @@
 ---
-title: "How to Toss the Excuses and Finally Get Fit from the Girl Who Did ..."
-description: "Motivation; Determination; Dedication; Passion; Energy"
+title: "How to Toss the Excuses and Finally Get Fit from the Girl Who Did"
+description: "All my life - even as a child - fitness and health was always my priority."
 url: "https://fitness.allwomenstalk.com/how-i-finally-got-fit-and-you-can-too/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# How to Toss the Excuses and Finally Get Fit from the Girl Who Did ...
+# How to Toss the Excuses and Finally Get Fit from the Girl Who Did
 
 All my life - even as a child - fitness and health was always my priority. As a child I recall looking at fitness models and wanting to be in shape like them. It was not about just looking the part but about being fit and feeling like I could do anything. I wanted to be lean, strong and have the ability to run for ages without getting tired. And I felt determined to be fit. Believe me if I can do it, so can you! So let me share a page from my book of life to help you get in your best shape and achieve both your fitness and health dreams!
 
@@ -74,18 +74,18 @@ So follow these tips, get focused, eat healthy and stay true to your fitness and
 
 ## Related Posts
 
-- [non food rewards for weight loss](https://fitness.allwomenstalk.com/non-food-treats-to-reward-yourself-after-a-hard-gym-session/)
 - [insane workouts](https://fitness.allwomenstalk.com/insane-workouts-to-give-you-amazing-results-for-summer/)
 - [denise austin standing ab workout](https://fitness.allwomenstalk.com/small-exercise-moves-you-can-do-in-public-without-anyone-noticing/)
-- [tough physical challenges](https://fitness.allwomenstalk.com/fitness-challenges-only-truly-fit-girls-can-undertake/)
-- [beach bunnies](https://fitness.allwomenstalk.com/the-best-workouts-for-beach-bunnies/)
-- [la maximalist eyeshadow garde azure](https://fitness.allwomenstalk.com/these-fit-couples-will-motivate-you-to-work-harder/)
-- [who is cotdammitelizabeth](https://funny.allwomenstalk.com/cotdammitelizabeth-videos-to-get-you-into-working-out-groove/)
 - [kettlebell mistakes](https://fitness.allwomenstalk.com/dont-make-these-mistakes-when-using-a-kettlebell/)
-- [outdoor ab workout](https://fitness.allwomenstalk.com/minute-ab-routines-you-can-do-outside/)
 - [tone bum exercises](https://fitness.allwomenstalk.com/exercises-thatll-make-your-booty-look-smaller/)
-- [Life-Changing Tips for Girls Who Want to Nail Thei...](https://weightloss.allwomenstalk.com/ways-to-overcome-the-obstacles-of-weight-loss/)
-- [Game-Changers for Girls Who Need to Fire up Their ...](https://weightloss.allwomenstalk.com/sick-and-tired-of-your-weight-loss-routine-heres-what-to-do/)
+- [tough physical challenges](https://fitness.allwomenstalk.com/fitness-challenges-only-truly-fit-girls-can-undertake/)
+- [la maximalist eyeshadow garde azure](https://fitness.allwomenstalk.com/these-fit-couples-will-motivate-you-to-work-harder/)
+- [beach bunnies](https://fitness.allwomenstalk.com/the-best-workouts-for-beach-bunnies/)
+- [outdoor ab workout](https://fitness.allwomenstalk.com/minute-ab-routines-you-can-do-outside/)
+- [who is cotdammitelizabeth](https://funny.allwomenstalk.com/cotdammitelizabeth-videos-to-get-you-into-working-out-groove/)
+- [non food rewards for weight loss](https://fitness.allwomenstalk.com/non-food-treats-to-reward-yourself-after-a-hard-gym-session/)
+- [Life-Changing Tips for Girls Who Want to Nail Their Weight Loss Goals](https://weightloss.allwomenstalk.com/ways-to-overcome-the-obstacles-of-weight-loss/)
+- [Game-Changers for Girls Who Need to Fire up Their Weight Loss Routine](https://weightloss.allwomenstalk.com/sick-and-tired-of-your-weight-loss-routine-heres-what-to-do/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "9 Benefits of Exercise Other than Keeping You Fit ..."
-description: "Reduces Stress; Better Sleep; Better Libido; Uplifts Mood; Improve Self-Confidence"
+title: "9 Benefits of Exercise Other than Keeping You Fit"
+description: "We all know the reasons we should work out to keep fit but have you ever thought of the other benefits of exercise?"
 url: "https://fitness.allwomenstalk.com/benefits-of-exercise-other-than-keeping-you-fit/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 9 Benefits of Exercise Other than Keeping You Fit ...
+# 9 Benefits of Exercise Other than Keeping You Fit
 
 We all know the reasons we should work out to keep fit but have you ever thought of the other benefits of exercise? It can be a bit of slog to make yourself work out regularly, but what if you know just how much good it is doing you other than keeping you lean and trim and able to climb the stairs without wheezing? A bit of extra motivation to get that workout in is never a bad thing and that’s what learning about the additional benefits of exercise can do. Read on and you’ll be reaching for those sneakers or your gym kit post haste.
 
@@ -50,18 +50,18 @@ If you see exercise merely as something you do because you know you should work 
 
 ## Related Posts
 
-- [10 Facts about Warm Lemon Water to Motivate You to...](https://health.allwomenstalk.com/facts-about-warm-lemon-water-to-motivate-you-to-drink-it-every-morning/)
-- [7 Reasons to Eat Cucumbers Regularly ...](https://food.allwomenstalk.com/reasons-to-eat-cucumbers-regularly/)
-- [Did You Know Champagne Has so Many Benefits? ...](https://food.allwomenstalk.com/interesting-benefits-of-champagne-you-didnt-know-about/)
-- [7 Reasons Why Cinnamon is a Super Spice ...](https://health.allwomenstalk.com/reasons-why-cinnamon-is-a-super-spice/)
+- [7 Reasons to Use Royal Jelly](https://health.allwomenstalk.com/reasons-to-use-royal-jelly/)
+- [7 Reasons to Eat Cucumbers Regularly](https://food.allwomenstalk.com/reasons-to-eat-cucumbers-regularly/)
+- [Did You Know Champagne Has so Many Benefits?](https://food.allwomenstalk.com/interesting-benefits-of-champagne-you-didnt-know-about/)
 - [site:health.allwomenstalk.com](https://health.allwomenstalk.com/wonderful-benefits-of-hugging/)
-- [7 Advantages of Cutting out Alcohol for a Month .....](https://health.allwomenstalk.com/advantages-of-cutting-out-alcohol-for-a-month/)
-- [In Case You Needed More Great Reasons to Eat Whole...](https://food.allwomenstalk.com/reasons-to-eat-whole-grains/)
-- [7 Reasons to Use Royal Jelly ...](https://health.allwomenstalk.com/reasons-to-use-royal-jelly/)
+- [10 Facts about Warm Lemon Water to Motivate You to Drink It Every Morning](https://health.allwomenstalk.com/facts-about-warm-lemon-water-to-motivate-you-to-drink-it-every-morning/)
+- [In Case You Needed More Great Reasons to Eat Whole Grains](https://food.allwomenstalk.com/reasons-to-eat-whole-grains/)
+- [7 Reasons to Eat Leafy Green Veggies](https://food.allwomenstalk.com/reasons-to-eat-leafy-green-veggies/)
 - [advantages of broccoli](https://food.allwomenstalk.com/healthy-benefits-of-broccoli-that-makes-it-shine-as-veggie/)
-- [7 Reasons to Eat Leafy Green Veggies ...](https://food.allwomenstalk.com/reasons-to-eat-leafy-green-veggies/)
-- [18 Fantastic Pros of Regular Exercise ...](https://fitene.com/fantastic-pros-of-regular-exercise/)
-- [9 Simple Ways to Stay in Shape ...](https://weightloss.allwomenstalk.com/simple-ways-to-stay-in-shape/)
+- [7 Advantages of Cutting out Alcohol for a Month](https://health.allwomenstalk.com/advantages-of-cutting-out-alcohol-for-a-month/)
+- [7 Reasons Why Cinnamon is a Super Spice](https://health.allwomenstalk.com/reasons-why-cinnamon-is-a-super-spice/)
+- [18 Fantastic Pros of Regular Exercise](https://fitene.com/fantastic-pros-of-regular-exercise/)
+- [9 Simple Ways to Stay in Shape](https://weightloss.allwomenstalk.com/simple-ways-to-stay-in-shape/)
 
 ## Site Information
 

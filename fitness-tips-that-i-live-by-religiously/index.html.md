@@ -1,12 +1,12 @@
 ---
-title: "7 Fitness Tips That I Live by Religiously ..."
-description: "Set Your Priorities Straight; Plan out Your Food the Day before; All or Nothing; Have Fun; Spread the Word"
+title: "7 Fitness Tips That I Live by Religiously"
+description: "As a lifelong fitness enthusiast and a motivating trainer I have fitness tips to live by that I embody in everything that I do."
 url: "https://fitness.allwomenstalk.com/fitness-tips-that-i-live-by-religiously/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Fitness Tips That I Live by Religiously ...
+# 7 Fitness Tips That I Live by Religiously
 
 As a lifelong fitness enthusiast and a motivating trainer I have fitness tips to live by that I embody in everything that I do. These tips can make a difference in your weight loss, energy levels and even athletic performance. So test my fitness tips by utilizing them in your life. Here are fitness tips to live by that I cannot live without:
 
@@ -42,18 +42,18 @@ Hope you have enjoyed the fitness tips that I live by and more importantly I hop
 
 ## Related Posts
 
-- [7 Ways to Be Your Own Personal Trainer ...](https://fitness.allwomenstalk.com/ways-to-be-your-own-personal-trainer/)
-- [9 Ways to Enhance Your Workouts on a Plant-Based D...](https://vityle.com/ways-to-enhance-your-workouts-on-a-plant-based-diet/)
-- [7 Fitness Tips for Busy Moms That Are Having Troub...](https://fitness.allwomenstalk.com/fitness-tips-for-busy-moms-that-are-having-trouble-fitting-in-fitness/)
-- [7 Running Goals to Make for the New Year ...](https://running.allwomenstalk.com/running-goals-to-make-for-the-new-year/)
-- [7 Fun Fitness Trends from Years Gone by ...](https://fitness.allwomenstalk.com/fun-fitness-trends-from-years-gone-by/)
-- [7 Ways to Avoid Gym Germs and Keep Yourself from G...](https://health.allwomenstalk.com/ways-to-avoid-gym-germs-and-keep-yourself-from-getting-sick/)
-- [7 Healthy Perks of Zumba That You've Got to Know a...](https://fitness.allwomenstalk.com/healthy-perks-of-zumba-that-youve-got-to-know-about/)
-- [7 Run Downs on How Running Rocks ...](https://running.allwomenstalk.com/run-downs-on-how-running-rocks/)
+- [7 Ways to Be Your Own Personal Trainer](https://fitness.allwomenstalk.com/ways-to-be-your-own-personal-trainer/)
+- [7 Running Goals to Make for the New Year](https://running.allwomenstalk.com/running-goals-to-make-for-the-new-year/)
+- [7 Run Downs on How Running Rocks](https://running.allwomenstalk.com/run-downs-on-how-running-rocks/)
+- [7 Fun Fitness Trends from Years Gone by](https://fitness.allwomenstalk.com/fun-fitness-trends-from-years-gone-by/)
+- [7 Ways to Avoid Gym Germs and Keep Yourself from Getting Sick](https://health.allwomenstalk.com/ways-to-avoid-gym-germs-and-keep-yourself-from-getting-sick/)
+- [7 Fitness Tips for Busy Moms That Are Having Trouble Finding Time](https://fitness.allwomenstalk.com/fitness-tips-for-busy-moms-that-are-having-trouble-fitting-in-fitness/)
+- [7 Types of People Who Can Benefit from Yoga](https://health.allwomenstalk.com/types-of-people-who-can-benefit-from-yoga/)
+- [7 Healthy Perks of Zumba That You've Got to Know about](https://fitness.allwomenstalk.com/healthy-perks-of-zumba-that-youve-got-to-know-about/)
 - [zone 5 running](https://running.allwomenstalk.com/ways-to-get-into-the-running-zone-and-love-this-great-workout/)
-- [7 Types of People Who Can Benefit from Yoga ...](https://health.allwomenstalk.com/types-of-people-who-can-benefit-from-yoga/)
-- [7 Awesome Practical Tips for Everyday Life ...](https://lifestyle.allwomenstalk.com/awesome-practical-tips-for-everyday-life/)
-- [7 Tips on Self-Discipline ...](https://lifestyle.allwomenstalk.com/7-tips-on-self-discipline/)
+- [9 Ways to Enhance Your Workouts on a Plant-Based Diet](https://vityle.com/ways-to-enhance-your-workouts-on-a-plant-based-diet/)
+- [7 Awesome Practical Tips for Everyday Life](https://lifestyle.allwomenstalk.com/awesome-practical-tips-for-everyday-life/)
+- [7 Tips on Self-Discipline](https://lifestyle.allwomenstalk.com/7-tips-on-self-discipline/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Don't Sweat It! Make It Easier to Go to the Gym ..."
-description: "Make It a Date with a Friend; Sign up to a Gym near Your Workplace; Create a Great Home Gym; Join a Class You Need to Sign up for"
+title: "Don't Sweat It! Make It Easier to Go to the Gym"
+description: "Do you find it a chore to get off your butt to go to the gym? (I’m with you there girlfriend!)"
 url: "https://fitness.allwomenstalk.com/dont-sweat-it-make-it-easier-to-go-to-the-gym/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Don't Sweat It! Make It Easier to Go to the Gym ...
+# Don't Sweat It! Make It Easier to Go to the Gym
 
 Do you find it a chore to get off your butt to go to the gym? (I’m with you there girlfriend!) If we don’t much like exercise (me me me!) we can turn working out into a drama. Avoid making it harder by making it easier. How? Like this!
 
@@ -68,18 +68,18 @@ Are you ready to find new motivation to get moving? Then do it! Today! Get Movin
 
 ## Related Posts
 
-- [exercises to make neck thinner](https://fitness.allwomenstalk.com/workouts-to-slim-your-neck/)
-- [standing grasshopper pose](https://fitness.allwomenstalk.com/poses-from-the-new-yoga-craze/)
 - [what to do before starting workout](https://fitness.allwomenstalk.com/things-to-do-before-you-start-working-out/)
 - [yoga stunts for 2](https://fitness.allwomenstalk.com/yoga-poses-for-active-women-who-lift-weights/)
-- [prettiest body in the world](https://fitness.allwomenstalk.com/how-to-plan-your-days-to-create-a-better-body/)
-- [train insane undo](https://fitness.allwomenstalk.com/ways-to-train-insane-or-remain-the-same/)
-- [200 calorie burn workout](https://fitness.allwomenstalk.com/try-this-200-calorie-blasting-workout-today/)
 - [calories burned sitting on exercise ball](https://fitness.allwomenstalk.com/how-to-burn-calories-while-doing-business/)
-- [couch workout](https://fitness.allwomenstalk.com/the-minute-sofa-workout-you-should-do-today/)
+- [exercises to make neck thinner](https://fitness.allwomenstalk.com/workouts-to-slim-your-neck/)
+- [train insane undo](https://fitness.allwomenstalk.com/ways-to-train-insane-or-remain-the-same/)
+- [prettiest body in the world](https://fitness.allwomenstalk.com/how-to-plan-your-days-to-create-a-better-body/)
+- [standing grasshopper pose](https://fitness.allwomenstalk.com/poses-from-the-new-yoga-craze/)
 - [challenging workouts](https://fitness.allwomenstalk.com/try-these-crazy-workout-challenges/)
-- [7 Ways to Avoid Illness in the Gym ...](https://health.allwomenstalk.com/7-ways-to-avoid-illness-in-the-gym/)
-- [7 Ways to Get Back in the Gym ...](https://allwomenstalk.com/7-ways-to-get-back-in-the-gym/)
+- [200 calorie burn workout](https://fitness.allwomenstalk.com/try-this-200-calorie-blasting-workout-today/)
+- [couch workout](https://fitness.allwomenstalk.com/the-minute-sofa-workout-you-should-do-today/)
+- [7 Ways to Avoid Illness in the Gym](https://health.allwomenstalk.com/7-ways-to-avoid-illness-in-the-gym/)
+- [7 Ways to Get Back in the Gym](https://allwomenstalk.com/7-ways-to-get-back-in-the-gym/)
 
 ## Site Information
 

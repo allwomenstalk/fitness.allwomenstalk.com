@@ -1,12 +1,12 @@
 ---
-title: "7 Exercises to Shape up Your Lower Body ..."
-description: "Glutes: Bridges; Glutes & Quads: Plié Squats; Quads: Rocket Jumps; Hamstrings: Split Squats; Abductors: Windmills"
+title: "7 Exercises to Shape up Your Lower Body"
+description: "Summer is quickly approaching which is all the more reason to start doing exercises to shape up your lower body."
 url: "https://fitness.allwomenstalk.com/exercises-to-shape-up-your-lower-body/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Exercises to Shape up Your Lower Body ...
+# 7 Exercises to Shape up Your Lower Body
 
 Summer is quickly approaching which is all the more reason to start doing exercises to shape up your lower body. Warmer weather means more outdoor activities, less clothes to cover up areas of insecurities, and the annual reminder that working out should have be a yearlong priority. If you are just now coming out of winter hibernation and are trying to shape up for the sunny days ahead, you are in the same boat as many of the women I know. Lucky for you though, you won’t be going at it without help. Read on to discover seven exercises to shape up your lower body that if done with dedication and paired with a healthy diet, are guaranteed to build a strong and shapely lower body.
 
@@ -42,18 +42,18 @@ Obtaining long, lean leg muscles and a toned tush requires two things: cardio to
 
 ## Related Posts
 
-- [7 Ways to Make Fitness Fun ...](https://fitness.allwomenstalk.com/ways-to-make-fitness-fun/)
-- [7 Ways to Gauge Your Fitness Level ...](https://fitness.allwomenstalk.com/ways-to-gauge-your-fitness-level/)
-- [7 Impressive Mental Health Benefits of Exercise Yo...](https://health.allwomenstalk.com/impressive-mental-health-benefits-of-exercise-you-need-to-know-about/)
+- [7 Ways to Gauge Your Fitness Level](https://fitness.allwomenstalk.com/ways-to-gauge-your-fitness-level/)
+- [7 Impressive Mental Health Benefits of Exercise You Need to Know about](https://health.allwomenstalk.com/impressive-mental-health-benefits-of-exercise-you-need-to-know-about/)
+- [7 Yoga Poses That Enhance Digestion and Fight Bloating](https://fitene.com/yoga-poses-that-enhance-digestion-and-fight-bloating/)
+- [7 Ways to Burn More Calories While Running](https://running.allwomenstalk.com/ways-to-burn-more-calories-while-running/)
 - [benefits lifting heavy weights](https://fitness.allwomenstalk.com/reasons-to-lift-heavy-weights-at-the-gym/)
-- [Helpful Ways to Improve Your Running Form ...](https://running.allwomenstalk.com/ways-to-improve-your-running-form/)
-- [11 Ways to Get Fit This Spring ...](https://fitene.com/ways-to-get-fit-this-spring/)
-- [7 Yoga Poses That Enhance Digestion and Fight Bloa...](https://fitene.com/yoga-poses-that-enhance-digestion-and-fight-bloating/)
-- [7 Things You Need to Know about How Working out Af...](https://fitness.allwomenstalk.com/things-you-need-to-know-about-how-working-out-affects-your-brain/)
-- [7 Reasons You Should Focus on Strength Training .....](https://fitness.allwomenstalk.com/reasons-you-should-focus-on-strength-training/)
-- [7 Ways to Burn More Calories While Running ...](https://running.allwomenstalk.com/ways-to-burn-more-calories-while-running/)
-- [7 Exercises to Tone Your Calf Muscles ...](https://health.allwomenstalk.com/7-exercises-to-tone-your-calf-muscles/)
-- [7 Best Exercises for Lower Abs ...](https://health.allwomenstalk.com/best-exercises-for-lower-abs/)
+- [7 Things You Need to Know about How Working out Affects Your Brain](https://fitness.allwomenstalk.com/things-you-need-to-know-about-how-working-out-affects-your-brain/)
+- [11 Ways to Get Fit This Spring](https://fitene.com/ways-to-get-fit-this-spring/)
+- [7 Ways to Make Fitness Fun](https://fitness.allwomenstalk.com/ways-to-make-fitness-fun/)
+- [7 Reasons You Should Focus on Strength Training](https://fitness.allwomenstalk.com/reasons-you-should-focus-on-strength-training/)
+- [Helpful Ways to Improve Your Running Form](https://running.allwomenstalk.com/ways-to-improve-your-running-form/)
+- [7 Exercises to Tone Your Calf Muscles](https://health.allwomenstalk.com/7-exercises-to-tone-your-calf-muscles/)
+- [7 Best Exercises for Lower Abs](https://health.allwomenstalk.com/best-exercises-for-lower-abs/)
 
 ## Site Information
 

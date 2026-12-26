@@ -1,12 +1,12 @@
 ---
-title: "7 Fitness Tips from an 11 Year Old Elite Golfer ..."
-description: "Start Young; Don’t Stress; Be Confident; Be Yourself; Don’t Be Intimidated by Crowds"
+title: "7 Fitness Tips from an 11 Year Old Elite Golfer"
+description: "Lucy Li, an 11 year old elite golfer is better at golf than the majority of the world."
 url: "https://fitness.allwomenstalk.com/fitness-tips-from-an-11-year-old-elite-golfer/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Fitness Tips from an 11 Year Old Elite Golfer ...
+# 7 Fitness Tips from an 11 Year Old Elite Golfer
 
 Lucy Li, an 11 year old elite golfer is better at golf than the majority of the world. She shot a 78 at the US Open this year and she did an open interview with a smirk and a Popsicle in hand. She knows more about fitness and life than most people. Regardless of your age or fitness level she may teach you a thing or two that can help your next swing or in your everyday life. Here are some fitness tips from an 11 year old elite golfer:
 
@@ -42,18 +42,18 @@ So tell me what have you learned from this 11 year old golf pro? I bet you did n
 
 ## Related Posts
 
-- [Pro-Ahtlete Rituals to Follow for Girls Who Want t...](https://fitness.allwomenstalk.com/strange-pro-athlete-tips-that-work/)
-- [Every Exercise You Need to  Get a Celebrity Physiq...](https://fitness.allwomenstalk.com/best-exercises-to-look-like-a-celebrity/)
-- [7 Funny Pieces of Advice That Will Help You Get in...](https://funny.allwomenstalk.com/funny-pieces-of-advice-that-will-help-you-get-in-shape/)
-- [7 Inexpensive Ways to Get a Good Workout ...](https://fitness.allwomenstalk.com/inexpensive-ways-to-get-a-good-workout/)
-- [7 Tips for Your Best Hiking Workout ...](https://fitness.allwomenstalk.com/tips-for-your-best-hiking-workout/)
-- [7 Incredible No Equipment Exercises That Actually ...](https://fitness.allwomenstalk.com/no-equipment-exercises-that-work/)
-- [is it good to take a day off from working out](https://fitness.allwomenstalk.com/times-you-should-take-a-day-off-from-working-out/)
-- [7 Things Only People Who Are Trying to Get Fit Wil...](https://fitness.allwomenstalk.com/things-only-people-who-are-trying-to-get-fit-will-understand/)
+- [Pro-Ahtlete Rituals to Follow for Girls Who Want to Be Ripped and Fit](https://fitness.allwomenstalk.com/strange-pro-athlete-tips-that-work/)
+- [7 Incredible No Equipment Exercises That Actually Work](https://fitness.allwomenstalk.com/no-equipment-exercises-that-work/)
+- [7 Tips for Your Best Hiking Workout](https://fitness.allwomenstalk.com/tips-for-your-best-hiking-workout/)
+- [Every Exercise You Need to  Get a Celebrity Physique](https://fitness.allwomenstalk.com/best-exercises-to-look-like-a-celebrity/)
 - [loreal color riche le stylo eye shadow vegas](https://fitness.allwomenstalk.com/types-of-people-you-will-meet-at-the-gym/)
-- [7 Everyday Habits of Fit People ...](https://fitness.allwomenstalk.com/everyday-habits-of-fit-people/)
-- [7 Great Tips from My Personal Trainer ...](https://allwomenstalk.com/7-great-tips-from-my-personal-trainer/)
-- [7 Tips from My Personal Trainer ...](https://allwomenstalk.com/7-tips-from-my-personal-trainer/)
+- [7 Inexpensive Ways to Get a Good Workout](https://fitness.allwomenstalk.com/inexpensive-ways-to-get-a-good-workout/)
+- [7 Things Only People Who Are Trying to Get Fit Will Understand](https://fitness.allwomenstalk.com/things-only-people-who-are-trying-to-get-fit-will-understand/)
+- [is it good to take a day off from working out](https://fitness.allwomenstalk.com/times-you-should-take-a-day-off-from-working-out/)
+- [7 Everyday Habits of Fit People](https://fitness.allwomenstalk.com/everyday-habits-of-fit-people/)
+- [7 Funny Pieces of Advice That Will Help You Get in Shape](https://funny.allwomenstalk.com/funny-pieces-of-advice-that-will-help-you-get-in-shape/)
+- [7 Great Tips from My Personal Trainer](https://allwomenstalk.com/7-great-tips-from-my-personal-trainer/)
+- [7 Tips from My Personal Trainer](https://allwomenstalk.com/7-tips-from-my-personal-trainer/)
 
 ## Site Information
 

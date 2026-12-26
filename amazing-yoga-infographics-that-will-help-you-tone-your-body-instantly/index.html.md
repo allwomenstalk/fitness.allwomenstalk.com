@@ -1,12 +1,12 @@
 ---
-title: "36 Amazing Yoga Infographics That Will Help You Tone Your Body Instantly ..."
-description: "How Yoga Transforms Your Body; The Health Benefits of Meditation; How to do Sun Salutation; How to do Triangle Pose; Yoga for Your Mind"
+title: "36 Amazing Yoga Infographics That Will Help You Tone Your Body Instantly"
+description: "1. How Yoga Transforms Your Body Source: LOOK: How Yoga Changes Your 2."
 url: "https://fitness.allwomenstalk.com/amazing-yoga-infographics-that-will-help-you-tone-your-body-instantly/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 36 Amazing Yoga Infographics That Will Help You Tone Your Body Instantly ...
+# 36 Amazing Yoga Infographics That Will Help You Tone Your Body Instantly
 
 ## 1. How Yoga Transforms Your Body
 
@@ -210,14 +210,14 @@ _ Source: Yoga for Weight Loss_
 - [how many calories do you burn in a barre class](https://fitness.allwomenstalk.com/still-not-losing-weight-you-simply-must-try-a-barre-workout/)
 - [exercises for parkour](https://fitness.allwomenstalk.com/wild-workouts-parkour-inspired-exercises-anyone-can-try/)
 - [stretch marks from squats](https://fitness.allwomenstalk.com/get-slim-with-squats-heres-how-to-do-them-right/)
-- [eye of the tiger dance routine](https://fitness.allwomenstalk.com/eye-of-the-tiger-exercises-to-improve-your-agility/)
 - [elliptical workout for abs](https://fitness.allwomenstalk.com/one-machine-one-perfect-body-awesome-elliptical-workouts-you-must-see/)
 - [piyo workout plan](https://fitness.allwomenstalk.com/toned-body-infographics-you-need-to-look-at-now/)
-- [exercises to do in small spaces](https://fitness.allwomenstalk.com/excellent-workouts-you-can-do-in-small-spaces/)
 - [call me maybe squat challenge](https://fitness.allwomenstalk.com/exercisesto-achieve-a-kick-ass-booty-in-bikini-bottoms/)
 - [bells exercise](https://fitness.allwomenstalk.com/kettlebell-exercises-to-tone-every-inch-of-your-bod/)
-- [7 Yoga Poses That Will Score You Flat Abs in No Ti...](https://fitness.allwomenstalk.com/yoga-poses-that-will-score-you-flat-abs-in-no-time/)
-- [7 Effective Exercises That Change the Way Your Bod...](https://fitene.com/effective-exercises-that-change-the-way-your-body-burns-fat/)
+- [eye of the tiger dance routine](https://fitness.allwomenstalk.com/eye-of-the-tiger-exercises-to-improve-your-agility/)
+- [exercises to do in small spaces](https://fitness.allwomenstalk.com/excellent-workouts-you-can-do-in-small-spaces/)
+- [7 Yoga Poses That Will Score You Flat Abs in No Time](https://fitness.allwomenstalk.com/yoga-poses-that-will-score-you-flat-abs-in-no-time/)
+- [7 Effective Exercises That Change the Way Your Body Burns Fat](https://fitene.com/effective-exercises-that-change-the-way-your-body-burns-fat/)
 
 ## Site Information
 

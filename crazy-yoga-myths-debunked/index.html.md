@@ -1,12 +1,12 @@
 ---
-title: "7 Crazy Yoga Myths Debunked ..."
-description: "You're Not Flexible Enough; It's Not My Religion; It's Just for Women; Yoga Makes You Look Funny; It's Too Expensive"
+title: "7 Crazy Yoga Myths Debunked"
+description: "If you're like me, you've probably heard quite a few yoga myths from friends, family and strangers."
 url: "https://fitness.allwomenstalk.com/crazy-yoga-myths-debunked/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Crazy Yoga Myths Debunked ...
+# 7 Crazy Yoga Myths Debunked
 
 If you're like me, you've probably heard quite a few yoga myths from friends, family and strangers. I actually didn't even try yoga for a while because of some of those myths. The truth is, most of the yoga myths you've heard are wrong. They're usually said by people who've never tried it or went to one class and didn't like it. Give it a try yourself before writing it off.
 
@@ -43,17 +43,17 @@ Stop listening to the naysayers and give yoga a try if you want to. It's great f
 ## Related Posts
 
 - [do you even bootcamp](https://fitness.allwomenstalk.com/eye-opening-reasons-to-avoid-bootcamp-style-workouts/)
-- [dance exercise videos youtube](https://fitness.allwomenstalk.com/dances-that-will-tone-your-body/)
-- [cellulite workout plan](https://fitness.allwomenstalk.com/exercises-that-target-that-pesky-cellulite/)
 - [exercises for fighting](https://fitness.allwomenstalk.com/exercises-to-fight-flab/)
-- [don't starve trainer](https://fitness.allwomenstalk.com/myths-about-personal-trainers/)
-- [exercise to develop strength](https://fitness.allwomenstalk.com/exercises-to-develop-strength-without-packing-on-muscle/)
-- [after burn effect exercise](https://fitness.allwomenstalk.com/exercises-to-get-the-afterburn-effect/)
-- [hourglass waist exercises](https://fitness.allwomenstalk.com/exercises-to-trim-your-waist-give-you-an-hourglass-figure/)
+- [dance exercise videos youtube](https://fitness.allwomenstalk.com/dances-that-will-tone-your-body/)
 - [medicine ball core exercises](https://fitness.allwomenstalk.com/fun-exercises-using-a-medicine-ball/)
 - [fayalwan gym](https://fitness.allwomenstalk.com/types-of-gym-you-might-choose-from/)
-- [7 Yoga Poses for Beginners ...](https://health.allwomenstalk.com/yoga-poses-for-beginners/)
-- [10 Fab Yoga Poses ...](https://allwomenstalk.com/10-fab-yoga-poses/)
+- [exercise to develop strength](https://fitness.allwomenstalk.com/exercises-to-develop-strength-without-packing-on-muscle/)
+- [don't starve trainer](https://fitness.allwomenstalk.com/myths-about-personal-trainers/)
+- [cellulite workout plan](https://fitness.allwomenstalk.com/exercises-that-target-that-pesky-cellulite/)
+- [after burn effect exercise](https://fitness.allwomenstalk.com/exercises-to-get-the-afterburn-effect/)
+- [hourglass waist exercises](https://fitness.allwomenstalk.com/exercises-to-trim-your-waist-give-you-an-hourglass-figure/)
+- [7 Yoga Poses for Beginners](https://health.allwomenstalk.com/yoga-poses-for-beginners/)
+- [10 Fab Yoga Poses](https://allwomenstalk.com/10-fab-yoga-poses/)
 
 ## Site Information
 

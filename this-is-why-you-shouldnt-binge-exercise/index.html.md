@@ -1,12 +1,12 @@
 ---
-title: "This is Why Binge Exercise is Horrible for You for Girls Who Exercise Randomly ..."
-description: "You Are at Risk of Injury; Binge Exercising Can Cause Binge Eating; Dehydration Danger; Pace Your Motivation; Habits Take Time to Stick"
+title: "This is Why Binge Exercise is Horrible for You for Girls Who Exercise Randomly"
+description: "We know that regular exercise is essential to a healthy life. And the key phrase here is regular."
 url: "https://fitness.allwomenstalk.com/this-is-why-you-shouldnt-binge-exercise/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# This is Why Binge Exercise is Horrible for You for Girls Who Exercise Randomly ...
+# This is Why Binge Exercise is Horrible for You for Girls Who Exercise Randomly
 
 We know that regular exercise is essential to a healthy life. And the key phrase here is regular. And the other word to put with regular is moderate. Most experts generally agree optimal health comes from a balanced diet and 60 minutes of moderate daily exercise/activity. Being healthy doesn’t mean bingeing on exercise. Just like bingeing on anything else, taking exercise to the extreme can bring serious health issues. Yes – something that sounds good for you is actually bad for you! Binge exercising means working out to the point of extreme fatigue or lifting weights that aren’t suitable for your strength/power and here are the negative effects of doing so:
 
@@ -44,18 +44,18 @@ Did you ever think that exercise might not be so good for you?
 
 ## Related Posts
 
-- [best exercises for saddlebags](https://fitness.allwomenstalk.com/exercises-to-get-rid-of-saddlebags/)
-- [fueled by happy thoughts](https://fitness.allwomenstalk.com/positive-thoughts-to-fuel-your-workout/)
-- [miss america diet](https://fitness.allwomenstalk.com/fitness-tips-from-miss-americas-trainer/)
-- [lift yoga](https://fitness.allwomenstalk.com/yoga-poses-to-shape-and-lift-your-booty/)
-- [how to smell good after sweating at school](https://beauty.allwomenstalk.com/how-to-freshen-up-after-gym-class/)
 - [what to wear for gym class](https://fitness.allwomenstalk.com/how-you-can-actually-get-fit-during-your-pe-class/)
 - [tiptophealth](https://fitness.allwomenstalk.com/super-stretches-you-should-start-the-day-with/)
+- [how to smell good after sweating at school](https://beauty.allwomenstalk.com/how-to-freshen-up-after-gym-class/)
+- [best exercises for saddlebags](https://fitness.allwomenstalk.com/exercises-to-get-rid-of-saddlebags/)
+- [miss america diet](https://fitness.allwomenstalk.com/fitness-tips-from-miss-americas-trainer/)
+- [lift yoga](https://fitness.allwomenstalk.com/yoga-poses-to-shape-and-lift-your-booty/)
 - [morning gym motivation](https://fitness.allwomenstalk.com/the-trick-to-getting-the-ultimate-morning-workout/)
-- [how to get used to exercise](https://fitness.allwomenstalk.com/ways-to-get-used-to-exercising-in-the-a-m/)
 - [run without bra](https://fitness.allwomenstalk.com/dont-run-a-5k-without-these-things-in-your-bag/)
-- [This is What Happens when You Binge Watch TV ...](https://movies.allwomenstalk.com/this-is-what-happens-when-you-binge-watch-tv/)
-- [This is What Happens to Your Brain when You Exerci...](https://fitness.allwomenstalk.com/this-is-what-happens-to-your-brain-when-you-exercise/)
+- [fueled by happy thoughts](https://fitness.allwomenstalk.com/positive-thoughts-to-fuel-your-workout/)
+- [how to get used to exercise](https://fitness.allwomenstalk.com/ways-to-get-used-to-exercising-in-the-a-m/)
+- [This is What Happens when You Binge Watch TV](https://movies.allwomenstalk.com/this-is-what-happens-when-you-binge-watch-tv/)
+- [This is What Happens to Your Brain when You Exercise](https://fitness.allwomenstalk.com/this-is-what-happens-to-your-brain-when-you-exercise/)
 
 ## Site Information
 

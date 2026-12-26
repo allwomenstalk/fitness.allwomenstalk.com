@@ -1,12 +1,12 @@
 ---
-title: "7 Easy Exercises for Posture to Start Doing Today ..."
-description: "Strengthen Your Core; Strengthen Your Traps and Shoulders; Sit/Stand with Shoulders Back and down; Sleep with One Arm at Your Side or on Your Back"
+title: "7 Easy Exercises for Posture to Start Doing Today"
+description: "Practicing exercises for posture is really important because over time, poor posture takes a serious toll on your shoulders, spine, hips and knees."
 url: "https://fitness.allwomenstalk.com/easy-exercises-for-posture-to-start-doing-today/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Easy Exercises for Posture to Start Doing Today ...
+# 7 Easy Exercises for Posture to Start Doing Today
 
 Practicing exercises for posture is really important because over time, poor posture takes a serious toll on your shoulders, spine, hips and knees. In fact, it can cause many structural flaws that lead to back and joint pain, reduced flexibility, and compromised muscles- all of which limit your ability to build strength and burn fat. Here are some easy exercises for posture that will help you stand tall and proud!
 
@@ -42,18 +42,18 @@ Posture is something you don't really think about until you're in pain or you se
 
 ## Related Posts
 
-- [7 Ways to Avoid Gym Germs and Keep Yourself from G...](https://health.allwomenstalk.com/ways-to-avoid-gym-germs-and-keep-yourself-from-getting-sick/)
-- [7 Reasons to Start Going to a Weight Training Clas...](https://weightloss.allwomenstalk.com/reasons-to-start-going-to-a-weight-training-class/)
-- [7 Run Downs on How Running Rocks ...](https://running.allwomenstalk.com/run-downs-on-how-running-rocks/)
-- [7 Fitness Tips That I Live by Religiously ...](https://fitness.allwomenstalk.com/fitness-tips-that-i-live-by-religiously/)
-- [7 Ways to Be Your Own Personal Trainer ...](https://fitness.allwomenstalk.com/ways-to-be-your-own-personal-trainer/)
-- [7 Ways to Build Muscle and Lose Fat Simultaneously...](https://weightloss.allwomenstalk.com/ways-to-build-muscle-and-lose-fat-simultaneously/)
-- [7 Fitness Tips for Busy Moms That Are Having Troub...](https://fitness.allwomenstalk.com/fitness-tips-for-busy-moms-that-are-having-trouble-fitting-in-fitness/)
-- [7 Running Goals to Make for the New Year ...](https://running.allwomenstalk.com/running-goals-to-make-for-the-new-year/)
-- [7 Types of People Who Can Benefit from Yoga ...](https://health.allwomenstalk.com/types-of-people-who-can-benefit-from-yoga/)
-- [7 Fun Fitness Trends from Years Gone by ...](https://fitness.allwomenstalk.com/fun-fitness-trends-from-years-gone-by/)
-- [7 Exercises You Can do Sitting down ...](https://weightloss.allwomenstalk.com/7-exercises-you-can-do-sitting-down/)
-- [10 Effective Exercises to Try ...](https://fitene.com/10-effective-exercises-to-try/)
+- [7 Ways to Build Muscle and Lose Fat Simultaneously](https://weightloss.allwomenstalk.com/ways-to-build-muscle-and-lose-fat-simultaneously/)
+- [7 Reasons to Start Going to a Weight Training Class](https://weightloss.allwomenstalk.com/reasons-to-start-going-to-a-weight-training-class/)
+- [7 Fitness Tips That I Live by Religiously](https://fitness.allwomenstalk.com/fitness-tips-that-i-live-by-religiously/)
+- [7 Ways to Be Your Own Personal Trainer](https://fitness.allwomenstalk.com/ways-to-be-your-own-personal-trainer/)
+- [7 Running Goals to Make for the New Year](https://running.allwomenstalk.com/running-goals-to-make-for-the-new-year/)
+- [7 Run Downs on How Running Rocks](https://running.allwomenstalk.com/run-downs-on-how-running-rocks/)
+- [7 Fun Fitness Trends from Years Gone by](https://fitness.allwomenstalk.com/fun-fitness-trends-from-years-gone-by/)
+- [7 Ways to Avoid Gym Germs and Keep Yourself from Getting Sick](https://health.allwomenstalk.com/ways-to-avoid-gym-germs-and-keep-yourself-from-getting-sick/)
+- [7 Fitness Tips for Busy Moms That Are Having Trouble Finding Time](https://fitness.allwomenstalk.com/fitness-tips-for-busy-moms-that-are-having-trouble-fitting-in-fitness/)
+- [7 Types of People Who Can Benefit from Yoga](https://health.allwomenstalk.com/types-of-people-who-can-benefit-from-yoga/)
+- [7 Exercises You Can do Sitting down](https://weightloss.allwomenstalk.com/7-exercises-you-can-do-sitting-down/)
+- [10 Effective Exercises to Try](https://fitene.com/10-effective-exercises-to-try/)
 
 ## Site Information
 

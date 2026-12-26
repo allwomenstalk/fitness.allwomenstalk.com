@@ -1,12 +1,12 @@
 ---
-title: "What to do Today if You Worked out Hard Yesterday ..."
-description: "Rest; Stretch; Ice; Elevate; Massage"
+title: "What to do Today if You Worked out Hard Yesterday"
+description: "If you worked out super hard yesterday you are probably thinking today would be a good day to take off but this is not always the case."
 url: "https://fitness.allwomenstalk.com/what-to-do-today-if-you-worked-out-hard-yesterday/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2024-04-23"
 ---
 
-# What to do Today if You Worked out Hard Yesterday ...
+# What to do Today if You Worked out Hard Yesterday
 
 If you worked out super hard yesterday you are probably thinking today would be a good day to take off but this is not always the case. It really depends on what you did for your workout and also how your body responds to recovery since everyone is different. To figure out what works and what does not, try all of these solutions and choose to do what works best for you. Rest, stretch, ice, elevate, massage or even focus on a different muscle group to alleviate soreness and expedite muscle recovery. The quicker you recover the sooner you will be back exercising strong and happily!
 
@@ -42,18 +42,18 @@ So now that you know what to do after you worked out super hard. Are you ready t
 
 ## Related Posts
 
-- [getting out of breath](https://fitness.allwomenstalk.com/exercises-for-women-who-get-out-of-breath-easily/)
-- [fit gurls](https://fitness.allwomenstalk.com/fit-girls-do-these-things-each-and-every-morning/)
+- [mega legs workout](https://fitness.allwomenstalk.com/workouts-thatll-burn-away-all-those-calories/)
+- [best way to burn calories on treadmill](https://fitness.allwomenstalk.com/how-to-burn-more-calories-on-the-treadmill-than-usual/)
 - [squat types](https://fitness.allwomenstalk.com/different-squat-variations-for-a-killer-derrier/)
-- [curvy toned body goals female](https://fitness.allwomenstalk.com/the-most-intense-exercises-for-short-girls/)
+- [fit gurls](https://fitness.allwomenstalk.com/fit-girls-do-these-things-each-and-every-morning/)
+- [stress burn calories](https://fitness.allwomenstalk.com/workouts-thatll-burn-stress-and-calories-at-the-same-time/)
+- [getting out of breath](https://fitness.allwomenstalk.com/exercises-for-women-who-get-out-of-breath-easily/)
+- [squad gym exercises](https://fitness.allwomenstalk.com/this-is-how-fit-girls-get-addicted-to-exercise/)
 - [jillian michael](https://fitness.allwomenstalk.com/jillian-michaels-best-fitness-tips-of-all-time/)
 - [killer core workout](https://fitness.allwomenstalk.com/tough-exercises-for-girls-who-want-defined-abs/)
-- [stress burn calories](https://fitness.allwomenstalk.com/workouts-thatll-burn-stress-and-calories-at-the-same-time/)
-- [squad gym exercises](https://fitness.allwomenstalk.com/this-is-how-fit-girls-get-addicted-to-exercise/)
-- [best way to burn calories on treadmill](https://fitness.allwomenstalk.com/how-to-burn-more-calories-on-the-treadmill-than-usual/)
-- [mega legs workout](https://fitness.allwomenstalk.com/workouts-thatll-burn-away-all-those-calories/)
-- [9 Ways to Motivate Yourself to Work out Every Day ...](https://allwomenstalk.com/9-ways-to-motivate-yourself-to-work-out-every-day/)
-- [7 Recommended Post-Workout Activities ...](https://allwomenstalk.com/7-recommended-post-workout-activities/)
+- [curvy toned body goals female](https://fitness.allwomenstalk.com/the-most-intense-exercises-for-short-girls/)
+- [9 Ways to Motivate Yourself to Work out Every Day](https://allwomenstalk.com/9-ways-to-motivate-yourself-to-work-out-every-day/)
+- [7 Recommended Post-Workout Activities](https://allwomenstalk.com/7-recommended-post-workout-activities/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Small Dorm Rooms Are No Match for These Fun and Effective Exercises ..."
-description: "Squats; Planks; Sit-Ups; Butt Kicks; Simple Weight Lifting"
+title: "Small Dorm Rooms Are No Match for These Fun and Effective Exercises"
+description: "Staying fit at college doesn't have to be a challenge with these exercises for small dorm rooms."
 url: "https://fitness.allwomenstalk.com/excellent-exercises-perfect-for-small-dorm-rooms/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# Small Dorm Rooms Are No Match for These Fun and Effective Exercises ...
+# Small Dorm Rooms Are No Match for These Fun and Effective Exercises
 
 Staying fit at college doesn't have to be a challenge with these exercises for small dorm rooms. You honestly don't need a large space to get a full body workout. Even if you have the most hectic schedules, these exercises for small dorm rooms are simple, fast and effective. Add these to all the walking you do on campus and you'll look and feel amazing.
 
@@ -42,18 +42,18 @@ College isn't an excuse not to exercise. While your food choices might be abysma
 
 ## Related Posts
 
-- [active activities for couples](https://love.allwomenstalk.com/active-date-ideas-thatll-help-you-both-get-fit-while-having-fun/)
-- [rewards to give yourself](https://fitness.allwomenstalk.com/excellent-exercise-rewards-to-keep-you-motivated/)
-- [how to get rid of bingo wings](https://fitness.allwomenstalk.com/the-best-exercises-to-tone-your-arms-to-prevent-bingo-wings/)
-- [does jump rope build calves](https://fitness.allwomenstalk.com/awesome-exercises-for-curvaceous-calves/)
-- [yoga sore legs](https://fitness.allwomenstalk.com/soothe-your-sore-muscles-with-these-yoga-inspired-stretches/)
-- [can you lose weight jumping on a trampoline](https://fitness.allwomenstalk.com/super-easy-trampoline-exercises-to-boost-weight-loss/)
 - [i'm too lazy to exercise](https://funny.allwomenstalk.com/jokes-that-poke-fun-at-exercising-for-when-youre-feeling-lazy/)
+- [yoga sore legs](https://fitness.allwomenstalk.com/soothe-your-sore-muscles-with-these-yoga-inspired-stretches/)
+- [rewards to give yourself](https://fitness.allwomenstalk.com/excellent-exercise-rewards-to-keep-you-motivated/)
+- [can you lose weight jumping on a trampoline](https://fitness.allwomenstalk.com/super-easy-trampoline-exercises-to-boost-weight-loss/)
+- [active activities for couples](https://love.allwomenstalk.com/active-date-ideas-thatll-help-you-both-get-fit-while-having-fun/)
 - [best drugstore pre workout](https://fitness.allwomenstalk.com/great-ways-to-relax-before-working-out/)
 - [how to get rid of muffin top in a week](https://fitness.allwomenstalk.com/exercises-to-banish-that-muffin-top/)
+- [does jump rope build calves](https://fitness.allwomenstalk.com/awesome-exercises-for-curvaceous-calves/)
+- [how to get rid of bingo wings](https://fitness.allwomenstalk.com/the-best-exercises-to-tone-your-arms-to-prevent-bingo-wings/)
 - [oblique exercises love handles](https://fitness.allwomenstalk.com/exercises-to-lose-those-love-handles/)
-- [7 Unexpected Places to Sneak in a Workout ...](https://health.allwomenstalk.com/unexpected-places-to-sneak-in-a-workout/)
-- [8 Easy Exercises to do Anywhere ...](https://health.allwomenstalk.com/easy-exercises-to-do-anywhere/)
+- [7 Unexpected Places to Sneak in a Workout](https://health.allwomenstalk.com/unexpected-places-to-sneak-in-a-workout/)
+- [8 Easy Exercises to do Anywhere](https://health.allwomenstalk.com/easy-exercises-to-do-anywhere/)
 
 ## Site Information
 

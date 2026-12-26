@@ -1,12 +1,12 @@
 ---
-title: "Workouts to do in the Commercial Breaks for Girls Who Don't Want to Be Couch Potatoes ..."
-description: "First Commercial Break; Second Commercial Break; Third Commercial Break; Fourth Commercial Break; Fifth Commercial Break"
+title: "Workouts to do in the Commercial Breaks for Girls Who Don't Want to Be Couch Potatoes"
+description: "With your crazy busy schedule with appointments, deadlines and running every which way, you may find it tough to squeeze in your workout."
 url: "https://fitness.allwomenstalk.com/workouts-to-do-in-the-commercial-breaks-for-girls-who-dont-want-to-be-couch-potatoes/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Workouts to do in the Commercial Breaks for Girls Who Don't Want to Be Couch Potatoes ...
+# Workouts to do in the Commercial Breaks for Girls Who Don't Want to Be Couch Potatoes
 
 With your crazy busy schedule with appointments, deadlines and running every which way, you may find it tough to squeeze in your workout. After a long day you find yourself longing to relax and watch your favorite show and I don’t blame you. But before you feel destined to miss your workout, think outside the box and exercise during the commercial breaks. In a one hour show you can have up to 7 commercial breaks that are up to 3 minutes each so check out moves to help you get in shape during your nightly show! Ready, set, fit time!
 
@@ -42,18 +42,18 @@ Congratulations because you made it and now it is time to relax and enjoy the en
 
 ## Related Posts
 
-- [walking for 30 minutes every day](https://fitness.allwomenstalk.com/this-is-why-you-should-walk-for-3-0-minutes-every-day/)
-- [Hacks to Burn More Calories on Your Walks ...](https://weightloss.allwomenstalk.com/hacks-to-burn-more-calories-on-your-walks-2/)
-- [best apps for athletes](https://apps.allwomenstalk.com/apps-olympic-athletes-use-for-girls-who-want-their-bodies-to-be-fit-af/)
-- [7 Workout Warm upand Cool down Mistakes Most Peopl...](https://fitness.allwomenstalk.com/workout-warm-upand-cool-down-mistakes-most-people-make/)
-- [This is Why It's Easier Getting in Shape in the Fa...](https://fitness.allwomenstalk.com/this-is-why-its-easier-getting-in-shape-in-the-fall-than-other-seasons/)
+- [Hacks to Burn More Calories on Your Walks](https://weightloss.allwomenstalk.com/hacks-to-burn-more-calories-on-your-walks-2/)
 - [the beginning of every workout should start with](https://fitness.allwomenstalk.com/things-you-should-do-before-every-workout/)
-- [7 Scientific Reasons to Start Working out Right No...](https://fitness.allwomenstalk.com/scientifically-proven-reasons-to-get-up-and-start-working-out-right-now/)
-- [Olympian Approved Tips for People Who Want to Be t...](https://running.allwomenstalk.com/olympian-approved-tips-for-people-who-want-to-be-the-best-runners/)
-- [Ways to Take Your Cardio to the Next Level with Ju...](https://fitness.allwomenstalk.com/ways-to-take-your-cardio-to-the-next-level-with-just-lb-dumbbells/)
-- [Workouts for Weight Loss That Use Your Body Weight...](https://weightloss.allwomenstalk.com/workouts-for-weight-loss-that-use-your-body-weight-no-equipment-necessary/)
-- [Have Fun While Getting Fit - Exercises to do While...](https://fitness.allwomenstalk.com/have-fun-while-getting-fit-exercises-to-do-while-watching-tv/)
-- [Bump up Your Workouts with These Killer Athletic E...](https://fitness.allwomenstalk.com/bump-up-your-workouts-with-these-killer-athletic-exercises/)
+- [Ways to Take Your Cardio to the Next Level with Just 5 Lb Dumbbells](https://fitness.allwomenstalk.com/ways-to-take-your-cardio-to-the-next-level-with-just-lb-dumbbells/)
+- [7 Workout Warm upand Cool down Mistakes Most People Make](https://fitness.allwomenstalk.com/workout-warm-upand-cool-down-mistakes-most-people-make/)
+- [Workouts for Weight Loss That Use Your Body Weight-No Equipment Necessary](https://weightloss.allwomenstalk.com/workouts-for-weight-loss-that-use-your-body-weight-no-equipment-necessary/)
+- [walking for 30 minutes every day](https://fitness.allwomenstalk.com/this-is-why-you-should-walk-for-3-0-minutes-every-day/)
+- [Olympian Approved Tips for People Who Want to Be the Best Runners](https://running.allwomenstalk.com/olympian-approved-tips-for-people-who-want-to-be-the-best-runners/)
+- [This is Why It's Easier Getting in Shape in the Fall than Other Seasons](https://fitness.allwomenstalk.com/this-is-why-its-easier-getting-in-shape-in-the-fall-than-other-seasons/)
+- [7 Scientific Reasons to Start Working out Right Now for Girls Who Don't](https://fitness.allwomenstalk.com/scientifically-proven-reasons-to-get-up-and-start-working-out-right-now/)
+- [best apps for athletes](https://apps.allwomenstalk.com/apps-olympic-athletes-use-for-girls-who-want-their-bodies-to-be-fit-af/)
+- [Have Fun While Getting Fit - Exercises to do While Watching TV](https://fitness.allwomenstalk.com/have-fun-while-getting-fit-exercises-to-do-while-watching-tv/)
+- [Bump up Your Workouts with These Killer Athletic Exercises](https://fitness.allwomenstalk.com/bump-up-your-workouts-with-these-killer-athletic-exercises/)
 
 ## Site Information
 

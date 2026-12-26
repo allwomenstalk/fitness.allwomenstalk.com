@@ -1,12 +1,12 @@
 ---
-title: "5 Cool Pilates Exercises You Can do without a Reformer ..."
-description: "Core - Toe Taps; Back - T Press; Hips and Glutes - Bridge with a Leg Lift; Arms - Arm Circles; Cool down"
+title: "5 Cool Pilates Exercises You Can do without a Reformer"
+description: "Need some Pilates exercises without a reformer ?"
 url: "https://fitness.allwomenstalk.com/pilates-exercises-without-a-reformer/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 5 Cool Pilates Exercises You Can do without a Reformer ...
+# 5 Cool Pilates Exercises You Can do without a Reformer
 
 Need some **Pilates exercises without a reformer**?
 
@@ -36,18 +36,18 @@ Like yoga, Pilates practice is big on a cool down to complete all workouts. Find
 
 ## Related Posts
 
-- [30 day core challenge](https://money.allwomenstalk.com/being-a-contractor-versus-being-an-employee/)
-- [is 10000 steps a day realistic](https://fitness.allwomenstalk.com/realistic-ways-to-achieve-10000-steps-daily/)
-- [bustymeaning](https://fitness.allwomenstalk.com/fitness-tips-for-busty-girls/)
-- [8 pack abs woman](https://fitness.allwomenstalk.com/ways-to-motivate-yourself-to-work-out/)
-- [best workout from home programs](https://fitness.allwomenstalk.com/best-home-workout-programs/)
 - [health fitness products](https://fitness.allwomenstalk.com/fitness-products-that-inspire-healthy-habits/)
-- [best weight loss workout videos](https://fitness.allwomenstalk.com/youtube-workout-videos-that-get-results/)
-- [how to get back in shape after holidays](https://fitness.allwomenstalk.com/tips-for-getting-back-into-your-fitness-routine-after-the-holidays/)
-- [how to change up your workout routine](https://fitness.allwomenstalk.com/ways-to-change-up-your-fitness-routine/)
+- [8 pack abs woman](https://fitness.allwomenstalk.com/ways-to-motivate-yourself-to-work-out/)
+- [is 10000 steps a day realistic](https://fitness.allwomenstalk.com/realistic-ways-to-achieve-10000-steps-daily/)
 - [how to get tighter abs](https://fitness.allwomenstalk.com/ways-to-tighten-your-abs/)
-- [7 Exercises You Can do Sitting down ...](https://weightloss.allwomenstalk.com/7-exercises-you-can-do-sitting-down/)
-- [8 Ways to Get Fit without Going to the Gym ...](https://allwomenstalk.com/8-ways-to-get-fit-without-going-to-the-gym/)
+- [how to get back in shape after holidays](https://fitness.allwomenstalk.com/tips-for-getting-back-into-your-fitness-routine-after-the-holidays/)
+- [30 day core challenge](https://money.allwomenstalk.com/being-a-contractor-versus-being-an-employee/)
+- [bustymeaning](https://fitness.allwomenstalk.com/fitness-tips-for-busty-girls/)
+- [how to change up your workout routine](https://fitness.allwomenstalk.com/ways-to-change-up-your-fitness-routine/)
+- [best weight loss workout videos](https://fitness.allwomenstalk.com/youtube-workout-videos-that-get-results/)
+- [best workout from home programs](https://fitness.allwomenstalk.com/best-home-workout-programs/)
+- [7 Exercises You Can do Sitting down](https://weightloss.allwomenstalk.com/7-exercises-you-can-do-sitting-down/)
+- [8 Ways to Get Fit without Going to the Gym](https://allwomenstalk.com/8-ways-to-get-fit-without-going-to-the-gym/)
 
 ## Site Information
 

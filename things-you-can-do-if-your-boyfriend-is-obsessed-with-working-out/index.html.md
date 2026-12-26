@@ -1,12 +1,12 @@
 ---
-title: "7 Things You Can do if Your Boyfriend is Obsessed with Working out ..."
-description: "Pay Attention to Why; Confront Him about It; Listen to Him; Join Him; Get Active Together"
+title: "7 Things You Can do if Your Boyfriend is Obsessed with Working out"
+description: "Working out each day is one of the best things you can do for your brain and body, but if your boyfriend is obsessed with working out, I understand it…"
 url: "https://fitness.allwomenstalk.com/things-you-can-do-if-your-boyfriend-is-obsessed-with-working-out/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2024-03-07"
 ---
 
-# 7 Things You Can do if Your Boyfriend is Obsessed with Working out ...
+# 7 Things You Can do if Your Boyfriend is Obsessed with Working out
 
 Working out each day is one of the best things you can do for your brain and body, but if your boyfriend is obsessed with working out, I understand it might drive you a little crazy. While working out is great for both men and women, it can get out of hand for anyone. I’ve experienced firsthand what it’s like to let exercise take control of your life, and have dated many guys who have had the same issue. Spending more than an hour and a half a day at a gym or at home, working out every single day, is taking it to extremes. Unless you’re preparing for a huge event like a race, marathon, or a fitness competition, working out in extremes isn’t healthy for your mind and body. If your boyfriend is obsessed with working out, then consider some of these tips below to help get your man back in balance and back with you!
 
@@ -42,18 +42,18 @@ I think that men working out to achieve a healthy, physically fit body is a grea
 
 ## Related Posts
 
-- [how to be a yoga instructor](https://fitness.allwomenstalk.com/ways-to-teach-yourself-yoga-without-any-experience/)
-- [girls back muscle](https://fitness.allwomenstalk.com/places-your-muscles-hurt-after-working-out-and-why/)
-- [easy exercises to do while watching tv](https://fitness.allwomenstalk.com/workouts-to-do-while-watching-tv/)
 - [oblivion pre workout](https://fitness.allwomenstalk.com/fat-burning-exercises-to-blast-those-bulges-into-oblivion/)
-- [i need a gym trainer](https://fitness.allwomenstalk.com/reasons-you-dont-need-a-personal-trainer/)
 - [get ready for work](https://fitness.allwomenstalk.com/things-to-remember-if-you-have-to-get-ready-at-the-gym/)
 - [good excersises](https://fitness.allwomenstalk.com/fab-ab-tips-so-you-can-achieve-a-flat-stomach/)
-- [how to push yourself to workout](https://fitness.allwomenstalk.com/reasons-to-push-yourself-in-your-workout/)
+- [how to be a yoga instructor](https://fitness.allwomenstalk.com/ways-to-teach-yourself-yoga-without-any-experience/)
 - [sting workout routine](https://fitness.allwomenstalk.com/effective-fusion-workout-routines-to-try-in-the-coming-year/)
+- [i need a gym trainer](https://fitness.allwomenstalk.com/reasons-you-dont-need-a-personal-trainer/)
+- [girls back muscle](https://fitness.allwomenstalk.com/places-your-muscles-hurt-after-working-out-and-why/)
+- [easy exercises to do while watching tv](https://fitness.allwomenstalk.com/workouts-to-do-while-watching-tv/)
 - [bingo wing exercises with resistance bands](https://fitness.allwomenstalk.com/best-exercises-to-banish-those-bingo-wings/)
+- [how to push yourself to workout](https://fitness.allwomenstalk.com/reasons-to-push-yourself-in-your-workout/)
 - [10 Ways to Deal with a Jealous Boyfriend](https://allwomenstalk.com/10-ways-to-deal-with-a-jealous-boyfriend/)
-- [25 Ways to Deal with a Jealous Boyfriend ...](https://allwomenstalk.com/10-ways-to-deal-with-a-jealous-boyfriend-3/)
+- [25 Ways to Deal with a Jealous Boyfriend](https://allwomenstalk.com/10-ways-to-deal-with-a-jealous-boyfriend-3/)
 
 ## Site Information
 

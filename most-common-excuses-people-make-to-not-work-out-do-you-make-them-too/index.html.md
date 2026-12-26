@@ -1,12 +1,12 @@
 ---
-title: "Most Common Exercise Excuses People Make for Not Working out ..."
-description: "No Time; Too Tired; Boring; No Motivation; The Kids"
+title: "Most Common Exercise Excuses People Make for Not Working out"
+description: "Yes! I am guilty – all the time."
 url: "https://fitness.allwomenstalk.com/most-common-excuses-people-make-to-not-work-out-do-you-make-them-too/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2023-06-07"
 ---
 
-# Most Common Exercise Excuses People Make for Not Working out ...
+# Most Common Exercise Excuses People Make for Not Working out
 
 Yes! I am guilty – all the time. I have to admit that I try and find the most creative excuses for not working out because then at least I can console myself with the idea that I’m exercising my brain. But seriously, making excuses to not work out is just negative behavior for your health and well-being. What’s your favorite excuse for not exercising?
 
@@ -210,18 +210,18 @@ Even if my workoput clothes were clean, I couldn't go to the gym anyway, 'cos I'
 
 ## Related Posts
 
-- [los angeles dance cardio classes](https://fitness.allwomenstalk.com/sign-up-for-these-dance-cardio-classes/)
-- [mega legs workout](https://fitness.allwomenstalk.com/workouts-thatll-burn-away-all-those-calories/)
-- [is golf a workout](https://fitness.allwomenstalk.com/can-golf-give-you-a-good-workout/)
-- [does holding the handles on a treadmill](https://fitness.allwomenstalk.com/stop-making-these-amateur-treadmill-mistakes/)
-- [skinny personal trainer](https://fitness.allwomenstalk.com/ask-your-personal-trainer-these-questions-before-hiring-her/)
-- [i worked out today](https://fitness.allwomenstalk.com/what-to-do-today-if-you-worked-out-hard-yesterday/)
 - [treadmill running video](https://fitness.allwomenstalk.com/the-best-videos-to-make-time-fly-on-the-treadmill/)
-- [workout for long legs](https://fitness.allwomenstalk.com/the-most-intense-exercises-for-tall-girls/)
-- [kate hudson fit](https://fitness.allwomenstalk.com/how-to-get-in-shape-like-kate-hudson-did/)
 - [dog stretching in front of you](https://fitness.allwomenstalk.com/read-these-exercise-infographics-to-get-in-better-shape/)
-- [Workout Tips: 7 Incredibly Bad and Feeble Excuses ...](https://health.allwomenstalk.com/workout-tips-incredibly-bad-and-feeble-excuses-to-skip-exercise/)
-- [7 Dumb Excuses to Avoid Exercise ...](https://health.allwomenstalk.com/dumb-excuses-to-avoid-exercise/)
+- [los angeles dance cardio classes](https://fitness.allwomenstalk.com/sign-up-for-these-dance-cardio-classes/)
+- [kate hudson fit](https://fitness.allwomenstalk.com/how-to-get-in-shape-like-kate-hudson-did/)
+- [does holding the handles on a treadmill](https://fitness.allwomenstalk.com/stop-making-these-amateur-treadmill-mistakes/)
+- [is golf a workout](https://fitness.allwomenstalk.com/can-golf-give-you-a-good-workout/)
+- [skinny personal trainer](https://fitness.allwomenstalk.com/ask-your-personal-trainer-these-questions-before-hiring-her/)
+- [workout for long legs](https://fitness.allwomenstalk.com/the-most-intense-exercises-for-tall-girls/)
+- [i worked out today](https://fitness.allwomenstalk.com/what-to-do-today-if-you-worked-out-hard-yesterday/)
+- [mega legs workout](https://fitness.allwomenstalk.com/workouts-thatll-burn-away-all-those-calories/)
+- [Workout Tips: 7 Incredibly Bad and Feeble Excuses to Skip Exercise](https://health.allwomenstalk.com/workout-tips-incredibly-bad-and-feeble-excuses-to-skip-exercise/)
+- [7 Dumb Excuses to Avoid Exercise](https://health.allwomenstalk.com/dumb-excuses-to-avoid-exercise/)
 
 ## Site Information
 

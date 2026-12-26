@@ -1,12 +1,12 @@
 ---
-title: "Get Slim with Squats: Here's How to do Them Right ..."
-description: "Weight in the Heels is the Proper Form for a Squat; Drop It Low so That You Can Really Feel the Burn; Keep Your Posture up to Avoid an Injury"
+title: "Get Slim with Squats: Here's How to do Them Right"
+description: "If you have been running countless hours in hopes of thinner thighs and you're still not achieving your goal results, you may want to switch up your…"
 url: "https://fitness.allwomenstalk.com/get-slim-with-squats-heres-how-to-do-them-right/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Get Slim with Squats: Here's How to do Them Right ...
+# Get Slim with Squats: Here's How to do Them Right
 
 If you have been running countless hours in hopes of thinner thighs and you're still not achieving your goal results, you may want to switch up your routine and do squats. Squats are an ultra-effective exercise to work your larger muscle groups and elevate your metabolic rate. When we think of slimming our body we think of cardio but squats can have you headed to the store to shop for a smaller size. Since squats are a compound exercise, they work several muscle groups at once rather than individually, resulting in building lean muscle mass. This lean muscle mass will help you to slim down from head to toe because this helps boosts your metabolism. Not convinced? Then check out my tips to perfect your form and help you can get slim with squats!
 
@@ -43,17 +43,17 @@ Now, with these tips to perfect your form, are you ready to squat yourself slim?
 ## Related Posts
 
 - [elliptical workout for abs](https://fitness.allwomenstalk.com/one-machine-one-perfect-body-awesome-elliptical-workouts-you-must-see/)
+- [piyo workout plan](https://fitness.allwomenstalk.com/toned-body-infographics-you-need-to-look-at-now/)
+- [call me maybe squat challenge](https://fitness.allwomenstalk.com/exercisesto-achieve-a-kick-ass-booty-in-bikini-bottoms/)
 - [bells exercise](https://fitness.allwomenstalk.com/kettlebell-exercises-to-tone-every-inch-of-your-bod/)
+- [eye of the tiger dance routine](https://fitness.allwomenstalk.com/eye-of-the-tiger-exercises-to-improve-your-agility/)
 - [exercises to do in small spaces](https://fitness.allwomenstalk.com/excellent-workouts-you-can-do-in-small-spaces/)
-- [foam roll workout](https://fitness.allwomenstalk.com/lets-roll-these-foam-roller-exercises-are-fun/)
 - [development of abs](https://fitness.allwomenstalk.com/workouts-to-achieve-muscle-development-in-your-abs/)
 - [healthy gym lunches](https://food.allwomenstalk.com/lunches-to-launch-you-through-your-evening-workout/)
-- [eye of the tiger dance routine](https://fitness.allwomenstalk.com/eye-of-the-tiger-exercises-to-improve-your-agility/)
 - [feel the burn quotes](https://fitness.allwomenstalk.com/does-giggling-burn-calories-find-out-with-these-funny-workout-quotes/)
-- [call me maybe squat challenge](https://fitness.allwomenstalk.com/exercisesto-achieve-a-kick-ass-booty-in-bikini-bottoms/)
-- [piyo workout plan](https://fitness.allwomenstalk.com/toned-body-infographics-you-need-to-look-at-now/)
-- [7 Quick Exercises to Get You in Shape ...](https://weightloss.allwomenstalk.com/quick-exercises-to-get-you-in-shape/)
-- [7 Easy Moves to Tone and Tighten Your Bum ...](https://weightloss.allwomenstalk.com/easy-moves-to-tone-and-tighten-your-bum/)
+- [foam roll workout](https://fitness.allwomenstalk.com/lets-roll-these-foam-roller-exercises-are-fun/)
+- [7 Quick Exercises to Get You in Shape](https://weightloss.allwomenstalk.com/quick-exercises-to-get-you-in-shape/)
+- [7 Easy Moves to Tone and Tighten Your Bum](https://weightloss.allwomenstalk.com/easy-moves-to-tone-and-tighten-your-bum/)
 
 ## Site Information
 

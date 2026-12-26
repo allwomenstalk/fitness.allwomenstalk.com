@@ -1,12 +1,12 @@
 ---
-title: "Lazy Girl's Guide to Becoming an Exercise Addict ️ ..."
-description: "Get up and Get Going; Become Consistent; Double up Two Days a Week; Make Fit Friends; Sign up for a New Challenge"
+title: "Lazy Girl's Guide to Becoming an Exercise Addict ️"
+description: "As a certified trainer, health writer and fitness enthusiast I have made it my life to help people to become fit while including fitness and health in my…"
 url: "https://fitness.allwomenstalk.com/follow-this-guide-to-become-an-exercise-addict/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2024-08-02"
 ---
 
-# Lazy Girl's Guide to Becoming an Exercise Addict ️ ...
+# Lazy Girl's Guide to Becoming an Exercise Addict ️
 
 As a certified trainer, health writer and fitness enthusiast I have made it my life to help people to become fit while including fitness and health in my daily life. My job is to inspire others not just during our sessions or through articles but to be the daily voice in your head to get you going even when I am not there to push you. In my own daily life as a mom of three it is not always easy to find time but I always make time. So let me share with you my tips so I can help you to become and exercise addict. You will find pleasure in your workouts and even find yourself craving this each day. So follow this guide to get you going:
 
@@ -59,17 +59,17 @@ So now that you are ready to become addicted to bettering your body, energy and 
 ## Related Posts
 
 - [does dancing burn more calories than running](https://fitness.allwomenstalk.com/exercises-thatll-burn-more-fat-than-running-would/)
-- [getfit tv](https://fitness.allwomenstalk.com/get-fit-while-watching-tv-downton-abbey-edition/)
-- [quick workouts for busy moms](https://fitness.allwomenstalk.com/a-quiet-at-home-workout-to-try-today/)
-- [10 reasons that motivates you to do exercise](https://fitness.allwomenstalk.com/how-to-motivate-yourself-to-work-out-early-in-the-morn/)
-- [weight loss puffer](https://fitness.allwomenstalk.com/myths-you-shouldnt-keep-believing-about-exercise/)
 - [does rocking back and forth burn calories](https://fitness.allwomenstalk.com/these-exercises-will-burn-more-calories-than-you-can-believe/)
-- [Watch a Hot Aussie Give a 5 Minute ⏱ Workout ...](https://fitness.allwomenstalk.com/watch-a-hot-aussie-give-you-a-minute-body-workout/)
 - [why is the 3 finger salute in hunger games bad](https://fitness.allwomenstalk.com/can-you-complete-this-hunger-games-fitness-challenge/)
 - [eres fitness](https://fitness.allwomenstalk.com/stay-fit-by-stealing-these-tricks-from-men/)
+- [10 reasons that motivates you to do exercise](https://fitness.allwomenstalk.com/how-to-motivate-yourself-to-work-out-early-in-the-morn/)
+- [Watch a Hot Aussie Give a 5 Minute ⏱ Workout](https://fitness.allwomenstalk.com/watch-a-hot-aussie-give-you-a-minute-body-workout/)
+- [quick workouts for busy moms](https://fitness.allwomenstalk.com/a-quiet-at-home-workout-to-try-today/)
+- [weight loss puffer](https://fitness.allwomenstalk.com/myths-you-shouldnt-keep-believing-about-exercise/)
+- [getfit tv](https://fitness.allwomenstalk.com/get-fit-while-watching-tv-downton-abbey-edition/)
 - [brazillian workout](https://fitness.allwomenstalk.com/boost-your-booty-with-this-minute-workout/)
-- [The Busy Girl's Guide to Starting Yoga ...](https://health.allwomenstalk.com/the-busy-girls-guide-to-starting-yoga/)
-- [How Lazy Ladies Can Motivate Themselves to Work ou...](https://fitness.allwomenstalk.com/how-lazy-ladies-can-motivate-themselves-to-work-out/)
+- [The Busy Girl's Guide to Starting Yoga](https://health.allwomenstalk.com/the-busy-girls-guide-to-starting-yoga/)
+- [How Lazy Ladies Can Motivate Themselves to Work out](https://fitness.allwomenstalk.com/how-lazy-ladies-can-motivate-themselves-to-work-out/)
 
 ## Site Information
 

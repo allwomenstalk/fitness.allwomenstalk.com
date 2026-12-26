@@ -1,12 +1,12 @@
 ---
-title: "7 Common Fitness Myths Busted by Your Trainer ..."
-description: "Always Stretch before a Workout; To Recover Have a Post Workout Protein Shake or Bar; Walking Will Help You Lose Weight"
+title: "7 Common Fitness Myths Busted by Your Trainer"
+description: "Being in the fitness industry for over ten years, I have run into quite a number of fitness myths and today I will bust a few of them."
 url: "https://fitness.allwomenstalk.com/common-fitness-myths-busted-by-your-trainer/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Common Fitness Myths Busted by Your Trainer ...
+# 7 Common Fitness Myths Busted by Your Trainer
 
 Being in the fitness industry for over ten years, I have run into quite a number of fitness myths and today I will bust a few of them. Just like a rumor, when people hear incorrect information repeatedly they often have trouble separating fact from fiction. I will break down a few of these myths to reveal the truth because it drives me crazy when people are misinformed. I am here to help you as your trainer and fitness friend. And this correct information will help you to achieve even better fitness and health results! Here are several fitness myths debunked:
 
@@ -42,17 +42,17 @@ Hope these fitness myths have helped you to achieve even more results and feel s
 
 ## Related Posts
 
-- [exercises for your abs](https://fitness.allwomenstalk.com/exercises-for-your-abs-that-will-give-you-the-look-you-crave/)
-- [7 Fitness Tips for Busy Moms to Get You Back on Tr...](https://fitness.allwomenstalk.com/fitness-tips-for-busy-moms-to-get-you-back-on-track/)
-- [7 Effective Exercises for the Best Legs a Girl Can...](https://fitness.allwomenstalk.com/effective-exercises-for-the-best-legs-a-girl-can-have/)
-- [7 Everyday Items for Your Budget Home Gym ...](https://health.allwomenstalk.com/everyday-items-for-your-budget-home-gym/)
-- [how to be my own personal trainer](https://health.allwomenstalk.com/realistic-ways-to-be-your-own-personal-trainer/)
-- [7 Things to Look for in a Workout Program so You A...](https://weightloss.allwomenstalk.com/things-to-look-for-in-a-workout-program-so-you-achieve-results/)
-- [7 Benefits of Exercising Outdoors That You Should ...](https://fitene.com/benefits-of-exercising-outdoors-that-you-should-be-aware-of/)
-- [7 Easy and Fun Hula Hoop Exercises ...](https://weightloss.allwomenstalk.com/easy-and-fun-hula-hoop-exercises/)
-- [7 Reasons Walking is the Perfect Exercise ...](https://fitness.allwomenstalk.com/reasons-walking-is-the-perfect-exercise/)
+- [7 Things to Look for in a Workout Program so You Achieve Results](https://weightloss.allwomenstalk.com/things-to-look-for-in-a-workout-program-so-you-achieve-results/)
+- [7 Fitness Tips for Busy Moms to Get You Back on Track](https://fitness.allwomenstalk.com/fitness-tips-for-busy-moms-to-get-you-back-on-track/)
+- [7 Effective Exercises for the Best Legs a Girl Can Have](https://fitness.allwomenstalk.com/effective-exercises-for-the-best-legs-a-girl-can-have/)
+- [7 Easy and Fun Hula Hoop Exercises](https://weightloss.allwomenstalk.com/easy-and-fun-hula-hoop-exercises/)
 - [paris stylo smoky shadow amour](https://fashion.allwomenstalk.com/favorite-fitness-brands-for-looking-good-while-working-out/)
-- [7 Great Tips from My Personal Trainer ...](https://allwomenstalk.com/7-great-tips-from-my-personal-trainer/)
+- [7 Reasons Walking is the Perfect Exercise](https://fitness.allwomenstalk.com/reasons-walking-is-the-perfect-exercise/)
+- [7 Benefits of Exercising Outdoors That You Should Be Aware of](https://fitene.com/benefits-of-exercising-outdoors-that-you-should-be-aware-of/)
+- [7 Everyday Items for Your Budget Home Gym](https://health.allwomenstalk.com/everyday-items-for-your-budget-home-gym/)
+- [how to be my own personal trainer](https://health.allwomenstalk.com/realistic-ways-to-be-your-own-personal-trainer/)
+- [exercises for your abs](https://fitness.allwomenstalk.com/exercises-for-your-abs-that-will-give-you-the-look-you-crave/)
+- [7 Great Tips from My Personal Trainer](https://allwomenstalk.com/7-great-tips-from-my-personal-trainer/)
 - [7 Fitness Myths That Really Are True!](https://allwomenstalk.com/7-fitness-myths-that-really-are-true/)
 
 ## Site Information

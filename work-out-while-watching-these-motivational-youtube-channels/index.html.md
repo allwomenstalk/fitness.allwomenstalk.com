@@ -1,12 +1,12 @@
 ---
-title: "Work out While Watching These Motivational YouTube Channels ..."
-description: "Blogilates; Club Fitz; BeFiT; The Daily Hiit; Barre3"
+title: "Work out While Watching These Motivational YouTube Channels"
+description: "I’m going to be honest right now. I’ve never enjoyed working out."
 url: "https://fitness.allwomenstalk.com/work-out-while-watching-these-motivational-youtube-channels/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Work out While Watching These Motivational YouTube Channels ...
+# Work out While Watching These Motivational YouTube Channels
 
 I’m going to be honest right now. I’ve never enjoyed working out. It has just never really been my thing. I will exercise, but to me, it’s worse than pulling teeth. I hate it. I hate going to the gym and feeling judged, and I like to work out at my own pace. When I discovered fitness YouTube videos, my life changed forever. I could pick and choose the workouts that I wanted to do, I could do them at my own pace, I didn’t have to pay to watch them, and I loved what I was doing. These days, working out isn’t a chore for me. I look forward to it, and it’s thanks to these videos!
 
@@ -42,18 +42,18 @@ What are your favorite fitness YouTube channels? Give me some suggestions in the
 
 ## Related Posts
 
-- [simple trampoline](https://fitness.allwomenstalk.com/simple-safe-trampoline-workouts-that-anyone-do/)
 - [slimming leg](https://fitness.allwomenstalk.com/want-slimmer-thighs-check-out-these-amazing-infographics/)
-- [should i cancel my gym membership](https://fitness.allwomenstalk.com/why-you-should-cancel-your-gym-membership-now/)
-- [squeeze exercise](https://fitness.allwomenstalk.com/no-equipment-exercises-you-can-squeeze-into-any-schedule/)
 - [working out on sunday](https://fitness.allwomenstalk.com/forget-lazy-sundays-the-best-workouts-for-the-end-of-the-week/)
-- [gym bag essentials for her](https://fitness.allwomenstalk.com/gym-bag-essentials-to-make-you-feel-fabulous-while-getting-fit/)
 - [fit body inspo](https://fitness.allwomenstalk.com/youll-hate-it-but-youve-got-to-see-these-fit-body-inspos/)
-- [kama.kicks](https://fitness.allwomenstalk.com/fit-butt-infographics-that-will-transform-your-derriere-and-your-life/)
-- [desk bound job](https://fitness.allwomenstalk.com/ways-to-exercise-when-you-have-a-desk-bound-job/)
 - [thighgap](https://fitness.allwomenstalk.com/here-are-thigh-gap-inspos-that-will-make-you-want-to-do-lunges-on-the-spot/)
-- [8 Amazingly Effective Tricks to Motivate Yourself ...](https://weightloss.allwomenstalk.com/amazingly-effective-tricks-to-motivate-yourself-to-work-out/)
-- [20 Great Fitness Quotes to Help Motivate Your Work...](https://health.allwomenstalk.com/great-fitness-quotes-to-help-motivate-your-work-out/)
+- [kama.kicks](https://fitness.allwomenstalk.com/fit-butt-infographics-that-will-transform-your-derriere-and-your-life/)
+- [should i cancel my gym membership](https://fitness.allwomenstalk.com/why-you-should-cancel-your-gym-membership-now/)
+- [gym bag essentials for her](https://fitness.allwomenstalk.com/gym-bag-essentials-to-make-you-feel-fabulous-while-getting-fit/)
+- [squeeze exercise](https://fitness.allwomenstalk.com/no-equipment-exercises-you-can-squeeze-into-any-schedule/)
+- [simple trampoline](https://fitness.allwomenstalk.com/simple-safe-trampoline-workouts-that-anyone-do/)
+- [desk bound job](https://fitness.allwomenstalk.com/ways-to-exercise-when-you-have-a-desk-bound-job/)
+- [8 Amazingly Effective Tricks to Motivate Yourself to Work out](https://weightloss.allwomenstalk.com/amazingly-effective-tricks-to-motivate-yourself-to-work-out/)
+- [20 Great Fitness Quotes to Help Motivate Your Work out](https://health.allwomenstalk.com/great-fitness-quotes-to-help-motivate-your-work-out/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Strange Olympic Sports That Are Actually Fun to Watch ..."
-description: "Curling; Luge; Skeleton; Dressage; Solo Synchronized Swimming-"
+title: "7 Strange Olympic Sports That Are Actually Fun to Watch"
+description: "I recently had a sports-buff friend tell me about some of the truly strange Olympic sports that have been played in the winter games this year."
 url: "https://fitness.allwomenstalk.com/strange-olympic-sports-that-are-actually-fun-to-watch/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Strange Olympic Sports That Are Actually Fun to Watch ...
+# 7 Strange Olympic Sports That Are Actually Fun to Watch
 
 I recently had a sports-buff friend tell me about some of the truly strange Olympic sports that have been played in the winter games this year. For instance, I never knew that the trampoline is included in the summer gymnastics competition. I always thought of that as something we did in the backyard during the summer. I've seen my cat Slater dance around the room when we play jazz, but I never thought I'd see a horse do it! Seeing all of the strange Olympic sports - as well as reading about ones from the past - is a lot more fun to watch than I thought it would be. Here are some of the more interesting-but believable-ones I've found. They're not all presently played but you can still get a laugh out of the fact they were there to begin with.
 
@@ -42,18 +42,18 @@ Even if the games are over, it's still fun to learn about how these athletes tra
 
 ## Related Posts
 
-- [what is the most controversial tv show](https://movies.allwomenstalk.com/most-controversial-tv-moments/)
-- [top 10 buffy episodes](https://movies.allwomenstalk.com/best-episodes-of-buffy-the-vampire-slayer-that-youve-got-to-see/)
-- [brad pitt buddhist](https://travel.allwomenstalk.com/days-in-tibet-because-we-dont-have-7-years-like-brad-pitt/)
-- [sorry for others s01e04 hdtv](https://movies.allwomenstalk.com/tv-characters-we-feel-sorry-for/)
-- [brady bunch clothing](https://movies.allwomenstalk.com/ways-the-brady-bunch-changed-the-world/)
 - [best fantasy shows on tv](https://movies.allwomenstalk.com/great-fantasy-shows-for-young-adults/)
-- [saturday night live best of](https://movies.allwomenstalk.com/best-recurring-sketches-on-saturday-night-live/)
-- [hot episode guys](https://movies.allwomenstalk.com/great-shows-with-shirtless-guys-that-we-cant-help-but-drool-over/)
-- [grey's anatomy graduation speech](https://movies.allwomenstalk.com/most-memorable-speeches-from-greys-anatomy/)
+- [top 10 buffy episodes](https://movies.allwomenstalk.com/best-episodes-of-buffy-the-vampire-slayer-that-youve-got-to-see/)
 - [how to be like barney stinson](https://love.allwomenstalk.com/effective-barney-stinson-flirting-moves-to-steal/)
-- [7 Fun Outdoor Activities to Try This Winter ...](https://health.allwomenstalk.com/fun-outdoor-activities-to-try-this-winter/)
-- [8 Water Sports You Should Try ...](https://lifestyle.allwomenstalk.com/water-sports-you-should-try/)
+- [brad pitt buddhist](https://travel.allwomenstalk.com/days-in-tibet-because-we-dont-have-7-years-like-brad-pitt/)
+- [grey's anatomy graduation speech](https://movies.allwomenstalk.com/most-memorable-speeches-from-greys-anatomy/)
+- [brady bunch clothing](https://movies.allwomenstalk.com/ways-the-brady-bunch-changed-the-world/)
+- [saturday night live best of](https://movies.allwomenstalk.com/best-recurring-sketches-on-saturday-night-live/)
+- [what is the most controversial tv show](https://movies.allwomenstalk.com/most-controversial-tv-moments/)
+- [sorry for others s01e04 hdtv](https://movies.allwomenstalk.com/tv-characters-we-feel-sorry-for/)
+- [hot episode guys](https://movies.allwomenstalk.com/great-shows-with-shirtless-guys-that-we-cant-help-but-drool-over/)
+- [7 Fun Outdoor Activities to Try This Winter](https://health.allwomenstalk.com/fun-outdoor-activities-to-try-this-winter/)
+- [8 Water Sports You Should Try](https://lifestyle.allwomenstalk.com/water-sports-you-should-try/)
 
 ## Site Information
 

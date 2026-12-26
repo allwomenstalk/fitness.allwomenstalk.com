@@ -1,12 +1,12 @@
 ---
-title: "7 Yoga Poses to Boost Your Metabolism ..."
-description: "Forward Fold; Shoulder Stand; Plow Pose; Bridge Pose; Bow Pose"
+title: "7 Yoga Poses to Boost Your Metabolism"
+description: "Most people think of yoga as a stress reliever, but did you know that there are certain yoga poses to boost your metabolism too?"
 url: "https://fitness.allwomenstalk.com/yoga-poses-to-boost-your-metabolism/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Yoga Poses to Boost Your Metabolism ...
+# 7 Yoga Poses to Boost Your Metabolism
 
 Most people think of yoga as a stress reliever, but did you know that there are certain yoga poses to boost your metabolism too? That's right: there are certain yoga poses that are great for increasing your metabolism, helping you burn more calories throughout the day. Along with its relaxation and mood calming benefits, yoga can be a great weight loss tool as well. Try any of these 7 yoga poses to boost your metabolism today!
 
@@ -56,18 +56,18 @@ As you can see, yoga does so much more than just relax you after a long day. Alo
 
 ## Related Posts
 
-- [desert down dog yoga](https://fitness.allwomenstalk.com/easy-yoga-poses-to-get-you-started/)
-- [naya rivera workout](https://celebs.allwomenstalk.com/fittest-celebrities-thatll-motivate-you-to-hit-the-gym/)
-- [balancing yoga sequence](https://health.allwomenstalk.com/yoga-poses-for-balance-that-youve-got-to-try/)
-- [family guy great way to stay in shape](https://fitness.allwomenstalk.com/ways-to-stay-in-shape-while-studying-abroad/)
-- [overcoming exercise addiction](https://fitness.allwomenstalk.com/ways-to-overcome-an-exercise-addiction-that-work/)
-- [fitness tips for women](https://fitness.allwomenstalk.com/excellent-exercise-tips-for-women-in-their-20s/)
 - [6 major muscle groups](https://fitness.allwomenstalk.com/major-muscle-groups-to-work-out-without-fail/)
+- [naya rivera workout](https://celebs.allwomenstalk.com/fittest-celebrities-thatll-motivate-you-to-hit-the-gym/)
+- [desert down dog yoga](https://fitness.allwomenstalk.com/easy-yoga-poses-to-get-you-started/)
+- [overcoming exercise addiction](https://fitness.allwomenstalk.com/ways-to-overcome-an-exercise-addiction-that-work/)
 - [pilates or gym for toning](https://fitness.allwomenstalk.com/crucial-ways-pilates-tones-you-better-than-weights-do/)
+- [family guy great way to stay in shape](https://fitness.allwomenstalk.com/ways-to-stay-in-shape-while-studying-abroad/)
 - [fun ways to get fit](https://fitness.allwomenstalk.com/unusual-ways-to-get-fit-in/)
 - [cool exercise gear](https://fitness.allwomenstalk.com/cool-fitness-gear-i-love-to-workout-in/)
-- [8 Incredibly Clever Ways to Jump Start Your Metabo...](https://weightloss.allwomenstalk.com/incredibly-clever-ways-to-jump-start-your-metabolism/)
-- [7 Yoga Poses for Beginners ...](https://health.allwomenstalk.com/yoga-poses-for-beginners/)
+- [fitness tips for women](https://fitness.allwomenstalk.com/excellent-exercise-tips-for-women-in-their-20s/)
+- [balancing yoga sequence](https://health.allwomenstalk.com/yoga-poses-for-balance-that-youve-got-to-try/)
+- [8 Incredibly Clever Ways to Jump Start Your Metabolism](https://weightloss.allwomenstalk.com/incredibly-clever-ways-to-jump-start-your-metabolism/)
+- [7 Yoga Poses for Beginners](https://health.allwomenstalk.com/yoga-poses-for-beginners/)
 
 ## Site Information
 

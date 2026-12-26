@@ -1,12 +1,12 @@
 ---
-title: "Ways to Exercise when You Have a Desk-Bound Job ..."
-description: "Jump up; Shoulders; Neck; Leg Stretches; Desk Squats"
+title: "Ways to Exercise when You Have a Desk-Bound Job"
+description: "If you spend your working day sitting at a desk, you can start to feel stiff and achy. You need to exercise, but what if you don't have much time?"
 url: "https://fitness.allwomenstalk.com/ways-to-exercise-when-you-have-a-desk-bound-job/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Ways to Exercise when You Have a Desk\-Bound Job ...
+# Ways to Exercise when You Have a Desk\-Bound Job
 
 If you spend your working day sitting at a desk, you can start to feel stiff and achy. You need to exercise, but what if you don't have much time? Happily there are lots of ways to incorporate exercise into your day, even while you're still sitting at your desk. Try these tips to help you exercise when you have a desk-bound job …
 
@@ -42,18 +42,18 @@ It's easy to get stiff and adopt a bad posture when you spend a lot of time at y
 
 ## Related Posts
 
-- [beauty pageant training near me](https://fitness.allwomenstalk.com/kick-butt-workouts-that-beauty-pageant-contestants-swear-by/)
-- [makes a racket](https://fitness.allwomenstalk.com/ready-to-make-a-racket-workouts-you-can-do-on-the-tennis-court/)
-- [insecure about arms](https://beauty.allwomenstalk.com/heres-how-to-hide-your-flabby-arms-no-weight-loss-required/)
-- [the work gym](https://fitness.allwomenstalk.com/gym-to-office-how-to-go-from-workout-to-work/)
-- [exercises for long legs](https://fitness.allwomenstalk.com/leg-workouts-you-must-be-already-doing-to-rock-your-jeans-shorts/)
 - [jaw contouring makeup](https://beauty.allwomenstalk.com/exercises-and-contouring-tips-to-make-your-jawline-defined/)
-- [workouts to slim down](https://fitness.allwomenstalk.com/fun-water-workouts-thatll-help-you-slim-down-too/)
-- [swimming shake](https://fitness.allwomenstalk.com/ways-to-shake-up-your-swimming-routine/)
+- [insecure about arms](https://beauty.allwomenstalk.com/heres-how-to-hide-your-flabby-arms-no-weight-loss-required/)
+- [beauty pageant training near me](https://fitness.allwomenstalk.com/kick-butt-workouts-that-beauty-pageant-contestants-swear-by/)
 - [embarrassed to go to gym](https://fitness.allwomenstalk.com/dont-be-embarrassed-by-making-these-rookie-mistakes-at-the-gym-we-all-did-it/)
+- [exercises for long legs](https://fitness.allwomenstalk.com/leg-workouts-you-must-be-already-doing-to-rock-your-jeans-shorts/)
 - [300 ab workout](https://fitness.allwomenstalk.com/see-how-fit-you-are-tough-workouts-only-super-fit-ladies-can-handle/)
-- [9 Amazing Ways to Workout on the Go ...](https://weightloss.allwomenstalk.com/ways-to-workout-on-the-go/)
-- [9 Easy Ways to Sneak in Exercise during the Day .....](https://fitness.allwomenstalk.com/easy-ways-to-sneak-in-exercise-during-the-day/)
+- [swimming shake](https://fitness.allwomenstalk.com/ways-to-shake-up-your-swimming-routine/)
+- [the work gym](https://fitness.allwomenstalk.com/gym-to-office-how-to-go-from-workout-to-work/)
+- [workouts to slim down](https://fitness.allwomenstalk.com/fun-water-workouts-thatll-help-you-slim-down-too/)
+- [makes a racket](https://fitness.allwomenstalk.com/ready-to-make-a-racket-workouts-you-can-do-on-the-tennis-court/)
+- [9 Amazing Ways to Workout on the Go](https://weightloss.allwomenstalk.com/ways-to-workout-on-the-go/)
+- [9 Easy Ways to Sneak in Exercise during the Day](https://fitness.allwomenstalk.com/easy-ways-to-sneak-in-exercise-during-the-day/)
 
 ## Site Information
 

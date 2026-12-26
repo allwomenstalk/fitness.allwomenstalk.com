@@ -1,12 +1,12 @@
 ---
-title: "10 Yoga Poses for Women with Social Anxiety ..."
-description: "Fish Pose; Standing Forward Bend; Child's Pose; Legs up the Wall Pose; Tree Pose"
+title: "10 Yoga Poses for Women with Social Anxiety"
+description: "If you get socially anxious, then yoga might be able to help you relax. After all, it does more than help your body."
 url: "https://fitness.allwomenstalk.com/yoga-poses-for-women-with-social-anxiety/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2023-12-02"
 ---
 
-# 10 Yoga Poses for Women with Social Anxiety ...
+# 10 Yoga Poses for Women with Social Anxiety
 
 If you get socially anxious, then yoga might be able to help you relax. After all, it does more than help your body. It also helps your mind. So if you want to make yourself healthier, here are a few different yoga poses that are capable of helping women with social anxiety:
 
@@ -54,18 +54,18 @@ Yoga can help your body, but it can help your mind, as well. What other yoga pos
 
 ## Related Posts
 
-- [things all women should have](https://lifestyle.allwomenstalk.com/things-every-woman-should-have-on-point/)
-- [fit gorgeous girls](https://fitness.allwomenstalk.com/ways-fit-girls-have-more-fun-in-life/)
-- [is it weird to like a girls story](https://love.allwomenstalk.com/short-story-girls-who-like-girls/)
-- [drunk story](https://lifestyle.allwomenstalk.com/a-short-story-about-girls-getting-drunk/)
 - [good things about monday](https://inspiration.allwomenstalk.com/things-successful-women-do-on-monday-mornings/)
-- [choices untameable](https://inspiration.allwomenstalk.com/how-to-be-fabulous-and-untamable/)
-- [how to clean period stained underwear](https://lifestyle.allwomenstalk.com/every-woman-should-hear-about-these-period-stain-cleaning-hacks/)
-- [17 Struggles of Awkward Women Trying to Be Sexy .....](https://love.allwomenstalk.com/struggles-awkward-women-have-when-trying-to-be-sexy/)
-- [sexy guide](https://beauty.allwomenstalk.com/how-to-make-your-body-look-sexy-for-spring/)
+- [things all women should have](https://lifestyle.allwomenstalk.com/things-every-woman-should-have-on-point/)
 - [smart girl aesthetic](https://lifestyle.allwomenstalk.com/how-to-develop-your-writing-skills/)
-- [10 Yoga Styles You Should Try ...](https://allwomenstalk.com/10-yoga-styles-you-should-try/)
-- [7 Great Yoga Poses to Relieve Menstrual Cramps ...](https://fitness.allwomenstalk.com/great-yoga-poses-to-relieve-menstrual-cramps/)
+- [fit gorgeous girls](https://fitness.allwomenstalk.com/ways-fit-girls-have-more-fun-in-life/)
+- [choices untameable](https://inspiration.allwomenstalk.com/how-to-be-fabulous-and-untamable/)
+- [is it weird to like a girls story](https://love.allwomenstalk.com/short-story-girls-who-like-girls/)
+- [sexy guide](https://beauty.allwomenstalk.com/how-to-make-your-body-look-sexy-for-spring/)
+- [how to clean period stained underwear](https://lifestyle.allwomenstalk.com/every-woman-should-hear-about-these-period-stain-cleaning-hacks/)
+- [drunk story](https://lifestyle.allwomenstalk.com/a-short-story-about-girls-getting-drunk/)
+- [17 Struggles of Awkward Women Trying to Be Sexy](https://love.allwomenstalk.com/struggles-awkward-women-have-when-trying-to-be-sexy/)
+- [10 Yoga Styles You Should Try](https://allwomenstalk.com/10-yoga-styles-you-should-try/)
+- [7 Great Yoga Poses to Relieve Menstrual Cramps](https://fitness.allwomenstalk.com/great-yoga-poses-to-relieve-menstrual-cramps/)
 
 ## Site Information
 

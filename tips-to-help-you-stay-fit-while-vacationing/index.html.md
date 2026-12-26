@@ -1,12 +1,12 @@
 ---
-title: "6 Tips to Help You Stay Fit While Vacationing ..."
-description: "Calf Raises; Squats; Bed Sit-ups; Balance on One Leg; Floor Stretch"
+title: "6 Tips to Help You Stay Fit While Vacationing"
+description: "Vacation is a great time to relax and eat yummy foods. The problem is no one wants to get home and feel out of shape and guilty."
 url: "https://fitness.allwomenstalk.com/tips-to-help-you-stay-fit-while-vacationing/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 6 Tips to Help You Stay Fit While Vacationing ...
+# 6 Tips to Help You Stay Fit While Vacationing
 
 Vacation is a great time to relax and eat yummy foods. The problem is no one wants to get home and feel out of shape and guilty.
 
@@ -40,18 +40,18 @@ Begin by getting on the floor and placing your forearms on the floor. Make sure 
 
 ## Related Posts
 
-- [How to Create a Perfect Travel Itinerary ...](https://travel.allwomenstalk.com/how-to-create-a-perfect-travel-itinerary/)
-- [10 Things to Pack for Women Traveling Internationa...](https://travel.allwomenstalk.com/things-to-pack-for-women-traveling-internationally/)
-- [Booking Your Next Vacation Online? Here's What You...](https://travel.allwomenstalk.com/booking-your-next-vacation-online-heres-what-you-need-to-know/)
-- [5 Financial Tips for Frequent Travelers ...](https://travel.allwomenstalk.com/financial-tips-for-frequent-travelers/)
-- [Where to Go when You're a Student Traveling Abroad...](https://travel.allwomenstalk.com/where-to-go-when-youre-a-student-traveling-abroad/)
-- [Exploding 7 Myths about Travel Writing ...](https://travel.allwomenstalk.com/exploding-myths-about-travel-writing/)
-- [10 Helpful Tips to Travel Smarter ...](https://travel.allwomenstalk.com/helpful-tips-to-travel-smarter/)
-- [7 Things Everyone Should Pack for a Trip but Most ...](https://travel.allwomenstalk.com/things-everyone-should-pack-for-a-trip-but-most-everyone-forgets/)
-- [How to Make Travel Less Stressful ...](https://travel.allwomenstalk.com/how-to-make-travel-less-stressful-in-2021/)
-- [Taking a Covid-19 Travel Break Could Help Your Fam...](https://travel.allwomenstalk.com/taking-a-covid-19-travel-break-could-help-your-family/)
-- [10 Cheap Ways to Stay Fit ...](https://health.allwomenstalk.com/10-cheap-ways-to-stay-fit/)
-- [7 Ways to Work out While Traveling ...](https://allwomenstalk.com/7-ways-to-work-out-while-traveling/)
+- [How to Create a Perfect Travel Itinerary](https://travel.allwomenstalk.com/how-to-create-a-perfect-travel-itinerary/)
+- [10 Things to Pack for Women Traveling Internationally](https://travel.allwomenstalk.com/things-to-pack-for-women-traveling-internationally/)
+- [Where to Go when You're a Student Traveling Abroad](https://travel.allwomenstalk.com/where-to-go-when-youre-a-student-traveling-abroad/)
+- [7 Things Everyone Should Pack for a Trip but Most Everyone Forgets](https://travel.allwomenstalk.com/things-everyone-should-pack-for-a-trip-but-most-everyone-forgets/)
+- [10 Helpful Tips to Travel Smarter](https://travel.allwomenstalk.com/helpful-tips-to-travel-smarter/)
+- [Exploding 7 Myths about Travel Writing](https://travel.allwomenstalk.com/exploding-myths-about-travel-writing/)
+- [Taking a Covid-19 Travel Break Could Help Your Family](https://travel.allwomenstalk.com/taking-a-covid-19-travel-break-could-help-your-family/)
+- [Booking Your Next Vacation Online? Here's What You Need to Know](https://travel.allwomenstalk.com/booking-your-next-vacation-online-heres-what-you-need-to-know/)
+- [5 Financial Tips for Frequent Travelers](https://travel.allwomenstalk.com/financial-tips-for-frequent-travelers/)
+- [How to Make Travel Less Stressful](https://travel.allwomenstalk.com/how-to-make-travel-less-stressful-in-2021/)
+- [10 Cheap Ways to Stay Fit](https://health.allwomenstalk.com/10-cheap-ways-to-stay-fit/)
+- [7 Ways to Work out While Traveling](https://allwomenstalk.com/7-ways-to-work-out-while-traveling/)
 
 ## Site Information
 

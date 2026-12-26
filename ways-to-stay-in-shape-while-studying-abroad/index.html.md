@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Stay in Shape While Studying Abroad ..."
-description: "Become a Cyclist; Live like a Gym Bunny; Back to School Gym Bunny; Sign up with the Local Sports League; Try a New Activity"
+title: "7 Ways to Stay in Shape While Studying Abroad"
+description: "Just because you are going away to school in another country, don’t think there aren’t plenty of ways to stay in shape while studying abroad."
 url: "https://fitness.allwomenstalk.com/ways-to-stay-in-shape-while-studying-abroad/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2013-12-20"
 ---
 
-# 7 Ways to Stay in Shape While Studying Abroad ...
+# 7 Ways to Stay in Shape While Studying Abroad
 
 Just because you are going away to school in another country, don’t think there aren’t plenty of ways to stay in shape while studying abroad. The principles of keeping fit and staying in shape apply wherever in the world you may be. It may be that you have to adjust the habits or routines you’ve followed at home, but you’ll find ways to stay in shape while studying abroad, and that won’t be such a hardship, will it?
 
@@ -42,18 +42,18 @@ There’s absolutely no need to worry that going to school in a different countr
 
 ## Related Posts
 
-- [balancing yoga sequence](https://health.allwomenstalk.com/yoga-poses-for-balance-that-youve-got-to-try/)
-- [get ready for work](https://fitness.allwomenstalk.com/things-to-remember-if-you-have-to-get-ready-at-the-gym/)
-- [sting workout routine](https://fitness.allwomenstalk.com/effective-fusion-workout-routines-to-try-in-the-coming-year/)
-- [how to be a yoga instructor](https://fitness.allwomenstalk.com/ways-to-teach-yourself-yoga-without-any-experience/)
-- [good excersises](https://fitness.allwomenstalk.com/fab-ab-tips-so-you-can-achieve-a-flat-stomach/)
 - [fun ways to get fit](https://fitness.allwomenstalk.com/unusual-ways-to-get-fit-in/)
 - [cool exercise gear](https://fitness.allwomenstalk.com/cool-fitness-gear-i-love-to-workout-in/)
 - [fitness tips for women](https://fitness.allwomenstalk.com/excellent-exercise-tips-for-women-in-their-20s/)
+- [balancing yoga sequence](https://health.allwomenstalk.com/yoga-poses-for-balance-that-youve-got-to-try/)
 - [how to make your man obsessed with you](https://fitness.allwomenstalk.com/things-you-can-do-if-your-boyfriend-is-obsessed-with-working-out/)
 - [oblivion pre workout](https://fitness.allwomenstalk.com/fat-burning-exercises-to-blast-those-bulges-into-oblivion/)
-- [7 Ways to Get in Shape for Summer ...](https://weightloss.allwomenstalk.com/ways-to-get-in-shape-for-summer/)
-- [7 Ways to Work out While Traveling ...](https://allwomenstalk.com/7-ways-to-work-out-while-traveling/)
+- [get ready for work](https://fitness.allwomenstalk.com/things-to-remember-if-you-have-to-get-ready-at-the-gym/)
+- [good excersises](https://fitness.allwomenstalk.com/fab-ab-tips-so-you-can-achieve-a-flat-stomach/)
+- [how to be a yoga instructor](https://fitness.allwomenstalk.com/ways-to-teach-yourself-yoga-without-any-experience/)
+- [sting workout routine](https://fitness.allwomenstalk.com/effective-fusion-workout-routines-to-try-in-the-coming-year/)
+- [7 Ways to Get in Shape for Summer](https://weightloss.allwomenstalk.com/ways-to-get-in-shape-for-summer/)
+- [7 Ways to Work out While Traveling](https://allwomenstalk.com/7-ways-to-work-out-while-traveling/)
 
 ## Site Information
 

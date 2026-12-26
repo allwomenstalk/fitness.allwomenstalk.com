@@ -1,12 +1,12 @@
 ---
-title: "Simple Exercises to do Even when You Hurt ..."
-description: "Walk It out; Get Your Yoga on; Stretch It out; Strengthen Your Body; Work Your Core"
+title: "Simple Exercises to do Even when You Hurt"
+description: "When an injury strikes or you are feeling sore from your prior workout you will need to take it down a notch and lessen your intensity."
 url: "https://fitness.allwomenstalk.com/simple-exercises-you-can-do-even-when-youre-hurting/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2023-12-15"
 ---
 
-# Simple Exercises to do Even when You Hurt ...
+# Simple Exercises to do Even when You Hurt
 
 When an injury strikes or you are feeling sore from your prior workout you will need to take it down a notch and lessen your intensity. The good news is that you will not have to give up your workout, but instead try a workout simpler. These exercises you can do even if you are hurting as it will help to stretch your body out. So perform these simple and effective exercises that you can do even when you are hurting!
 
@@ -74,18 +74,18 @@ So get up off your couch and rehab easily as you get back to the game of fitness
 
 ## Related Posts
 
-- [paris le stylo shadow avant azure](https://running.allwomenstalk.com/minute-strength-training-workout-for-runners/)
-- [How to Use Music to Boost Your Workout ...](https://fitness.allwomenstalk.com/how-to-use-music-to-boost-your-workout/)
-- [These Mental Rules Will Help You Get in Shape Quic...](https://fitness.allwomenstalk.com/these-mental-rules-will-help-you-get-in-shape-quick/)
-- [17 Things You Need to Set up Your Home Gym ...](https://fitness.allwomenstalk.com/things-you-need-to-set-up-your-home-gym/)
-- [10 minute workout for belly fat](https://fitness.allwomenstalk.com/this-minute-workout-will-tighten-and-tone-your-belly/)
-- [7 Team Sports That'll Help You Stay in Shape ...](https://fitness.allwomenstalk.com/team-sports-thatll-help-you-stay-in-shape/)
-- [The 5-Minute ⏲ Stretch Sequence You Need to Stay L...](https://fitness.allwomenstalk.com/5-minute-stretch-sequence-to-stay-long-and-lean/)
-- [Rules to Follow when You're Setting Fitness Goals ...](https://fitness.allwomenstalk.com/follow-these-rules-when-setting-fitness-goals/)
 - [heart rate bra](https://apps.allwomenstalk.com/the-bra-thatll-give-you-a-better-workout/)
+- [These Mental Rules Will Help You Get in Shape Quick](https://fitness.allwomenstalk.com/these-mental-rules-will-help-you-get-in-shape-quick/)
+- [paris le stylo shadow avant azure](https://running.allwomenstalk.com/minute-strength-training-workout-for-runners/)
+- [Rules to Follow when You're Setting Fitness Goals for Yourself](https://fitness.allwomenstalk.com/follow-these-rules-when-setting-fitness-goals/)
+- [The 5-Minute ⏲ Stretch Sequence You Need to Stay Long and Lean](https://fitness.allwomenstalk.com/5-minute-stretch-sequence-to-stay-long-and-lean/)
 - [5 min abs workout](https://fitness.allwomenstalk.com/workout-videos-that-are-only-5-minutes-long/)
-- [7 Exercises You Can do Sitting down ...](https://weightloss.allwomenstalk.com/7-exercises-you-can-do-sitting-down/)
-- [10 Effective Exercises to Try ...](https://fitene.com/10-effective-exercises-to-try/)
+- [10 minute workout for belly fat](https://fitness.allwomenstalk.com/this-minute-workout-will-tighten-and-tone-your-belly/)
+- [How to Use Music to Boost Your Workout](https://fitness.allwomenstalk.com/how-to-use-music-to-boost-your-workout/)
+- [17 Things You Need to Set up Your Home Gym](https://fitness.allwomenstalk.com/things-you-need-to-set-up-your-home-gym/)
+- [7 Team Sports That'll Help You Stay in Shape](https://fitness.allwomenstalk.com/team-sports-thatll-help-you-stay-in-shape/)
+- [7 Exercises You Can do Sitting down](https://weightloss.allwomenstalk.com/7-exercises-you-can-do-sitting-down/)
+- [10 Effective Exercises to Try](https://fitene.com/10-effective-exercises-to-try/)
 
 ## Site Information
 

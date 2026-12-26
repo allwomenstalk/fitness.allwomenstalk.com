@@ -1,12 +1,12 @@
 ---
-title: "10 Small Yet Effective Exercises to do without People Noticing You're Working out ..."
-description: "Calf Raises; Bust Press; Sexy Arms in Six Minutes!; Standing Abs; Desk Abs"
+title: "10 Small Yet Effective Exercises to do without People Noticing You're Working out"
+description: "Being busy and being fit don't have to be mutually exclusive."
 url: "https://fitness.allwomenstalk.com/small-exercise-moves-you-can-do-in-public-without-anyone-noticing/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2024-08-02"
 ---
 
-# 10 Small Yet Effective Exercises to do without People Noticing You're Working out ...
+# 10 Small Yet Effective Exercises to do without People Noticing You're Working out
 
 Being busy and being fit don't have to be mutually exclusive. But with all the hustle and bustle of your daily life, from work or school, to your commute, to running errands, it's hard to find a spare moment to exercise in solitude. That's why I've found several small exercises you can do in public without turning any heads. Check them out!
 
@@ -54,18 +54,18 @@ So you see, exercising can be an all-day process to help keep you healthy, happy
 
 ## Related Posts
 
-- [tough physical challenges](https://fitness.allwomenstalk.com/fitness-challenges-only-truly-fit-girls-can-undertake/)
-- [tone bum exercises](https://fitness.allwomenstalk.com/exercises-thatll-make-your-booty-look-smaller/)
 - [kettlebell mistakes](https://fitness.allwomenstalk.com/dont-make-these-mistakes-when-using-a-kettlebell/)
+- [tone bum exercises](https://fitness.allwomenstalk.com/exercises-thatll-make-your-booty-look-smaller/)
+- [tough physical challenges](https://fitness.allwomenstalk.com/fitness-challenges-only-truly-fit-girls-can-undertake/)
+- [la maximalist eyeshadow garde azure](https://fitness.allwomenstalk.com/these-fit-couples-will-motivate-you-to-work-harder/)
 - [beach bunnies](https://fitness.allwomenstalk.com/the-best-workouts-for-beach-bunnies/)
+- [outdoor ab workout](https://fitness.allwomenstalk.com/minute-ab-routines-you-can-do-outside/)
+- [who is cotdammitelizabeth](https://funny.allwomenstalk.com/cotdammitelizabeth-videos-to-get-you-into-working-out-groove/)
 - [non food rewards for weight loss](https://fitness.allwomenstalk.com/non-food-treats-to-reward-yourself-after-a-hard-gym-session/)
 - [wedding body ready](https://wedding.allwomenstalk.com/the-exercises-brides-to-be-should-do-one-month-before-the-wedding/)
-- [la maximalist eyeshadow garde azure](https://fitness.allwomenstalk.com/these-fit-couples-will-motivate-you-to-work-harder/)
-- [who is cotdammitelizabeth](https://funny.allwomenstalk.com/cotdammitelizabeth-videos-to-get-you-into-working-out-groove/)
 - [daily workout reminder](https://fitness.allwomenstalk.com/reminders-to-rev-up-your-workouts/)
-- [outdoor ab workout](https://fitness.allwomenstalk.com/minute-ab-routines-you-can-do-outside/)
-- [8 Amazingly Effective Tricks to Motivate Yourself ...](https://weightloss.allwomenstalk.com/amazingly-effective-tricks-to-motivate-yourself-to-work-out/)
-- [7 Unexpected Places to Sneak in a Workout ...](https://health.allwomenstalk.com/unexpected-places-to-sneak-in-a-workout/)
+- [8 Amazingly Effective Tricks to Motivate Yourself to Work out](https://weightloss.allwomenstalk.com/amazingly-effective-tricks-to-motivate-yourself-to-work-out/)
+- [7 Unexpected Places to Sneak in a Workout](https://health.allwomenstalk.com/unexpected-places-to-sneak-in-a-workout/)
 
 ## Site Information
 

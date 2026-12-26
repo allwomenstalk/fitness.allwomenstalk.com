@@ -1,12 +1,12 @@
 ---
-title: "7 Workouts to Get You Ready for Your Next Date ..."
-description: "Get over It; Destress; Work It out; Shake Those Hips; Show Him What You’re Made of"
+title: "7 Workouts to Get You Ready for Your Next Date"
+description: "If your nerves are high as you prep for your first date and you would love to feel less guilt as you enjoy your dinner date out, you may want to opt for…"
 url: "https://fitness.allwomenstalk.com/workouts-to-get-you-ready-for-your-next-date/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Workouts to Get You Ready for Your Next Date ...
+# 7 Workouts to Get You Ready for Your Next Date
 
 If your nerves are high as you prep for your first date and you would love to feel less guilt as you enjoy your dinner date out, you may want to opt for a pre-date workout. Even after being married for 11 years, I still get some predate jitters as I prep for dinner out with my husband but a workout always eases my stress. So get with the program, get in shape and feel more confident with these great pre-date workouts!
 
@@ -42,18 +42,18 @@ So the next time your prep for your next date, take a deep breath and work your 
 
 ## Related Posts
 
-- [videos to watch while working out](https://fitness.allwomenstalk.com/work-out-while-watching-these-motivational-youtube-channels/)
 - [november plank challenge](https://fitness.allwomenstalk.com/all-of-the-fitspo-you-need-for/)
-- [slimming leg](https://fitness.allwomenstalk.com/want-slimmer-thighs-check-out-these-amazing-infographics/)
-- [sexy body workouts](https://fitness.allwomenstalk.com/sexy-swan-ballerina-body-workouts/)
-- [perfect skin and body therapy flat tummy](https://fitness.allwomenstalk.com/want-to-have-perfect-abs-flat-stomach-infographics-that-will-change-your-life/)
-- [shredding exercises](https://fitness.allwomenstalk.com/sneaky-peeks-at-the-best-workouts-to-shred-and-sculpt/)
 - [but busters](https://fitness.allwomenstalk.com/new-butt-buster-workouts/)
 - [gorgeous teen body](https://fitness.allwomenstalk.com/olympic-level-workouts-to-put-your-body-to-the-test/)
-- [exercise fitness movies tv](https://fitness.allwomenstalk.com/have-fun-while-getting-fit-exercises-to-do-while-watching-tv/)
+- [perfect skin and body therapy flat tummy](https://fitness.allwomenstalk.com/want-to-have-perfect-abs-flat-stomach-infographics-that-will-change-your-life/)
+- [sexy body workouts](https://fitness.allwomenstalk.com/sexy-swan-ballerina-body-workouts/)
 - [jump rope workout video](https://fitness.allwomenstalk.com/jump-rope-workout-to-slim-down-and-shape-up/)
-- [7 Ways to Get in Shape for Summer ...](https://weightloss.allwomenstalk.com/ways-to-get-in-shape-for-summer/)
-- [7 Workouts for Both of You ...](https://health.allwomenstalk.com/7-workouts-for-both-of-you/)
+- [exercise fitness movies tv](https://fitness.allwomenstalk.com/have-fun-while-getting-fit-exercises-to-do-while-watching-tv/)
+- [shredding exercises](https://fitness.allwomenstalk.com/sneaky-peeks-at-the-best-workouts-to-shred-and-sculpt/)
+- [videos to watch while working out](https://fitness.allwomenstalk.com/work-out-while-watching-these-motivational-youtube-channels/)
+- [slimming leg](https://fitness.allwomenstalk.com/want-slimmer-thighs-check-out-these-amazing-infographics/)
+- [7 Ways to Get in Shape for Summer](https://weightloss.allwomenstalk.com/ways-to-get-in-shape-for-summer/)
+- [7 Workouts for Both of You](https://health.allwomenstalk.com/7-workouts-for-both-of-you/)
 
 ## Site Information
 

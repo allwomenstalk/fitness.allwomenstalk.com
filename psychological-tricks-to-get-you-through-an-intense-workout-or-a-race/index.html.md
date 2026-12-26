@@ -1,12 +1,12 @@
 ---
-title: "9 Psychological Tricks to Get You through an Intense Workout or a Race ..."
-description: "Stay Focused; Prepare; Get Mentally Strong; Break It up; Tune into Yourself"
+title: "9 Psychological Tricks to Get You through an Intense Workout or a Race"
+description: "If you exercise or race at an ultra-intense level, I am certain you are mentally strong but when you push hard there will be times when you want to give…"
 url: "https://fitness.allwomenstalk.com/psychological-tricks-to-get-you-through-an-intense-workout-or-a-race/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2021-01-22"
 ---
 
-# 9 Psychological Tricks to Get You through an Intense Workout or a Race ...
+# 9 Psychological Tricks to Get You through an Intense Workout or a Race
 
 If you exercise or race at an ultra-intense level, I am certain you are mentally strong but when you push hard there will be times when you want to give up. There will be times you may not be that into it but if you are mentally strong, I guarantee you will push through, every time. You are unique and a stronger soul because of this. You know your body and you know just how to fight through. As a 30 time semi-pro marathoner, I get this. There are good days and bad days but no matter what you always reach the end. Let me share with you the psychological tricks in just how you can push through!
 
@@ -68,18 +68,18 @@ So are you ready for a super workout? Then use these tips and stay focused for g
 
 ## Related Posts
 
-- [How to Deal when Feeling the Burn after a Workout ...](https://fitness.allwomenstalk.com/how-to-deal-when-feeling-the-burn-after-a-workout-isnt-a-good-thing/)
-- [Quick ⏱ at Home Workouts for Busy Women ...](https://fitness.allwomenstalk.com/quick-at-home-workouts-for-busy-women/)
-- [Dance Inspired Workouts for Girls Who Want to Stay...](https://fitness.allwomenstalk.com/dance-inspired-workouts-for-girls-who-want-to-stay-fit-this-winter/)
+- [Toning and Sculpting Exercises for Girls Who Want a Beautiful Back](https://fitness.allwomenstalk.com/toning-and-sculpting-exercises-for-girls-who-want-a-beautiful-back/)
+- [THIS is What Happens to Your Body when You Exercise Just 30 Minutes Every Day](https://fitness.allwomenstalk.com/this-is-what-happens-to-your-body-when-you-exercise-just-minutes-every-day/)
+- [7 Days of 10 Minute Workouts for the the Busiest Girls ⏱](https://fitness.allwomenstalk.com/days-of-10-minute-workouts-for-the-the-busiest-girls/)
+- [Dance Inspired Workouts for Girls Who Want to Stay Fit This Winter](https://fitness.allwomenstalk.com/dance-inspired-workouts-for-girls-who-want-to-stay-fit-this-winter/)
+- [Quick ⏱ at Home Workouts for Busy Women](https://fitness.allwomenstalk.com/quick-at-home-workouts-for-busy-women/)
+- [How to Deal when Feeling the Burn after a Workout Isn't a Good Thing](https://fitness.allwomenstalk.com/how-to-deal-when-feeling-the-burn-after-a-workout-isnt-a-good-thing/)
 - [girls fitness equipment](https://fitness.allwomenstalk.com/girls-who-work-out-at-home-must-have-this-equipment-for-results/)
-- [7 Days of 10 Minute Workouts for the the Busiest G...](https://fitness.allwomenstalk.com/days-of-10-minute-workouts-for-the-the-busiest-girls/)
-- [THIS is What Happens to Your Body when You Exercis...](https://fitness.allwomenstalk.com/this-is-what-happens-to-your-body-when-you-exercise-just-minutes-every-day/)
-- [7 Shocking Ingredients for Your Muscle Recovery Ba...](https://health.allwomenstalk.com/shocking-ingredients-for-your-muscle-recovery-bath-after-a-tough-workout/)
-- [The Most Effective Workout Moves for Girls Who Dem...](https://fitene.com/the-most-effective-workout-moves-for-girls-who-demand-results/)
-- [Toning and Sculpting Exercises for Girls Who Want ...](https://fitness.allwomenstalk.com/toning-and-sculpting-exercises-for-girls-who-want-a-beautiful-back/)
-- [Great Tips for Busy Girls ⏰ Trying to do Fitness B...](https://fitene.com/great-tips-for-busy-girls-trying-to-do-fitness-better/)
-- [9 Techniques to Make Yourself Exercise ...](https://weightloss.allwomenstalk.com/9-techniques-to-make-yourself-exercise/)
-- [8 Amazingly Effective Tricks to Motivate Yourself ...](https://weightloss.allwomenstalk.com/amazingly-effective-tricks-to-motivate-yourself-to-work-out/)
+- [The Most Effective Workout Moves for Girls Who Demand Results](https://fitene.com/the-most-effective-workout-moves-for-girls-who-demand-results/)
+- [Great Tips for Busy Girls ⏰ Trying to do Fitness Better](https://fitene.com/great-tips-for-busy-girls-trying-to-do-fitness-better/)
+- [7 Shocking Ingredients for Your Muscle Recovery Bath after a Tough Workout](https://health.allwomenstalk.com/shocking-ingredients-for-your-muscle-recovery-bath-after-a-tough-workout/)
+- [9 Techniques to Make Yourself Exercise](https://weightloss.allwomenstalk.com/9-techniques-to-make-yourself-exercise/)
+- [8 Amazingly Effective Tricks to Motivate Yourself to Work out](https://weightloss.allwomenstalk.com/amazingly-effective-tricks-to-motivate-yourself-to-work-out/)
 
 ## Site Information
 

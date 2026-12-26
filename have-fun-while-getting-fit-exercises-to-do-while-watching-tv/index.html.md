@@ -1,12 +1,12 @@
 ---
-title: "Have Fun While Getting Fit - Exercises to do While Watching TV ..."
-description: "Lunge and Plank; Burpee Fun; Resistance Band Workout; 12 Minutes of Madness; Jump Rope It out"
+title: "Have Fun While Getting Fit - Exercises to do While Watching TV"
+description: "It is great to have some fun while getting fit so it does not even feel like you are working out."
 url: "https://fitness.allwomenstalk.com/have-fun-while-getting-fit-exercises-to-do-while-watching-tv/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Have Fun While Getting Fit \- Exercises to do While Watching TV ...
+# Have Fun While Getting Fit \- Exercises to do While Watching TV
 
 It is great to have some fun while getting fit so it does not even feel like you are working out. Imagine doing this every day with great exercises you can do while watching your favorite shows. Watching television shows while you munch on snacks is so overrated; squeezing in workouts in this time is so much more worth it! Catch up on some mindless television time while you get your fit on with great workouts like these. Hope you have fun, slim down and enjoy your tv show in the process.
 
@@ -44,16 +44,16 @@ Catch up on some solid TV time as you work out with these great routines! Are yo
 
 - [shredding exercises](https://fitness.allwomenstalk.com/sneaky-peeks-at-the-best-workouts-to-shred-and-sculpt/)
 - [videos to watch while working out](https://fitness.allwomenstalk.com/work-out-while-watching-these-motivational-youtube-channels/)
-- [fit body inspo](https://fitness.allwomenstalk.com/youll-hate-it-but-youve-got-to-see-these-fit-body-inspos/)
-- [squeeze exercise](https://fitness.allwomenstalk.com/no-equipment-exercises-you-can-squeeze-into-any-schedule/)
-- [should i cancel my gym membership](https://fitness.allwomenstalk.com/why-you-should-cancel-your-gym-membership-now/)
-- [working out on sunday](https://fitness.allwomenstalk.com/forget-lazy-sundays-the-best-workouts-for-the-end-of-the-week/)
 - [slimming leg](https://fitness.allwomenstalk.com/want-slimmer-thighs-check-out-these-amazing-infographics/)
-- [gym bag essentials for her](https://fitness.allwomenstalk.com/gym-bag-essentials-to-make-you-feel-fabulous-while-getting-fit/)
-- [kama.kicks](https://fitness.allwomenstalk.com/fit-butt-infographics-that-will-transform-your-derriere-and-your-life/)
+- [working out on sunday](https://fitness.allwomenstalk.com/forget-lazy-sundays-the-best-workouts-for-the-end-of-the-week/)
+- [fit body inspo](https://fitness.allwomenstalk.com/youll-hate-it-but-youve-got-to-see-these-fit-body-inspos/)
 - [thighgap](https://fitness.allwomenstalk.com/here-are-thigh-gap-inspos-that-will-make-you-want-to-do-lunges-on-the-spot/)
-- [7 Quick Exercises to Get You in Shape ...](https://weightloss.allwomenstalk.com/quick-exercises-to-get-you-in-shape/)
-- [8 Smart Ways to Exercise While Pregnant ...](https://parenting.allwomenstalk.com/smart-ways-to-exercise-while-pregnant/)
+- [kama.kicks](https://fitness.allwomenstalk.com/fit-butt-infographics-that-will-transform-your-derriere-and-your-life/)
+- [should i cancel my gym membership](https://fitness.allwomenstalk.com/why-you-should-cancel-your-gym-membership-now/)
+- [gym bag essentials for her](https://fitness.allwomenstalk.com/gym-bag-essentials-to-make-you-feel-fabulous-while-getting-fit/)
+- [squeeze exercise](https://fitness.allwomenstalk.com/no-equipment-exercises-you-can-squeeze-into-any-schedule/)
+- [7 Quick Exercises to Get You in Shape](https://weightloss.allwomenstalk.com/quick-exercises-to-get-you-in-shape/)
+- [8 Smart Ways to Exercise While Pregnant](https://parenting.allwomenstalk.com/smart-ways-to-exercise-while-pregnant/)
 
 ## Site Information
 

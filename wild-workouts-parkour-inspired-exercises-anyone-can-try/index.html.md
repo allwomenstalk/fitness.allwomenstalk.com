@@ -1,12 +1,12 @@
 ---
-title: "Wild Workouts: Parkour Inspired Exercises Anyone Can Try ..."
-description: "Basic Lunges; Wall Handstands; Broad Jumps; Wall Dips; Basic Squats"
+title: "Wild Workouts: Parkour Inspired Exercises Anyone Can Try"
+description: "If you've ever watched a video of Parkour, you should know that it's pretty dangerous, which means you shouldn't run around trying to scale buildings…"
 url: "https://fitness.allwomenstalk.com/wild-workouts-parkour-inspired-exercises-anyone-can-try/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2023-12-05"
 ---
 
-# Wild Workouts: Parkour Inspired Exercises Anyone Can Try ...
+# Wild Workouts: Parkour Inspired Exercises Anyone Can Try
 
 If you've ever watched a video of Parkour, you should know that it's pretty dangerous, which means you shouldn't run around trying to scale buildings like the people you've seen on Youtube. However, you can steal some beginning moves from people who practice Parkour in order to give yourself a workout that you can brag about. No, you probably won't end up doing any crazy stunts, but you'll definitely strengthen your body. If you're looking for a new workout, here are a few Parkour inspired exercises anyone can try:
 
@@ -42,18 +42,18 @@ Parkour is about as intense as it gets, so you can't expect to become a pro at i
 
 ## Related Posts
 
-- [elliptical workout for abs](https://fitness.allwomenstalk.com/one-machine-one-perfect-body-awesome-elliptical-workouts-you-must-see/)
-- [development of abs](https://fitness.allwomenstalk.com/workouts-to-achieve-muscle-development-in-your-abs/)
-- [call me maybe squat challenge](https://fitness.allwomenstalk.com/exercisesto-achieve-a-kick-ass-booty-in-bikini-bottoms/)
-- [eye of the tiger dance routine](https://fitness.allwomenstalk.com/eye-of-the-tiger-exercises-to-improve-your-agility/)
-- [piyo workout plan](https://fitness.allwomenstalk.com/toned-body-infographics-you-need-to-look-at-now/)
-- [bells exercise](https://fitness.allwomenstalk.com/kettlebell-exercises-to-tone-every-inch-of-your-bod/)
 - [stretch marks from squats](https://fitness.allwomenstalk.com/get-slim-with-squats-heres-how-to-do-them-right/)
+- [elliptical workout for abs](https://fitness.allwomenstalk.com/one-machine-one-perfect-body-awesome-elliptical-workouts-you-must-see/)
+- [piyo workout plan](https://fitness.allwomenstalk.com/toned-body-infographics-you-need-to-look-at-now/)
+- [call me maybe squat challenge](https://fitness.allwomenstalk.com/exercisesto-achieve-a-kick-ass-booty-in-bikini-bottoms/)
+- [bells exercise](https://fitness.allwomenstalk.com/kettlebell-exercises-to-tone-every-inch-of-your-bod/)
+- [eye of the tiger dance routine](https://fitness.allwomenstalk.com/eye-of-the-tiger-exercises-to-improve-your-agility/)
+- [exercises to do in small spaces](https://fitness.allwomenstalk.com/excellent-workouts-you-can-do-in-small-spaces/)
+- [development of abs](https://fitness.allwomenstalk.com/workouts-to-achieve-muscle-development-in-your-abs/)
 - [healthy gym lunches](https://food.allwomenstalk.com/lunches-to-launch-you-through-your-evening-workout/)
 - [feel the burn quotes](https://fitness.allwomenstalk.com/does-giggling-burn-calories-find-out-with-these-funny-workout-quotes/)
-- [exercises to do in small spaces](https://fitness.allwomenstalk.com/excellent-workouts-you-can-do-in-small-spaces/)
-- [8 Easy Exercises to do Anywhere ...](https://health.allwomenstalk.com/easy-exercises-to-do-anywhere/)
-- [7 Unique Ways to Get Fit ...](https://weightloss.allwomenstalk.com/unique-ways-to-get-fit/)
+- [8 Easy Exercises to do Anywhere](https://health.allwomenstalk.com/easy-exercises-to-do-anywhere/)
+- [7 Unique Ways to Get Fit](https://weightloss.allwomenstalk.com/unique-ways-to-get-fit/)
 
 ## Site Information
 

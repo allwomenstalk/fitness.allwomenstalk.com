@@ -1,12 +1,12 @@
 ---
-title: "9 Super Simple Ways to Be Active While Sitting ..."
-description: "Sit on the Edge of Your Seat; Roll the Feet; Lean Back; Tighten Your Cheeks; Do Arm Circles"
+title: "9 Super Simple Ways to Be Active While Sitting"
+description: "As someone who uses a computer all day to work, I'm constantly trying to find ways to be active while sitting."
 url: "https://fitness.allwomenstalk.com/super-simple-ways-to-be-active-while-sitting/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2024-03-18"
 ---
 
-# 9 Super Simple Ways to Be Active While Sitting ...
+# 9 Super Simple Ways to Be Active While Sitting
 
 As someone who uses a computer all day to work, I'm constantly trying to find ways to be active while sitting. Sitting too much each day can lead to serious health issues. While I do get up and move around regularly, adding in some creative ways to be active while sitting helps keep me energized between breaks. Luckily, these activities are so simple anyone can do them multiple times daily.
 
@@ -50,18 +50,18 @@ Take every chance you can to get up and walk during the day. When you can't, try
 
 ## Related Posts
 
-- [7 Unusual Styles of Yoga to Try ...](https://fitene.com/unusual-styles-of-yoga-to-try/)
-- [7 Fantastic Exercises Using Resistance Bands ...](https://fitness.allwomenstalk.com/fantastic-exercises-using-resistance-bands/)
-- [Try These Ideas the Next Time You Hit the Gym ...](https://fitness.allwomenstalk.com/things-women-should-do-in-a-gym-at-least-once/)
-- [exercising in space](https://fitness.allwomenstalk.com/easy-exercises-you-can-do-in-small-spaces/)
+- [7 Unusual Styles of Yoga to Try](https://fitene.com/unusual-styles-of-yoga-to-try/)
+- [Try These Ideas the Next Time You Hit the Gym](https://fitness.allwomenstalk.com/things-women-should-do-in-a-gym-at-least-once/)
 - [fab tracker](https://fitness.allwomenstalk.com/fab-fitness-trackers-to-keep-you-motivated/)
-- [7 Exercises to Stretch and Strengthen Your Back .....](https://fitness.allwomenstalk.com/exercises-to-stretch-and-strengthen-your-back/)
-- [9 Must Know Tips for Better Interval Training ...](https://fitness.allwomenstalk.com/must-know-tips-for-better-interval-training/)
+- [9 Must Know Tips for Better Interval Training](https://fitness.allwomenstalk.com/must-know-tips-for-better-interval-training/)
 - [best core exercises for posture](https://fitness.allwomenstalk.com/exercises-to-strengthen-your-core-for-better-posture/)
-- [7 Simple Tricks to Make Your Runs Easier ...](https://running.allwomenstalk.com/simple-tricks-to-make-your-runs-easier/)
-- [7 Exercises for Back Fat ...](https://fitness.allwomenstalk.com/exercises-for-back-fat/)
-- [7 Exercises You Can do Sitting down ...](https://weightloss.allwomenstalk.com/7-exercises-you-can-do-sitting-down/)
-- [7 Fun Ways a Busy Mom Can Exercise ...](https://parenting.allwomenstalk.com/7-fun-ways-a-busy-mom-can-exercise/)
+- [7 Simple Tricks to Make Your Runs Easier](https://running.allwomenstalk.com/simple-tricks-to-make-your-runs-easier/)
+- [7 Exercises for Back Fat](https://fitness.allwomenstalk.com/exercises-for-back-fat/)
+- [7 Fantastic Exercises Using Resistance Bands](https://fitness.allwomenstalk.com/fantastic-exercises-using-resistance-bands/)
+- [7 Exercises to Stretch and Strengthen Your Back](https://fitness.allwomenstalk.com/exercises-to-stretch-and-strengthen-your-back/)
+- [exercising in space](https://fitness.allwomenstalk.com/easy-exercises-you-can-do-in-small-spaces/)
+- [7 Exercises You Can do Sitting down](https://weightloss.allwomenstalk.com/7-exercises-you-can-do-sitting-down/)
+- [7 Fun Ways a Busy Mom Can Exercise](https://parenting.allwomenstalk.com/7-fun-ways-a-busy-mom-can-exercise/)
 
 ## Site Information
 

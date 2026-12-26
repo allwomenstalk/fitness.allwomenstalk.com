@@ -1,12 +1,12 @@
 ---
-title: "8 Workout Moves That Are a Waste of Time ..."
-description: "Crunches; Bench Dips; Adductor and Abductor Machines; Weighted Side Bend; Leg Extension"
+title: "8 Workout Moves That Are a Waste of Time"
+description: "Some of your favorite exercises are putting unwanted pressure on your bones. After all, you want to help your body, not hurt it."
 url: "https://fitness.allwomenstalk.com/workout-moves-that-are-a-waste-of-time/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2024-03-07"
 ---
 
-# 8 Workout Moves That Are a Waste of Time ...
+# 8 Workout Moves That Are a Waste of Time
 
 Some of your favorite exercises are putting unwanted pressure on your bones. After all, you want to help your body, not hurt it. That's why [Redbook Mag](https://www.redbookmag.com/body/health-fitness/tips/a22622/bad-exercises/) suggests that you stop performing these workout moves:
 
@@ -63,17 +63,17 @@ What exercises do you always skip?
 ## Related Posts
 
 - [hardcore tatoo](https://beauty.allwomenstalk.com/these-tattoos-are-meant-for-hardcore-fitness-fanatics/)
-- [quickly calories](https://fitness.allwomenstalk.com/burn-calories-quickly-with-this-treadmill-interval-workout/)
-- [does dancing burn more calories than running](https://fitness.allwomenstalk.com/exercises-thatll-burn-more-fat-than-running-would/)
 - [brunette gym selfie](https://fitness.allwomenstalk.com/ladies-try-these-tips-to-bump-up-the-burn/)
-- [10 reasons that motivates you to do exercise](https://fitness.allwomenstalk.com/how-to-motivate-yourself-to-work-out-early-in-the-morn/)
 - [home yoga essentials](https://fitness.allwomenstalk.com/these-yoga-essentials-will-get-you-started-in-the-studio/)
+- [quickly calories](https://fitness.allwomenstalk.com/burn-calories-quickly-with-this-treadmill-interval-workout/)
+- [pilates addiction](https://fitness.allwomenstalk.com/follow-this-guide-to-become-an-exercise-addict/)
+- [does dancing burn more calories than running](https://fitness.allwomenstalk.com/exercises-thatll-burn-more-fat-than-running-would/)
+- [does rocking back and forth burn calories](https://fitness.allwomenstalk.com/these-exercises-will-burn-more-calories-than-you-can-believe/)
 - [why is the 3 finger salute in hunger games bad](https://fitness.allwomenstalk.com/can-you-complete-this-hunger-games-fitness-challenge/)
 - [eres fitness](https://fitness.allwomenstalk.com/stay-fit-by-stealing-these-tricks-from-men/)
-- [pilates addiction](https://fitness.allwomenstalk.com/follow-this-guide-to-become-an-exercise-addict/)
-- [does rocking back and forth burn calories](https://fitness.allwomenstalk.com/these-exercises-will-burn-more-calories-than-you-can-believe/)
-- [8 Workouts You Won't Hate ...](https://weightloss.allwomenstalk.com/8-workouts-you-wont-hate/)
-- [7 Exercises to Avoid ...](https://fitene.com/exercises-to-avoid/)
+- [10 reasons that motivates you to do exercise](https://fitness.allwomenstalk.com/how-to-motivate-yourself-to-work-out-early-in-the-morn/)
+- [8 Workouts You Won't Hate](https://weightloss.allwomenstalk.com/8-workouts-you-wont-hate/)
+- [7 Exercises to Avoid](https://fitene.com/exercises-to-avoid/)
 
 ## Site Information
 

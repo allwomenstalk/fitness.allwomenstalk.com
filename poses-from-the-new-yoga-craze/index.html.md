@@ -1,12 +1,12 @@
 ---
-title: "9 Poses from Yoga to Get You Flexible AF ..."
-description: "Firefly Pose; Wide-Leg Handstand; Crow Pose; Grasshopper Pose; Standing One-Legged King Pigeon Pose"
+title: "9 Poses from Yoga to Get You Flexible AF"
+description: "According to PopSugar , there's a frightening new yoga craze that could end up hurting you."
 url: "https://fitness.allwomenstalk.com/poses-from-the-new-yoga-craze/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2022-07-20"
 ---
 
-# 9 Poses from Yoga to Get You Flexible AF ...
+# 9 Poses from Yoga to Get You Flexible AF
 
 According to [PopSugar](https://www.popsugar.co.uk/fitness/Namaskate-Skateboard-Yoga-Craze-38928719), there's a frightening new yoga craze that could end up hurting you. It involves all of the poses you know and love--except this time, a skateboard is involved. You won't want to try these yoga poses unless you're an expert or have some super soft cushions to land on.
 
@@ -68,18 +68,18 @@ These poses can be dangerous, so don't try them unless you have a way to protect
 
 ## Related Posts
 
+- [challenging workouts](https://fitness.allwomenstalk.com/try-these-crazy-workout-challenges/)
 - [200 calorie burn workout](https://fitness.allwomenstalk.com/try-this-200-calorie-blasting-workout-today/)
 - [couch workout](https://fitness.allwomenstalk.com/the-minute-sofa-workout-you-should-do-today/)
-- [dorm room workout](https://fitness.allwomenstalk.com/dorm-friendly-workouts-every-student-should-do/)
-- [challenging workouts](https://fitness.allwomenstalk.com/try-these-crazy-workout-challenges/)
-- [how to increase sex appeal as a man](https://fitness.allwomenstalk.com/workouts-thatll-boost-your-sex-appeal/)
+- [excuses for not working out](https://fitness.allwomenstalk.com/which-of-these-excuses-for-not-working-out-do-you-use/)
 - [afternoon exercise](https://fitness.allwomenstalk.com/why-morning-workouts-beat-afternoon-workouts/)
 - [fitness on netflix](https://fitness.allwomenstalk.com/workout-tips-for-when-youre-watching-netflix/)
-- [how to show your abs more](https://fitness.allwomenstalk.com/how-to-get-your-abs-to-show/)
 - [taylor lashae height](https://fitness.allwomenstalk.com/which-workout-is-right-for-your-body/)
-- [excuses for not working out](https://fitness.allwomenstalk.com/which-of-these-excuses-for-not-working-out-do-you-use/)
-- [7 Yoga Poses for Beginners ...](https://health.allwomenstalk.com/yoga-poses-for-beginners/)
-- [10 Fab Yoga Poses ...](https://allwomenstalk.com/10-fab-yoga-poses/)
+- [how to show your abs more](https://fitness.allwomenstalk.com/how-to-get-your-abs-to-show/)
+- [how to increase sex appeal as a man](https://fitness.allwomenstalk.com/workouts-thatll-boost-your-sex-appeal/)
+- [dorm room workout](https://fitness.allwomenstalk.com/dorm-friendly-workouts-every-student-should-do/)
+- [7 Yoga Poses for Beginners](https://health.allwomenstalk.com/yoga-poses-for-beginners/)
+- [10 Fab Yoga Poses](https://allwomenstalk.com/10-fab-yoga-poses/)
 
 ## Site Information
 

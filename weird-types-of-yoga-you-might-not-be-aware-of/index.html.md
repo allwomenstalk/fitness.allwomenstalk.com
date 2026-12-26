@@ -1,12 +1,12 @@
 ---
-title: "7 Weird Types of Yoga You Might Not Be Aware of ..."
-description: "Co-Ed Nude Yoga; Doga; Voga; Snowga; Stiletto Yoga"
+title: "7 Weird Types of Yoga You Might Not Be Aware of"
+description: "There are some pretty weird types of yoga out there."
 url: "https://fitness.allwomenstalk.com/weird-types-of-yoga-you-might-not-be-aware-of/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 7 Weird Types of Yoga You Might Not Be Aware of ...
+# 7 Weird Types of Yoga You Might Not Be Aware of
 
 There are some pretty weird types of yoga out there. You've probably heard of Bikram and Anusara, but maybe basic yoga classes sound a bit too boring for your tastes. If so, you might consider trying some of the crazier yoga classes out there. Just be forewarned: Some of them don't sound very relaxing. Here's a look at a few of the weird types of yoga classes that really exist:
 
@@ -56,18 +56,18 @@ Some of these weird types of yoga might annoy yoga purists. However, they might 
 
 ## Related Posts
 
-- [treadmill challenges](https://weightloss.allwomenstalk.com/ways-to-challenge-your-body-while-on-the-treadmill/)
-- [walking to get in shape](https://fitness.allwomenstalk.com/ways-to-get-in-shape-by-walking/)
-- [healthy activities for teens](https://teen.allwomenstalk.com/healthy-activities-for-teens-trying-to-stay-in-shape/)
-- [yoga open hips](https://fitness.allwomenstalk.com/yoga-poses-to-open-up-your-hips-and-make-you-more-supple/)
-- [when you don't feel like working out](https://fitness.allwomenstalk.com/reasons-to-work-out-even-when-you-dont-feel-like-it/)
-- [7rewards](https://fitness.allwomenstalk.com/rewards-of-exercising-regularly/)
-- [7 undeniable benefits of kettlebell training](https://fitness.allwomenstalk.com/of-the-most-effective-exercises-to-transform-your-body/)
 - [training for fitness competition](https://fitness.allwomenstalk.com/ways-to-prepare-for-a-fitness-competition/)
 - [tighten core exercises](https://fitness.allwomenstalk.com/tips-to-tone-and-tighten-your-core/)
+- [7rewards](https://fitness.allwomenstalk.com/rewards-of-exercising-regularly/)
+- [when you don't feel like working out](https://fitness.allwomenstalk.com/reasons-to-work-out-even-when-you-dont-feel-like-it/)
+- [treadmill challenges](https://weightloss.allwomenstalk.com/ways-to-challenge-your-body-while-on-the-treadmill/)
+- [7 undeniable benefits of kettlebell training](https://fitness.allwomenstalk.com/of-the-most-effective-exercises-to-transform-your-body/)
 - [rebecca louise 10 minute abs](https://fitness.allwomenstalk.com/xhit-workouts-worth-trying-out/)
-- [8 Yoga Styles ...](https://allwomenstalk.com/8-yoga-styles/)
-- [7 Accessories for Doing Yoga ...](https://allwomenstalk.com/7-accessories-for-doing-yoga/)
+- [walking to get in shape](https://fitness.allwomenstalk.com/ways-to-get-in-shape-by-walking/)
+- [yoga open hips](https://fitness.allwomenstalk.com/yoga-poses-to-open-up-your-hips-and-make-you-more-supple/)
+- [healthy activities for teens](https://teen.allwomenstalk.com/healthy-activities-for-teens-trying-to-stay-in-shape/)
+- [8 Yoga Styles](https://allwomenstalk.com/8-yoga-styles/)
+- [7 Accessories for Doing Yoga](https://allwomenstalk.com/7-accessories-for-doing-yoga/)
 
 ## Site Information
 

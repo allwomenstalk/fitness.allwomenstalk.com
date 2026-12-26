@@ -1,12 +1,12 @@
 ---
-title: "21 Fitness Goals for the Year 2018 ..."
-description: "Her Fab Beach Body; Her Beautiful Arms; Her Game Face; Her Abs; Her Running Buddy"
+title: "21 Fitness Goals for the Year 2018"
+description: "This year, I'm going to run my first marathon, try my hand at swimming, and plank like there's no tomorrow: I've got some serious #fitnessgoals!"
 url: "https://fitness.allwomenstalk.com/fitness-goals-for-the-year/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2021-02-04"
 ---
 
-# 21 Fitness Goals for the Year 2018 ...
+# 21 Fitness Goals for the Year 2018
 
 This year, I'm going to run my first marathon, try my hand at swimming, and plank like there's no tomorrow: I've got some serious #fitnessgoals! How about you? What are your **fitness goals for 2018**? Here are a few ideas, and a little inspo to get you going.
 
@@ -100,18 +100,18 @@ It helps to bring you own cheerleader!
 
 ## Related Posts
 
-- [Work out Your Entire Body with This One Move ...](https://fitness.allwomenstalk.com/work-out-your-entire-body-with-this-one-move/)
-- [will resistance bands help lose weight](https://fitness.allwomenstalk.com/how-resistance-bands-can-help-you-get-fit-faster/)
-- [How to Fit in Exercise when You're Busier than Eve...](https://fitness.allwomenstalk.com/how-to-fit-in-exercise-when-youre-busier-than-ever/)
-- [7 Fitness Resolutions That Are Actually Doable for...](https://fitness.allwomenstalk.com/fitness-resolutions-that-are-actually-doable-for-any-age/)
-- [What It's like to Hit the Gym after the Holidays ....](https://fitness.allwomenstalk.com/what-its-like-to-hit-the-gym-after-the-holidays/)
-- [Workout Gear That Will Help You Stick to Your New ...](https://fitness.allwomenstalk.com/workout-gear-that-will-help-you-stick-to-your-new-years-resolutions/)
+- [7 Fitness Resolutions That Are Actually Doable for Any Age](https://fitness.allwomenstalk.com/fitness-resolutions-that-are-actually-doable-for-any-age/)
+- [Workout Gear That Will Help You Stick to Your New Year's Resolutions](https://fitness.allwomenstalk.com/workout-gear-that-will-help-you-stick-to-your-new-years-resolutions/)
 - [things to think about while running](https://running.allwomenstalk.com/productive-things-to-think-about-during-your-run-time/)
-- [7 Ways Strength Training Can Help You during a Run...](https://fitness.allwomenstalk.com/ways-strength-training-can-help-you-during-a-run/)
-- [We All Experience These 7 Things during an Intense...](https://fitness.allwomenstalk.com/we-all-experience-these-things-during-an-intense-workout/)
-- [The 15-Minute ⏱ Workout Video for Complete Beginne...](https://fitness.allwomenstalk.com/the-15-minute-workout-video-for-complete-beginners/)
-- [8 Important Health and Fitness Goals for 2013 ...](https://weightloss.allwomenstalk.com/important-health-and-fitness-goals-for/)
-- [8 Movies to Inspire You to Get Fit ...](https://movies.allwomenstalk.com/movies-to-inspire-you-to-get-fit/)
+- [7 Ways Strength Training Can Help You during a Run](https://fitness.allwomenstalk.com/ways-strength-training-can-help-you-during-a-run/)
+- [The 15-Minute ⏱ Workout Video for Complete Beginners](https://fitness.allwomenstalk.com/the-15-minute-workout-video-for-complete-beginners/)
+- [Work out Your Entire Body with This One Move](https://fitness.allwomenstalk.com/work-out-your-entire-body-with-this-one-move/)
+- [will resistance bands help lose weight](https://fitness.allwomenstalk.com/how-resistance-bands-can-help-you-get-fit-faster/)
+- [How to Fit in Exercise when You're Busier than Ever](https://fitness.allwomenstalk.com/how-to-fit-in-exercise-when-youre-busier-than-ever/)
+- [We All Experience These 7 Things during an Intense Workout](https://fitness.allwomenstalk.com/we-all-experience-these-things-during-an-intense-workout/)
+- [What It's like to Hit the Gym after the Holidays](https://fitness.allwomenstalk.com/what-its-like-to-hit-the-gym-after-the-holidays/)
+- [8 Important Health and Fitness Goals for 2013](https://weightloss.allwomenstalk.com/important-health-and-fitness-goals-for/)
+- [8 Movies to Inspire You to Get Fit](https://movies.allwomenstalk.com/movies-to-inspire-you-to-get-fit/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Soothe Your Sore Muscles with These Yoga-inspired Stretches ..."
-description: "Standing Forward Fold; Downward Dog to Lunge; Head to Knee; Seated Forward Fold; Single-leg Hamstring Stretch"
+title: "Soothe Your Sore Muscles with These Yoga-inspired Stretches"
+description: "Working out is awesome. However, it can leave you with some pretty sore muscles."
 url: "https://fitness.allwomenstalk.com/soothe-your-sore-muscles-with-these-yoga-inspired-stretches/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# Soothe Your Sore Muscles with These Yoga\-inspired Stretches ...
+# Soothe Your Sore Muscles with These Yoga\-inspired Stretches
 
 Working out is awesome. However, it can leave you with some pretty sore muscles. Instead of having to wait it out, combat those sore muscles with some stretching! Seriously, stretching can save you lots of pain. Check out these yoga-inspired stretches to help soothe your sore muscles:
 
@@ -49,18 +49,18 @@ Want some more yoga-inspired stretches? Check out the rest of them on [cosmopoli
 
 ## Related Posts
 
-- [switch hula hoop](https://fitness.allwomenstalk.com/fun-hula-hoop-exercises-to-get-those-hips-gyrating/)
 - [rewards to give yourself](https://fitness.allwomenstalk.com/excellent-exercise-rewards-to-keep-you-motivated/)
 - [can you lose weight jumping on a trampoline](https://fitness.allwomenstalk.com/super-easy-trampoline-exercises-to-boost-weight-loss/)
-- [best drugstore pre workout](https://fitness.allwomenstalk.com/great-ways-to-relax-before-working-out/)
-- [does jump rope build calves](https://fitness.allwomenstalk.com/awesome-exercises-for-curvaceous-calves/)
-- [how to get rid of muffin top in a week](https://fitness.allwomenstalk.com/exercises-to-banish-that-muffin-top/)
 - [active activities for couples](https://love.allwomenstalk.com/active-date-ideas-thatll-help-you-both-get-fit-while-having-fun/)
+- [best drugstore pre workout](https://fitness.allwomenstalk.com/great-ways-to-relax-before-working-out/)
+- [how to get rid of muffin top in a week](https://fitness.allwomenstalk.com/exercises-to-banish-that-muffin-top/)
+- [does jump rope build calves](https://fitness.allwomenstalk.com/awesome-exercises-for-curvaceous-calves/)
+- [how to get rid of bingo wings](https://fitness.allwomenstalk.com/the-best-exercises-to-tone-your-arms-to-prevent-bingo-wings/)
 - [oblique exercises love handles](https://fitness.allwomenstalk.com/exercises-to-lose-those-love-handles/)
 - [20 lb kettlebell workout](https://fitness.allwomenstalk.com/the-best-exercises-using-kettle-bells/)
-- [how to get rid of bingo wings](https://fitness.allwomenstalk.com/the-best-exercises-to-tone-your-arms-to-prevent-bingo-wings/)
-- [9 Ways to Avoid Muscle Soreness after Exercise ...](https://health.allwomenstalk.com/ways-to-avoid-muscle-soreness-after-exercise/)
-- [8 Great Post-Workout Stretches ...](https://weightloss.allwomenstalk.com/great-post-workout-stretches/)
+- [switch hula hoop](https://fitness.allwomenstalk.com/fun-hula-hoop-exercises-to-get-those-hips-gyrating/)
+- [9 Ways to Avoid Muscle Soreness after Exercise](https://health.allwomenstalk.com/ways-to-avoid-muscle-soreness-after-exercise/)
+- [8 Great Post-Workout Stretches](https://weightloss.allwomenstalk.com/great-post-workout-stretches/)
 
 ## Site Information
 

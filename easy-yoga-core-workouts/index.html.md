@@ -1,12 +1,12 @@
 ---
-title: "Easy Yoga Core Workouts No Equipment Necessary ..."
-description: "Planks; Downward Facing Dog; Boat Pose"
+title: "Easy Yoga Core Workouts No Equipment Necessary"
+description: "Summer is long gone but that is no excuse to ditch your workout. Cold weather the perfect time for some easy yoga core workouts."
 url: "https://fitness.allwomenstalk.com/easy-yoga-core-workouts/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2022-08-04"
 ---
 
-# Easy Yoga Core Workouts No Equipment Necessary ...
+# Easy Yoga Core Workouts No Equipment Necessary
 
 Summer is long gone but that is no excuse to ditch your workout. Cold weather the perfect time for some **easy yoga core workouts.** Even though you may not be wearing a bikini, just think about how great your upcoming summer body will be if you start putting work in earlier. Who doesn’t want abs? I will share with you a few **easy yoga core workouts** that you can do now for a hot body when summer comes back around.
 
@@ -36,8 +36,8 @@ Get up off the couch, ditch the chips, and try these 3 core workouts. You’re w
 - [working out girls](https://fitness.allwomenstalk.com/ways-to-make-morning-workouts-easier/)
 - [advice for beginners at the gym](https://fitness.allwomenstalk.com/practical-gym-tips-for-beginners/)
 - [skips shoes](https://fitness.allwomenstalk.com/times-its-ok-to-skip-your-workout/)
-- [7 Yoga Poses for Beginners ...](https://health.allwomenstalk.com/yoga-poses-for-beginners/)
-- [Yoga for the Time-Challenged, Busy Woman ...](https://allwomenstalk.com/yoga-for-the-time-challenged-busy-woman/)
+- [7 Yoga Poses for Beginners](https://health.allwomenstalk.com/yoga-poses-for-beginners/)
+- [Yoga for the Time-Challenged, Busy Woman](https://allwomenstalk.com/yoga-for-the-time-challenged-busy-woman/)
 
 ## Site Information
 

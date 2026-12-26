@@ -1,12 +1,12 @@
 ---
-title: "10 Biggest Fitness Myths Totally BUSTED ..."
-description: "Myth = Spot Reduction Works; Myth = Your Abs Are Divided in Upper, Middle and Lower Regions; Myth = Squats Kill Your Knees; Myth = Deadlifts Hurt Your Back"
+title: "10 Biggest Fitness Myths Totally BUSTED"
+description: "As you look around the gym you notice people doing different workouts."
 url: "https://fitness.allwomenstalk.com/biggest-fitness-myths-totally-busted/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 10 Biggest Fitness Myths Totally BUSTED ...
+# 10 Biggest Fitness Myths Totally BUSTED
 
 As you look around the gym you notice people doing different workouts. Some are strict cardio, others are lifting heavy, there are the light weight lifters and everything in between. So what is the right workout and why are we all doing things so differently? Let's take a reality check as I bring the truth to light. As a certified trainer for well over a decade I know the fitness myths that are so widespread. Let me share with you the truth to help you get your fit on, starting today!
 
@@ -56,16 +56,16 @@ With all these fitness myths brought to reality, are you ready to get your fit o
 
 - [best exercise for balance](https://fitness.allwomenstalk.com/absolute-best-exercises-for-people-who-need-to-improve-balance/)
 - [girls work out](https://fitness.allwomenstalk.com/workouts-to-motivateyou-for-the-girl-whos-tired-af-to-work-out/)
-- [jiggle girl](https://fitness.allwomenstalk.com/7-days-of-arm-workoutsfor-girls-who-want-to-say-byeto-the-jiggle/)
+- [fabulous 50 chest workout](https://fitness.allwomenstalk.com/get-a-boob-lift-without-surgery-with-these-chest-exercises/)
+- [how to motivate a girl](https://fitness.allwomenstalk.com/ways-all-fit-girl-use-fitness-trackers-and-you-should-too/)
+- [ballerina thighs](https://fitness.allwomenstalk.com/insanely-effective-ballet-moves-for-girls-who-are-struggling-to-get-thinner-thighs/)
+- [barre workout home](https://fitness.allwomenstalk.com/kickass-home-barre-workouts-for-girls-who-want-a-hot-toned-body/)
+- [fitness blender kickboxing](https://fitness.allwomenstalk.com/workouts-you-can-do-in-your-pjsfor-girlswho-cant-make-it-to-the-gym/)
 - [work out pole](https://fitness.allwomenstalk.com/full-body-sculpting-pole-dancing-exercise-for-girls-who-feel-adventurous/)
 - [pokemon fitness](https://fitness.allwomenstalk.com/pokemon-go-fitness-challenge-to-get-you-in-shape-in-days/)
-- [barre workout home](https://fitness.allwomenstalk.com/kickass-home-barre-workouts-for-girls-who-want-a-hot-toned-body/)
-- [ballerina thighs](https://fitness.allwomenstalk.com/insanely-effective-ballet-moves-for-girls-who-are-struggling-to-get-thinner-thighs/)
-- [how to motivate a girl](https://fitness.allwomenstalk.com/ways-all-fit-girl-use-fitness-trackers-and-you-should-too/)
-- [fabulous 50 chest workout](https://fitness.allwomenstalk.com/get-a-boob-lift-without-surgery-with-these-chest-exercises/)
-- [fitness blender kickboxing](https://fitness.allwomenstalk.com/workouts-you-can-do-in-your-pjsfor-girlswho-cant-make-it-to-the-gym/)
-- [9 Quick Exercises to Lose Weight ...](https://fitene.com/quick-exercises-to-lose-weight/)
-- [8 Surprisingly Effective Fitness Fads You Have to ...](https://health.allwomenstalk.com/surprisingly-effective-fitness-fads-you-have-to-try/)
+- [jiggle girl](https://fitness.allwomenstalk.com/7-days-of-arm-workoutsfor-girls-who-want-to-say-byeto-the-jiggle/)
+- [9 Quick Exercises to Lose Weight](https://fitene.com/quick-exercises-to-lose-weight/)
+- [8 Surprisingly Effective Fitness Fads You Have to Try](https://health.allwomenstalk.com/surprisingly-effective-fitness-fads-you-have-to-try/)
 
 ## Site Information
 

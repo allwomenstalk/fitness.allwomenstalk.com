@@ -1,12 +1,12 @@
 ---
-title: "23 Female Athletes Who Are Forever Our She-roes ..."
-description: "Bonnie Blair; Nadia Comăneci; Misty Copeland; Mo'ne Davis; Gabby Douglas"
+title: "23 Female Athletes Who Are Forever Our She-roes"
+description: "Why settle for heroes when we have so many she-roes we can admire?"
 url: "https://fitness.allwomenstalk.com/female-athletes-who-are-forever-our-she-roes/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2015-08-30"
 ---
 
-# 23 Female Athletes Who Are Forever Our She\-roes ...
+# 23 Female Athletes Who Are Forever Our She\-roes
 
 Why settle for heroes when we have so many she-roes we can admire? These are the female athletes who keep us in awe, who inspire us, who generally kick butt. Some have been our she-roes since we were little, some have just hit the scene. Who would you add to this list?
 
@@ -154,18 +154,18 @@ Granted, these women aren't perfect (who is?), but they'll always be my sports s
 
 ## Related Posts
 
-- [dragon tattoos outline](https://beauty.allwomenstalk.com/drop-dead-gorgeous-dragon-tattoos/)
-- [queen bee movies](https://movies.allwomenstalk.com/queen-bees-from-movies-and-tv-you-cant-help-but-love/)
+- [best qualities in a woman](https://inspiration.allwomenstalk.com/the-qualities-that-make-a-woman-stand-out/)
 - [taylor swifts squad](https://fashion.allwomenstalk.com/these-women-in-taylor-swifts-squad-may-be-the-ultimate-style-inspo/)
-- [best paying jobs for females](https://money.allwomenstalk.com/the-best-paying-jobs-for-women-in/)
+- [queen bee movies](https://movies.allwomenstalk.com/queen-bees-from-movies-and-tv-you-cant-help-but-love/)
 - [classic female movie stars](https://movies.allwomenstalk.com/the-greatest-female-movie-characters/)
-- [inspirational barbies](https://celebs.allwomenstalk.com/inspirational-dolls-that-beat-barbies/)
 - [literary heroines](https://books.allwomenstalk.com/every-woman-should-look-up-to-these-literary-heroines/)
+- [best paying jobs for females](https://money.allwomenstalk.com/the-best-paying-jobs-for-women-in/)
+- [dragon tattoos outline](https://beauty.allwomenstalk.com/drop-dead-gorgeous-dragon-tattoos/)
+- [inspirational barbies](https://celebs.allwomenstalk.com/inspirational-dolls-that-beat-barbies/)
 - [best female sitcom characters](https://movies.allwomenstalk.com/the-best-female-buddy-sitcoms-that-make-you-appreciate-your-bff/)
 - [gender revals](https://parenting.allwomenstalk.com/awesome-gender-reveals/)
-- [best qualities in a woman](https://inspiration.allwomenstalk.com/the-qualities-that-make-a-woman-stand-out/)
-- [25 Hottest Supermodels ...](https://celebs.allwomenstalk.com/25-hottest-supermodels/)
-- [25 Hottest Female Celebrities under 25 ...](https://celebs.allwomenstalk.com/25-hottest-female-celebrities-under-25/)
+- [25 Hottest Supermodels](https://celebs.allwomenstalk.com/25-hottest-supermodels/)
+- [25 Hottest Female Celebrities under 25](https://celebs.allwomenstalk.com/25-hottest-female-celebrities-under-25/)
 
 ## Site Information
 

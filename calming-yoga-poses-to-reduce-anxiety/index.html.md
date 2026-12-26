@@ -1,12 +1,12 @@
 ---
-title: "7 Calming Yoga Poses to Reduce Anxiety ..."
-description: "Corpse Pose (Savasana); Extended Child's Pose (Utthita Balasana); Half Moon Position (Ardha Chandrasana); Tree Pose (Vrksasana)"
+title: "7 Calming Yoga Poses to Reduce Anxiety"
+description: "All of us should have our own little tricks to help us stay balanced when life seems to get the best of us, and one of the best is practicing yoga poses…"
 url: "https://fitness.allwomenstalk.com/calming-yoga-poses-to-reduce-anxiety/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Calming Yoga Poses to Reduce Anxiety ...
+# 7 Calming Yoga Poses to Reduce Anxiety
 
 All of us should have our own little tricks to help us stay balanced when life seems to get the best of us, and one of the best is practicing yoga poses to reduce anxiety. By transferring your focus to your body and breath, this ancient practice can help you slow down your entire system, calming your mind and releasing physical tension. Without further ado, here are 7 great yoga poses to reduce anxiety that can help you get through difficult times:
 
@@ -56,18 +56,18 @@ These are some of my favorite yoga poses that reduce anxiety. I hope you enjoy t
 
 ## Related Posts
 
-- [7 Ways You Can Be Your Own Therapist ...](https://inspiration.allwomenstalk.com/ways-you-can-be-your-own-therapist/)
-- [7 Ways to Cope if You're a Nervous Flyer ...](https://travel.allwomenstalk.com/ways-to-cope-if-youre-a-nervous-flyer/)
-- [7 Ways to Take a Quick Mental Vacation ...](https://inspiration.allwomenstalk.com/ways-to-take-a-quick-mental-vacation/)
-- [You'll Be Happier if You Stop Stressing about the ...](https://inspiration.allwomenstalk.com/little-things-to-stop-stressing-over-to-be-happier/)
-- [7 Stress Management Strategies That Can Change You...](https://inspiration.allwomenstalk.com/stress-management-strategies-that-can-change-your-life/)
-- [7 Ways to Banish Work Blues ...](https://money.allwomenstalk.com/ways-to-banish-work-blues/)
-- [7 Ways to Combat Memory Loss ...](https://health.allwomenstalk.com/ways-to-combat-memory-loss/)
-- [7 Helpful Ways to Overcome Creative Block ...](https://inspiration.allwomenstalk.com/helpful-ways-to-overcome-creative-block/)
-- [Fulfilling Activities for an Instant Mood Boost .....](https://inspiration.allwomenstalk.com/ways-to-improve-your-mood-instantly/)
-- [7 Ways to Manage Your Time Effectively ...](https://inspiration.allwomenstalk.com/ways-to-manage-your-time-effectively/)
-- [10 Easy Ways to Relieve Anxiety ...](https://allwomenstalk.com/10-easy-ways-to-relieve-anxiety/)
-- [7 Yoga Poses to Help You Sleep ...](https://allwomenstalk.com/7-yoga-poses-to-help-you-sleep/)
+- [Fulfilling Activities for an Instant Mood Boost](https://inspiration.allwomenstalk.com/ways-to-improve-your-mood-instantly/)
+- [7 Ways to Banish Work Blues](https://money.allwomenstalk.com/ways-to-banish-work-blues/)
+- [7 Ways to Take a Quick Mental Vacation](https://inspiration.allwomenstalk.com/ways-to-take-a-quick-mental-vacation/)
+- [7 Ways You Can Be Your Own Therapist](https://inspiration.allwomenstalk.com/ways-you-can-be-your-own-therapist/)
+- [7 Helpful Ways to Overcome Creative Block](https://inspiration.allwomenstalk.com/helpful-ways-to-overcome-creative-block/)
+- [7 Ways to Cope if You're a Nervous Flyer](https://travel.allwomenstalk.com/ways-to-cope-if-youre-a-nervous-flyer/)
+- [7 Ways to Manage Your Time Effectively](https://inspiration.allwomenstalk.com/ways-to-manage-your-time-effectively/)
+- [7 Stress Management Strategies That Can Change Your Life](https://inspiration.allwomenstalk.com/stress-management-strategies-that-can-change-your-life/)
+- [You'll Be Happier if You Stop Stressing about the Little Things](https://inspiration.allwomenstalk.com/little-things-to-stop-stressing-over-to-be-happier/)
+- [7 Ways to Combat Memory Loss](https://health.allwomenstalk.com/ways-to-combat-memory-loss/)
+- [10 Easy Ways to Relieve Anxiety](https://allwomenstalk.com/10-easy-ways-to-relieve-anxiety/)
+- [7 Yoga Poses to Help You Sleep](https://allwomenstalk.com/7-yoga-poses-to-help-you-sleep/)
 
 ## Site Information
 

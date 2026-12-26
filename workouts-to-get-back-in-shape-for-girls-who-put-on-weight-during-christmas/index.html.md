@@ -1,12 +1,12 @@
 ---
-title: "Workouts to Get Back in Shape for Girls Who Put on Weight during Christmas ..."
-description: "Burn 500 Calories in Just 45 Minutes; Cardio and Abs; Power Yoga; Tone Your Body; Dance It out"
+title: "Workouts to Get Back in Shape for Girls Who Put on Weight during Christmas"
+description: "If you managed to pack on the pounds during the holidays, I totally get it. It is a seriously tempting time of year."
 url: "https://fitness.allwomenstalk.com/workouts-to-get-back-in-shape-for-girls-who-put-on-weight-during-christmas/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2023-12-29"
 ---
 
-# Workouts to Get Back in Shape for Girls Who Put on Weight during Christmas ...
+# Workouts to Get Back in Shape for Girls Who Put on Weight during Christmas
 
 If you managed to pack on the pounds during the holidays, I totally get it. It is a seriously tempting time of year. But this does not mean you should accept this as something you have to live with. it may be the time to get up and get your body moving. Don’t fret about the number on the scale because with hard work, healthy eating and dedication, you can get in serious shape and defy your weight gain. Follow along to these videos that will guide you and get you on track to getting back to your pre-holiday shape. With these programs you will get in shape and may even find yourself feeling so much energy! So what are you waiting for? Are you ready to get moving?
 
@@ -42,18 +42,18 @@ So get on track with one of these workouts every day of the week and do not forg
 
 ## Related Posts
 
-- [best exercise for midsection](https://fitness.allwomenstalk.com/moves-to-trim-and-tone-your-midsection-for-a-rockin-bod/)
-- [12 minute tabata workout calories](https://weightloss.allwomenstalk.com/hardcore-tabata-workouts-for-girls-wanting-serious-results/)
-- [how much walking to burn 200 calories](https://fitness.allwomenstalk.com/easy-exercises-you-can-do-anywhere-to-burn-200-calories-in-only-15-minutes/)
-- [victoria secret booty lift cream](https://fitness.allwomenstalk.com/minute-booty-workouts-to-give-you-a-fab-behind-in-no-time/)
-- [how many steps in a mile fitbit](https://fitness.allwomenstalk.com/fitbit-hacks-that-are-pure-genius-for-your-fitness-goals/)
-- [toning full body workout](https://fitness.allwomenstalk.com/total-body-toning-workouts-to-get-you-fit-in-a-flash/)
 - [lazy stomach exercises](https://fitness.allwomenstalk.com/simple-yet-effective-ab-exercises-for-girls-lacking-in-effort/)
+- [how much walking to burn 200 calories](https://fitness.allwomenstalk.com/easy-exercises-you-can-do-anywhere-to-burn-200-calories-in-only-15-minutes/)
+- [12 minute tabata workout calories](https://weightloss.allwomenstalk.com/hardcore-tabata-workouts-for-girls-wanting-serious-results/)
 - [exercise apps for women](https://apps.allwomenstalk.com/savvy-exercise-apps-for-girls-who-like-working-out-indoors/)
-- [ab workouts for girls](https://fitness.allwomenstalk.com/killer-workouts-for-girls-who-want-knockout-abs/)
+- [best exercise for midsection](https://fitness.allwomenstalk.com/moves-to-trim-and-tone-your-midsection-for-a-rockin-bod/)
 - [10 crunches a day](https://fitness.allwomenstalk.com/workout-challenges-to-get-you-seriously-fit-in-30-days/)
-- [Simple Ways to Maintain Your Weight for Girls Who ...](https://weightloss.allwomenstalk.com/heres-how-to-stay-at-your-happy-weight/)
-- [Game-Changers for Girls Who Need to Fire up Their ...](https://weightloss.allwomenstalk.com/sick-and-tired-of-your-weight-loss-routine-heres-what-to-do/)
+- [how many steps in a mile fitbit](https://fitness.allwomenstalk.com/fitbit-hacks-that-are-pure-genius-for-your-fitness-goals/)
+- [ab workouts for girls](https://fitness.allwomenstalk.com/killer-workouts-for-girls-who-want-knockout-abs/)
+- [victoria secret booty lift cream](https://fitness.allwomenstalk.com/minute-booty-workouts-to-give-you-a-fab-behind-in-no-time/)
+- [toning full body workout](https://fitness.allwomenstalk.com/total-body-toning-workouts-to-get-you-fit-in-a-flash/)
+- [Simple Ways to Maintain Your Weight for Girls Who Nailed Their Goal](https://weightloss.allwomenstalk.com/heres-how-to-stay-at-your-happy-weight/)
+- [Game-Changers for Girls Who Need to Fire up Their Weight Loss Routine](https://weightloss.allwomenstalk.com/sick-and-tired-of-your-weight-loss-routine-heres-what-to-do/)
 
 ## Site Information
 

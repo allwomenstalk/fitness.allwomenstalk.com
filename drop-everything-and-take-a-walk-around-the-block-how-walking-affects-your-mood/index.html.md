@@ -1,12 +1,12 @@
 ---
-title: "Drop Everything and Take a Walk around the Block: How Walking Affects Your Mood ..."
-description: "It Boosts Endorphins; Weight Control; Social Time; It Gives You a Break; Boosts Creativity"
+title: "Drop Everything and Take a Walk around the Block: How Walking Affects Your Mood"
+description: "Ever felt down in the dumps and taken a walk around the block, only to feel so much better? There’s a reason for that!"
 url: "https://fitness.allwomenstalk.com/drop-everything-and-take-a-walk-around-the-block-how-walking-affects-your-mood/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Drop Everything and Take a Walk around the Block: How Walking Affects Your Mood ...
+# Drop Everything and Take a Walk around the Block: How Walking Affects Your Mood
 
 Ever felt down in the dumps and taken a walk around the block, only to feel so much better? There’s a reason for that! Walking is beneficial for many reasons and it’s such a simple way to take better care of yourself. You can walk anywhere – your neighborhood, the office complex where you work or the park with your kids. No matter where you do it, a nice walk is going to boost your mood. Here’s why.
 
@@ -43,17 +43,17 @@ Do you walk? Why does it make you happy?
 ## Related Posts
 
 - [the art of laziness](https://inspiration.allwomenstalk.com/ways-to-cultivate-the-art-of-laziness/)
-- [How to Feel like a Complete Badass when You're Los...](https://inspiration.allwomenstalk.com/how-to-feel-like-a-complete-badass/)
-- [how to chill out](https://lifestyle.allwomenstalk.com/easy-ways-to-chill-out-if-you-have-no-free-time/)
 - [craziest apps](https://apps.allwomenstalk.com/de-stressing-apps-that-will-help-you-regain-your-cool-even-on-the-craziest-day/)
-- [tough day](https://inspiration.allwomenstalk.com/how-to-get-through-a-tough-week/)
 - [how to blow off steam when angry](https://inspiration.allwomenstalk.com/getting-wound-up-how-to-let-off-steam-without-blowing-your-top/)
-- [7 heavenly breaths](https://fitness.allwomenstalk.com/exercises-meant-for-reducing-your-stress/)
-- [overworked mother](https://parenting.allwomenstalk.com/tips-for-overwhelmed-and-overworked-mothers/)
 - [best ways to distract yourself](https://lifestyle.allwomenstalk.com/ways-to-distract-yourself-from-your-boring-reality/)
+- [overworked mother](https://parenting.allwomenstalk.com/tips-for-overwhelmed-and-overworked-mothers/)
+- [tough day](https://inspiration.allwomenstalk.com/how-to-get-through-a-tough-week/)
 - [i want to rant about something](https://inspiration.allwomenstalk.com/no-one-to-rant-to-get-out-your-emotions-by-doing-this-instead/)
-- [7 Reasons Exercising outside Can Help Prevent Depr...](https://fitness.allwomenstalk.com/reasons-exercising-outside-can-help-prevent-depression/)
-- [8 Tips on How to Be in a Good Mood as Often as Pos...](https://inspiration.allwomenstalk.com/tips-on-how-to-be-in-a-good-mood-as-often-as-possible/)
+- [how to chill out](https://lifestyle.allwomenstalk.com/easy-ways-to-chill-out-if-you-have-no-free-time/)
+- [7 heavenly breaths](https://fitness.allwomenstalk.com/exercises-meant-for-reducing-your-stress/)
+- [How to Feel like a Complete Badass when You're Losing It](https://inspiration.allwomenstalk.com/how-to-feel-like-a-complete-badass/)
+- [7 Reasons Exercising outside Can Help Prevent Depression](https://fitness.allwomenstalk.com/reasons-exercising-outside-can-help-prevent-depression/)
+- [8 Tips on How to Be in a Good Mood as Often as Possible](https://inspiration.allwomenstalk.com/tips-on-how-to-be-in-a-good-mood-as-often-as-possible/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Assess Your Physical Fitness ..."
-description: "Step Test; Perceived Exertion; A Mile Run or Walk; Push up; Plank"
+title: "7 Ways to Assess Your Physical Fitness"
+description: "As a trainer for over a decade, I have been blessed to have had the opportunity to train thousands of people of all ages, shapes and sizes."
 url: "https://fitness.allwomenstalk.com/ways-to-assess-your-physical-fitness/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways to Assess Your Physical Fitness ...
+# 7 Ways to Assess Your Physical Fitness
 
 As a trainer for over a decade, I have been blessed to have had the opportunity to train thousands of people of all ages, shapes and sizes. I have always assessed my client’s fitness level at the beginning to design the right program for where they are starting at and where they want to be. So if you want to just test your own fitness level you want to follow this guide to help you get started. Just remember to listen to your body and never overdo it.
 
@@ -42,18 +42,18 @@ So now that you know the ways to assess your fitness level, are you ready for th
 
 ## Related Posts
 
-- [7 Rules of Gym Etiquette You Should Know ...](https://fitness.allwomenstalk.com/rules-of-gym-etiquette-you-should-know/)
-- [Here's How to Make Your Workout Feel like It's Fly...](https://fitness.allwomenstalk.com/heres-how-to-make-your-workout-feel-like-its-flying-by/)
-- [challenge yoga poses](https://fitness.allwomenstalk.com/yoga-poses-to-challenge-your-body/)
-- [Find Your Perfect Workout with These Timeless Tips...](https://fitness.allwomenstalk.com/find-your-perfect-workout-with-these-timeless-tips/)
-- [select the correct answer. identify the place show...](https://running.allwomenstalk.com/steps-to-your-perfect-morning-run/)
+- [7 Awesome Classes to Try That do Not Feel like a Workout](https://fitness.allwomenstalk.com/awesome-classes-to-try-that-do-not-feel-like-a-workout/)
+- [7 Rules of Gym Etiquette You Should Know](https://fitness.allwomenstalk.com/rules-of-gym-etiquette-you-should-know/)
+- [7 Ways to Find a Workout Buddy That Motivates You](https://fitness.allwomenstalk.com/ways-to-find-a-workout-buddy-that-motivates-you/)
+- [Here Are the Hottest Ways for a Woman to Work out](https://fitness.allwomenstalk.com/here-are-the-hottest-ways-for-a-woman-to-work-out/)
 - [best exercises for circulation](https://fitness.allwomenstalk.com/improve-your-circulation-with-these-intense-exercises/)
-- [Here Are the Hottest Ways for a Woman to Work out ...](https://fitness.allwomenstalk.com/here-are-the-hottest-ways-for-a-woman-to-work-out/)
-- [7 Ways to Find a Workout Buddy That Motivates You ...](https://fitness.allwomenstalk.com/ways-to-find-a-workout-buddy-that-motivates-you/)
-- [28 Running Infographics to Motivate You out the Do...](https://running.allwomenstalk.com/running-infographics-to-motivate-you-out-the-door/)
-- [7 Awesome Classes to Try That do Not Feel like a W...](https://fitness.allwomenstalk.com/awesome-classes-to-try-that-do-not-feel-like-a-workout/)
-- [7 Quick Exercises to Get You in Shape ...](https://weightloss.allwomenstalk.com/quick-exercises-to-get-you-in-shape/)
-- [7 Unique Ways to Get Fit ...](https://weightloss.allwomenstalk.com/unique-ways-to-get-fit/)
+- [Find Your Perfect Workout with These Timeless Tips](https://fitness.allwomenstalk.com/find-your-perfect-workout-with-these-timeless-tips/)
+- [Here's How to Make Your Workout Feel like It's Flying by](https://fitness.allwomenstalk.com/heres-how-to-make-your-workout-feel-like-its-flying-by/)
+- [challenge yoga poses](https://fitness.allwomenstalk.com/yoga-poses-to-challenge-your-body/)
+- [28 Running Infographics to Motivate You out the Door](https://running.allwomenstalk.com/running-infographics-to-motivate-you-out-the-door/)
+- [select the correct answer. identify the place shown in the picture. photograph of a pyramid with the background of mountain and white cloud sky a. machu picchu b. copán c. teotihuacán d. la sagrada familia](https://running.allwomenstalk.com/steps-to-your-perfect-morning-run/)
+- [7 Quick Exercises to Get You in Shape](https://weightloss.allwomenstalk.com/quick-exercises-to-get-you-in-shape/)
+- [7 Unique Ways to Get Fit](https://weightloss.allwomenstalk.com/unique-ways-to-get-fit/)
 
 ## Site Information
 

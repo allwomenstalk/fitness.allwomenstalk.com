@@ -1,12 +1,12 @@
 ---
-title: "7 No Equipment Exercises You Can Squeeze into Any Schedule ..."
-description: "Eight Minutes is All You Need; Five Minute Arms; Five Minute Fat Blast; Look Good in Your Leggings Workout; Fierce Abs in 5"
+title: "7 No Equipment Exercises You Can Squeeze into Any Schedule"
+description: "As a certified trainer, I help people who work as many as 90 hours per week with limited time, get in shape."
 url: "https://fitness.allwomenstalk.com/no-equipment-exercises-you-can-squeeze-into-any-schedule/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 No Equipment Exercises You Can Squeeze into Any Schedule ...
+# 7 No Equipment Exercises You Can Squeeze into Any Schedule
 
 As a certified trainer, I help people who work as many as 90 hours per week with limited time, get in shape. With the right workout you can always find time. And if you make health and fitness your priority you can find time for exercise. To help you get started let me share with you some shorter workouts that are easy to carve into your busy day. And these workouts require zero equipment which means you can do them anywhere! So are you ready to get started? Then let’s do it - now!
 
@@ -42,18 +42,18 @@ So now that you have a few great workout ideas you can find a small amount of ti
 
 ## Related Posts
 
-- [insecure about arms](https://beauty.allwomenstalk.com/heres-how-to-hide-your-flabby-arms-no-weight-loss-required/)
-- [desk bound job](https://fitness.allwomenstalk.com/ways-to-exercise-when-you-have-a-desk-bound-job/)
-- [exercises for long legs](https://fitness.allwomenstalk.com/leg-workouts-you-must-be-already-doing-to-rock-your-jeans-shorts/)
-- [swimming shake](https://fitness.allwomenstalk.com/ways-to-shake-up-your-swimming-routine/)
 - [simple trampoline](https://fitness.allwomenstalk.com/simple-safe-trampoline-workouts-that-anyone-do/)
+- [desk bound job](https://fitness.allwomenstalk.com/ways-to-exercise-when-you-have-a-desk-bound-job/)
 - [jaw contouring makeup](https://beauty.allwomenstalk.com/exercises-and-contouring-tips-to-make-your-jawline-defined/)
-- [the work gym](https://fitness.allwomenstalk.com/gym-to-office-how-to-go-from-workout-to-work/)
-- [300 ab workout](https://fitness.allwomenstalk.com/see-how-fit-you-are-tough-workouts-only-super-fit-ladies-can-handle/)
-- [embarrassed to go to gym](https://fitness.allwomenstalk.com/dont-be-embarrassed-by-making-these-rookie-mistakes-at-the-gym-we-all-did-it/)
+- [insecure about arms](https://beauty.allwomenstalk.com/heres-how-to-hide-your-flabby-arms-no-weight-loss-required/)
 - [beauty pageant training near me](https://fitness.allwomenstalk.com/kick-butt-workouts-that-beauty-pageant-contestants-swear-by/)
-- [7 Ways to Stick to an Exercise Schedule ...](https://weightloss.allwomenstalk.com/7-ways-to-stick-to-an-exercise-schedule/)
-- [7 Ways to Sneak in Exercise ...](https://allwomenstalk.com/7-ways-to-sneak-in-exercise/)
+- [embarrassed to go to gym](https://fitness.allwomenstalk.com/dont-be-embarrassed-by-making-these-rookie-mistakes-at-the-gym-we-all-did-it/)
+- [exercises for long legs](https://fitness.allwomenstalk.com/leg-workouts-you-must-be-already-doing-to-rock-your-jeans-shorts/)
+- [300 ab workout](https://fitness.allwomenstalk.com/see-how-fit-you-are-tough-workouts-only-super-fit-ladies-can-handle/)
+- [swimming shake](https://fitness.allwomenstalk.com/ways-to-shake-up-your-swimming-routine/)
+- [the work gym](https://fitness.allwomenstalk.com/gym-to-office-how-to-go-from-workout-to-work/)
+- [7 Ways to Stick to an Exercise Schedule](https://weightloss.allwomenstalk.com/7-ways-to-stick-to-an-exercise-schedule/)
+- [7 Ways to Sneak in Exercise](https://allwomenstalk.com/7-ways-to-sneak-in-exercise/)
 
 ## Site Information
 

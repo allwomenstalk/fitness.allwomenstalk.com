@@ -1,12 +1,12 @@
 ---
-title: "7 Secrets of an Amazing Athlete That You Can Learn from ..."
-description: "Mental Strength is the Majority; Fuel with Passion; Cross Training is Key; Fall in Love with Your Training; Properly Fuel"
+title: "7 Secrets of an Amazing Athlete That You Can Learn from"
+description: "Want to know secrets of an amazing athlete that you can learn from?"
 url: "https://fitness.allwomenstalk.com/secrets-of-an-amazing-athlete-that-you-can-learn-from/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Secrets of an Amazing Athlete That You Can Learn from ...
+# 7 Secrets of an Amazing Athlete That You Can Learn from
 
 Want to know secrets of an amazing athlete that you can learn from? You see the athletic accomplishments marathon world record holder Paula Radcliffe, Olympic swimmer Stephanie Rice, surfer Sally Fitzgibbon and wonder what has helped them become so amazing. You watch them in awe and amazement. Is it genetics, talent, passion or are there secrets that make them such super athletes? How did these athletes become so darn amazing? If you look at many athletes, it is not genetics. In fact, their parents may even be non-athletic so there is something else that makes them successful. What makes them go beyond? Mental strength, passion, focus, fuel and training are just a few. Here is the list of secrets of an amazing athlete that you can learn from too:
 
@@ -42,18 +42,18 @@ So with all the secrets of an amazing athlete, are you ready to make changes in 
 
 ## Related Posts
 
-- [9 Awesome Reasons to Try Pilates ...](https://fitness.allwomenstalk.com/awesome-reasons-to-try-pilates/)
+- [9 Awesome Reasons to Try Pilates](https://fitness.allwomenstalk.com/awesome-reasons-to-try-pilates/)
 - [why is gym class important](https://teen.allwomenstalk.com/reasons-why-its-healthy-to-take-gym-class-seriously/)
-- [7 Ways to Shape up in 7 Minutes ...](https://fitness.allwomenstalk.com/ways-to-shape-up-in-7-minutes/)
-- [fab tracker](https://fitness.allwomenstalk.com/fab-fitness-trackers-to-keep-you-motivated/)
-- [Try These Ideas the Next Time You Hit the Gym ...](https://fitness.allwomenstalk.com/things-women-should-do-in-a-gym-at-least-once/)
+- [7 Ways to Shape up in 7 Minutes](https://fitness.allwomenstalk.com/ways-to-shape-up-in-7-minutes/)
 - [gym to destress](https://fitness.allwomenstalk.com/surprising-reasons-why-you-should-destress-before-working-out/)
-- [9 Super Simple Ways to Be Active While Sitting ...](https://fitness.allwomenstalk.com/super-simple-ways-to-be-active-while-sitting/)
+- [9 Super Simple Ways to Be Active While Sitting](https://fitness.allwomenstalk.com/super-simple-ways-to-be-active-while-sitting/)
+- [7 Unusual Styles of Yoga to Try](https://fitene.com/unusual-styles-of-yoga-to-try/)
+- [Try These Ideas the Next Time You Hit the Gym](https://fitness.allwomenstalk.com/things-women-should-do-in-a-gym-at-least-once/)
+- [fab tracker](https://fitness.allwomenstalk.com/fab-fitness-trackers-to-keep-you-motivated/)
+- [9 Must Know Tips for Better Interval Training](https://fitness.allwomenstalk.com/must-know-tips-for-better-interval-training/)
 - [best core exercises for posture](https://fitness.allwomenstalk.com/exercises-to-strengthen-your-core-for-better-posture/)
-- [9 Must Know Tips for Better Interval Training ...](https://fitness.allwomenstalk.com/must-know-tips-for-better-interval-training/)
-- [7 Unusual Styles of Yoga to Try ...](https://fitene.com/unusual-styles-of-yoga-to-try/)
-- [7 Simple Secrets of Success ...](https://lifestyle.allwomenstalk.com/simple-secrets-of-success/)
-- [7 Great Tips from My Personal Trainer ...](https://allwomenstalk.com/7-great-tips-from-my-personal-trainer/)
+- [7 Simple Secrets of Success](https://lifestyle.allwomenstalk.com/simple-secrets-of-success/)
+- [7 Great Tips from My Personal Trainer](https://allwomenstalk.com/7-great-tips-from-my-personal-trainer/)
 
 ## Site Information
 

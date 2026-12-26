@@ -16,7 +16,7 @@ We all want to be able to achieve our ultimate body; the one we feel sexy and co
 
 ![clothing, muscle, supermodel, model, thigh,](https://resize.allw.mn/1028x0/filters:format(webp)/filters:quality(70)/content/u7/ko/c3vfe5xe5939477ba90ad844675138_600x750.jpg)
 
-If motivation is your hang-up, change your exercise routine every 14 days. A University of Florida study discovered that people who modified their workouts twice a month were more likely than to stick to their plans compared to those who changed their regimens whenever they wanted to. Boredom didn���t appear to be a factor; it seems people simply enjoyed the variety more.
+If motivation is your hang-up, change your exercise routine every 14 days. A University of Florida study discovered that people who modified their workouts twice a month were more likely than to stick to their plans compared to those who changed their regimens whenever they wanted to. Boredom didn’t appear to be a factor; it seems people simply enjoyed the variety more.
 
 ## 2. Bring up Your Rear
 
@@ -296,7 +296,7 @@ Weighing yourself too often can cause you to obsess over every pound. Penner rec
 
 ![clothing, pink, sports, physical fitness, arm,](https://resize.allw.mn/1028x0/filters:format(webp)/filters:quality(70)/content/vo/j2/kbrt5tzy59356ebb17c80536329144_525x525.jpg)
 
-Having the proper footwear is essential for any workout, and for winter runs, that means sneaks with EVA (ethylene vinyl acetate), says Polly de Mille, an exercise physiologist who oversees New York Road Runner's Learning Series for first-time New York City Marathon runners. ���Polyurethane tends to get really stiff and cold in the winter, which could increase your risk of injury.” Another important feature is a waterproof and windproof upper: Look for shoes made with Gortex, or wrap your mesh uppers in duct tape to keep feet dry and warm.
+Having the proper footwear is essential for any workout, and for winter runs, that means sneaks with EVA (ethylene vinyl acetate), says Polly de Mille, an exercise physiologist who oversees New York Road Runner's Learning Series for first-time New York City Marathon runners. “Polyurethane tends to get really stiff and cold in the winter, which could increase your risk of injury.” Another important feature is a waterproof and windproof upper: Look for shoes made with Gortex, or wrap your mesh uppers in duct tape to keep feet dry and warm.
 
 ## 50. Give Fat a Chance
 

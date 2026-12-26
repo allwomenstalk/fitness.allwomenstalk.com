@@ -1,12 +1,12 @@
 ---
-title: "Ask Yourself These Questions before You Bail on a Workout ..."
-description: "Why Are You Working out?; Is Your Workout Goal Achievable?; Can You Benefit from Breaking Your Workout up?; Can You Drop It down a Notch?"
+title: "Ask Yourself These Questions before You Bail on a Workout"
+description: "As you set out for a ten mile run, as part of your marathon training or get ready for a high intensity workout, you have high hopes of a quick pace and…"
 url: "https://fitness.allwomenstalk.com/ask-yourself-these-questions-before-you-bail-on-a-workout/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2021-01-30"
 ---
 
-# Ask Yourself These Questions before You Bail on a Workout ...
+# Ask Yourself These Questions before You Bail on a Workout
 
 As you set out for a ten mile run, as part of your marathon training or get ready for a high intensity workout, you have high hopes of a quick pace and feeling your best. But within a mile or 5 minutes in, you realize that today just may not be your day to smash your goals. Your legs feel tight and you lack the spring in your step. So what should you do? Do you throw in the towel and take today as a rest day or simply finish your workout the best that you can? These are questions you should ask yourself before you bail on a workout!
 
@@ -56,18 +56,18 @@ So ask yourself these questions before you bail and just try to push through you
 
 ## Related Posts
 
-- [inshape for ladies](https://fitness.allwomenstalk.com/workouts-to-get-back-in-shape-for-girls-who-put-on-weight-during-christmas/)
-- [cardio barre calories](https://fitness.allwomenstalk.com/fit-girls-guide-to-the-best-fat-burning-workouts/)
-- [how to not embarrass yourself at the gym](https://fitness.allwomenstalk.com/awesome-tips-to-stop-your-gym-embarrassment-for-girls-wanting-to-get-fit/)
 - [arielle loewen age](https://fitness.allwomenstalk.com/real-cross-fit-enthusiasts-you-should-be-amazed-by/)
 - [busy girl workouts](https://fitness.allwomenstalk.com/workouts-you-can-do-in-minute-for-super-busy-girls/)
-- [lazy stomach exercises](https://fitness.allwomenstalk.com/simple-yet-effective-ab-exercises-for-girls-lacking-in-effort/)
 - [gym fails videos](https://funny.allwomenstalk.com/hilarious-gym-fails-we-all-cant-help-but-laugh-at-and-maybe-relate-to/)
-- [12 minute tabata workout calories](https://weightloss.allwomenstalk.com/hardcore-tabata-workouts-for-girls-wanting-serious-results/)
+- [how to not embarrass yourself at the gym](https://fitness.allwomenstalk.com/awesome-tips-to-stop-your-gym-embarrassment-for-girls-wanting-to-get-fit/)
+- [cardio barre calories](https://fitness.allwomenstalk.com/fit-girls-guide-to-the-best-fat-burning-workouts/)
 - [what are moves on a treadmill](https://fitness.allwomenstalk.com/fat-blasting-moves-for-when-youre-sick-of-the-treadmill/)
+- [inshape for ladies](https://fitness.allwomenstalk.com/workouts-to-get-back-in-shape-for-girls-who-put-on-weight-during-christmas/)
+- [lazy stomach exercises](https://fitness.allwomenstalk.com/simple-yet-effective-ab-exercises-for-girls-lacking-in-effort/)
 - [how much walking to burn 200 calories](https://fitness.allwomenstalk.com/easy-exercises-you-can-do-anywhere-to-burn-200-calories-in-only-15-minutes/)
-- [7 Reasons to Skip a Work-out ...](https://allwomenstalk.com/7-reasons-to-skip-a-work-out/)
-- [7 Reasons to Update Your Work-out ...](https://allwomenstalk.com/7-reasons-to-update-your-work-out/)
+- [12 minute tabata workout calories](https://weightloss.allwomenstalk.com/hardcore-tabata-workouts-for-girls-wanting-serious-results/)
+- [7 Reasons to Skip a Work-out](https://allwomenstalk.com/7-reasons-to-skip-a-work-out/)
+- [7 Reasons to Update Your Work-out](https://allwomenstalk.com/7-reasons-to-update-your-work-out/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Yes! You do Still Have to Exercise in Winter ..."
-description: "Boosted Immune System; Burns off Christmas Calories; Improves Mood; Embrace the Conditions; Longer Life!"
+title: "Yes! You do Still Have to Exercise in Winter"
+description: "It’s harder to be motivated to work out when it’s cold but winter is not a time to relax and skip exercise."
 url: "https://fitness.allwomenstalk.com/yes-you-do-still-have-to-exercise-in-winter/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2021-01-03"
 ---
 
-# Yes! You do Still Have to Exercise in Winter ...
+# Yes! You do Still Have to Exercise in Winter
 
 It’s harder to be motivated to work out when it’s cold but winter is not a time to relax and skip exercise. Winter is a time we generally eat more, spend more time indoors and thanks to the holidays, eat more. There are plenty of benefits to continuing your workout regimen through the winter – like these…
 
@@ -54,18 +54,18 @@ What’s your favorite winter exercise?
 
 ## Related Posts
 
-- [Indoor Dates for when the Weather outside is Frigh...](https://love.allwomenstalk.com/indoor-dates-for-when-the-weather-outside-is-frightful/)
-- [7 Ways to Run Your Best in Winter ...](https://running.allwomenstalk.com/ways-to-run-your-best-in-winter/)
-- [Phenomenal Ways to Rock 🤘 Your Winter Whites ...](https://fashion.allwomenstalk.com/ways-to-rock-your-winter-whites/)
-- [How to Make This Your Slimmest Winter of All Time ...](https://weightloss.allwomenstalk.com/how-to-make-this-your-slimmest-winter-of-all-time/)
-- [The Real Reasons Why Dreary Weather Gets You down ...](https://lifestyle.allwomenstalk.com/the-real-reasons-why-dreary-weather-gets-you-down/)
+- [Indoor Dates for when the Weather outside is Frightful](https://love.allwomenstalk.com/indoor-dates-for-when-the-weather-outside-is-frightful/)
+- [7 Tips to Protect Your Skin While Playing Winter Sports](https://skincare.allwomenstalk.com/tips-to-protect-your-skin-while-playing-winter-sports/)
+- [7 Ways to Run Your Best in Winter](https://running.allwomenstalk.com/ways-to-run-your-best-in-winter/)
+- [17 Things to Look Forward to in the Depths of Seasonal Depression](https://health.allwomenstalk.com/things-to-look-forward-to-in-the-depths-of-seasonal-depression/)
+- [The Real Reasons Why Dreary Weather Gets You down](https://lifestyle.allwomenstalk.com/the-real-reasons-why-dreary-weather-gets-you-down/)
+- [Phenomenal Ways to Rock 🤘 Your Winter Whites](https://fashion.allwomenstalk.com/ways-to-rock-your-winter-whites/)
+- [How to Make This Your Slimmest Winter of All Time](https://weightloss.allwomenstalk.com/how-to-make-this-your-slimmest-winter-of-all-time/)
+- [Screw the Snow – You Can Still Have a White Winter with These Foods](https://food.allwomenstalk.com/screw-the-snow-you-can-still-have-a-white-winter-with-these-foods/)
 - [something you keep in your car just in case](https://lifestyle.allwomenstalk.com/keep-these-things-in-your-car-in-case-of-a-snow-storm/)
-- [Screw the Snow – You Can Still Have a White Winter...](https://food.allwomenstalk.com/screw-the-snow-you-can-still-have-a-white-winter-with-these-foods/)
-- [17 Things to Look Forward to in the Depths of Seas...](https://health.allwomenstalk.com/things-to-look-forward-to-in-the-depths-of-seasonal-depression/)
-- [7 Tips to Protect Your Skin While Playing Winter S...](https://skincare.allwomenstalk.com/tips-to-protect-your-skin-while-playing-winter-sports/)
-- [How Swimming Can Keep You Strong, Even in Winter ....](https://fitness.allwomenstalk.com/how-swimming-can-keep-you-strong-even-in-winter/)
-- [7 Reasons to Start Working out in Fall ...](https://health.allwomenstalk.com/reasons-to-start-working-out-in-fall/)
-- [7 Reasons Why Winter Workouts Are Important for Yo...](https://fitness.allwomenstalk.com/reasons-why-winter-workouts-are-important-for-you/)
+- [How Swimming Can Keep You Strong, Even in Winter](https://fitness.allwomenstalk.com/how-swimming-can-keep-you-strong-even-in-winter/)
+- [7 Reasons to Start Working out in Fall](https://health.allwomenstalk.com/reasons-to-start-working-out-in-fall/)
+- [7 Reasons Why Winter Workouts Are Important for You](https://fitness.allwomenstalk.com/reasons-why-winter-workouts-are-important-for-you/)
 
 ## Site Information
 

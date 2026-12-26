@@ -1,12 +1,12 @@
 ---
-title: "How to Work out when You Have an Injury ..."
-description: "Talk to Your Doctor; Rule out Any and All Possibilities; Avoid the Area if That’s What the Doctor Advises; Look to YouTube Tutorials"
+title: "How to Work out when You Have an Injury"
+description: "Having an injury sucks, especially when you’re someone who’s a little addicted to working out."
 url: "https://fitness.allwomenstalk.com/how-to-work-out-when-you-have-an-injury/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# How to Work out when You Have an Injury ...
+# How to Work out when You Have an Injury
 
 Having an injury sucks, especially when you’re someone who’s a little addicted to working out. It can be so discouraging, and perhaps even depressing, knowing that you can’t work out, even though it’s something you love to do. Whether you currently have an injury or you’ve dealt with one in the past, these steps will inform you about what to do when you’re dealing with an injury but still want to exercise!
 
@@ -56,18 +56,18 @@ Have you ever worked out while sustaining an injury? How did you deal with it? L
 
 ## Related Posts
 
-- [7 Yoga Poses for People Who Want to Improve Their ...](https://fitness.allwomenstalk.com/yoga-poses-thatll-improve-your-brain/)
-- [meerkat full body](https://fitness.allwomenstalk.com/why-you-should-all-work-out-with-me-on-meerkat/)
-- [7 Fitness Resolutions That Are Actually Doable for...](https://fitness.allwomenstalk.com/fitness-resolutions-that-are-actually-doable-for-any-age/)
-- [How to Get the Most out of Having a Personal Train...](https://fitness.allwomenstalk.com/how-to-get-the-most-out-of-having-a-personal-trainer/)
-- [yoga for work](https://fitness.allwomenstalk.com/yoga-poses-you-can-do-at-work/)
-- [The 7 Accessories That'll Prevent Workout Injuries...](https://fitness.allwomenstalk.com/the-accessories-thatll-prevent-workout-injuries/)
-- [leg warmers gym](https://fitness.allwomenstalk.com/fitness-goals-for-the-year/)
-- [eco fitness gym](https://fitness.allwomenstalk.com/this-is-how-to-have-an-eco-friendly-workout/)
-- [Compound Exercises to Push You Harder than Ever be...](https://fitness.allwomenstalk.com/compound-exercises-to-push-you-harder-than-ever-before/)
 - [get fit](https://fitness.allwomenstalk.com/how-to-get-fit-in-nyc/)
-- [7 Reasons It is Okay to Be Sore after a Workout .....](https://fitness.allwomenstalk.com/reasons-it-is-okay-to-be-sore-after-a-workout/)
-- [Learn How to Relax before You Work out ...](https://fitness.allwomenstalk.com/great-ways-to-relax-before-working-out/)
+- [How to Get the Most out of Having a Personal Trainer](https://fitness.allwomenstalk.com/how-to-get-the-most-out-of-having-a-personal-trainer/)
+- [meerkat full body](https://fitness.allwomenstalk.com/why-you-should-all-work-out-with-me-on-meerkat/)
+- [yoga for work](https://fitness.allwomenstalk.com/yoga-poses-you-can-do-at-work/)
+- [The 7 Accessories That'll Prevent Workout Injuries](https://fitness.allwomenstalk.com/the-accessories-thatll-prevent-workout-injuries/)
+- [Compound Exercises to Push You Harder than Ever before](https://fitness.allwomenstalk.com/compound-exercises-to-push-you-harder-than-ever-before/)
+- [7 Yoga Poses for People Who Want to Improve Their Brain's Work](https://fitness.allwomenstalk.com/yoga-poses-thatll-improve-your-brain/)
+- [eco fitness gym](https://fitness.allwomenstalk.com/this-is-how-to-have-an-eco-friendly-workout/)
+- [leg warmers gym](https://fitness.allwomenstalk.com/fitness-goals-for-the-year/)
+- [7 Fitness Resolutions That Are Actually Doable for Any Age](https://fitness.allwomenstalk.com/fitness-resolutions-that-are-actually-doable-for-any-age/)
+- [7 Reasons It is Okay to Be Sore after a Workout](https://fitness.allwomenstalk.com/reasons-it-is-okay-to-be-sore-after-a-workout/)
+- [Learn How to Relax before You Work out](https://fitness.allwomenstalk.com/great-ways-to-relax-before-working-out/)
 
 ## Site Information
 

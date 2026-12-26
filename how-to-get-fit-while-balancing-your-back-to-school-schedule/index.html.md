@@ -1,12 +1,12 @@
 ---
-title: "How to Get Fit While Balancing Your Back to School Schedule ..."
-description: "Plan out a Schedule; Learn to Multitask; Make the Most of Every Moment; Break It up; Get up Earlier"
+title: "How to Get Fit While Balancing Your Back to School Schedule"
+description: "As you get back into the swings of things with back to school for yourself or if you are a mom, your children; life can become pretty hectic."
 url: "https://fitness.allwomenstalk.com/how-to-get-fit-while-balancing-your-back-to-school-schedule/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# How to Get Fit While Balancing Your Back to School Schedule ...
+# How to Get Fit While Balancing Your Back to School Schedule
 
 As you get back into the swings of things with back to school for yourself or if you are a mom, your children; life can become pretty hectic. Okay life can just become downright crazy. You did not realize how could you had it over the summer until now. With deadlines, classes, demands and balancing everyday life; how will you find time to get your workout in? Well where there is a will, there is a way so let me share with you how with the right balance you can get it done? If you learn to become a master of your time management you will prioritize in the order of necessity and find time for your fitness. Let me share with you my tips because as a mom of 3, runner, writer for AWS, trainer and Bootcamp owner I am the queen of getting it done and so can you!
 
@@ -42,18 +42,18 @@ So life is balance and finding time for your fitness is just what you need to do
 
 ## Related Posts
 
-- [You Need These 7 Things during Every Outdoor Worko...](https://fitness.allwomenstalk.com/you-need-these-things-during-every-outdoor-workout/)
-- [The Benefits of Having a Personal Trainer ...](https://fitness.allwomenstalk.com/the-benefits-of-having-a-personal-trainer/)
-- [7 Ways to Create a Workout You'll Love ...](https://fitness.allwomenstalk.com/ways-to-create-a-workout-youll-love/)
-- [how to get fitter running](https://running.allwomenstalk.com/how-to-get-fit-without-running-long-distance/)
 - [working out every single day](https://fitness.allwomenstalk.com/how-to-get-exercise-in-every-single-day/)
-- [New Ways You Can Learn to Love Your Workout ...](https://fitness.allwomenstalk.com/new-ways-you-can-learn-to-love-your-workout/)
-- [10 min ab sculpting workout](https://fitness.allwomenstalk.com/the-one-video-thatll-give-you-flat-abs/)
-- [7 Breathing Tips for Better Workouts ...](https://fitness.allwomenstalk.com/breathing-tips-for-better-workouts/)
-- [7 Ways Lifting Weights Will Help You Get Healthier...](https://fitness.allwomenstalk.com/ways-lifting-weights-will-help-you-get-healthier/)
+- [7 Breathing Tips for Better Workouts](https://fitness.allwomenstalk.com/breathing-tips-for-better-workouts/)
+- [7 Ways Lifting Weights Will Help You Get Healthier](https://fitness.allwomenstalk.com/ways-lifting-weights-will-help-you-get-healthier/)
+- [You Need These 7 Things during Every Outdoor Workout](https://fitness.allwomenstalk.com/you-need-these-things-during-every-outdoor-workout/)
+- [how to get fitter running](https://running.allwomenstalk.com/how-to-get-fit-without-running-long-distance/)
 - [benefits of being competitive](https://fitness.allwomenstalk.com/the-perks-of-being-competitive-when-it-comes-to-working-out/)
-- [10 Cheap Ways to Stay Fit ...](https://health.allwomenstalk.com/10-cheap-ways-to-stay-fit/)
-- [7 Tips to Make More Time for Exercise ...](https://health.allwomenstalk.com/tips-to-make-more-time-for-exercise/)
+- [The Benefits of Having a Personal Trainer](https://fitness.allwomenstalk.com/the-benefits-of-having-a-personal-trainer/)
+- [New Ways You Can Learn to Love Your Workout](https://fitness.allwomenstalk.com/new-ways-you-can-learn-to-love-your-workout/)
+- [7 Ways to Create a Workout You'll Love](https://fitness.allwomenstalk.com/ways-to-create-a-workout-youll-love/)
+- [10 min ab sculpting workout](https://fitness.allwomenstalk.com/the-one-video-thatll-give-you-flat-abs/)
+- [10 Cheap Ways to Stay Fit](https://health.allwomenstalk.com/10-cheap-ways-to-stay-fit/)
+- [7 Tips to Make More Time for Exercise](https://health.allwomenstalk.com/tips-to-make-more-time-for-exercise/)
 
 ## Site Information
 

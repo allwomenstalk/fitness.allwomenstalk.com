@@ -1,12 +1,12 @@
 ---
-title: "How to Find Your Yoga Sangha ..."
-description: "Talk to All Kinds of People; Actively Listen; Be Worthy of People’s Trust; Take Trips and Go Places; Go beyond Hello"
+title: "How to Find Your Yoga Sangha"
+description: "Although yoga is very much about centering yourself as an individual, it is also about inclusion."
 url: "https://fitness.allwomenstalk.com/how-to-find-your-yoga-sangha/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# How to Find Your Yoga Sangha ...
+# How to Find Your Yoga Sangha
 
 Although yoga is very much about centering yourself as an individual, it is also about inclusion. That’s where the yoga tribe – also known as a sangha or kula plays its part. Your yoga community supports you and holds you accountable for your dedication to the art and practice of yoga. In your sangha, cultural differences and backgrounds are divisions and boundaries that simply don’t exist. But how do you find your yoga sangha?
 
@@ -42,18 +42,18 @@ I like to think that a lot of this applies to life and your social circle as wel
 
 ## Related Posts
 
-- [opening a new chapter](https://inspiration.allwomenstalk.com/how-to-start-a-new-chapter-in-your-life/)
-- [katie holmes upskirt](https://inspiration.allwomenstalk.com/what-you-should-do-differently-in/)
+- [waste money gif](https://inspiration.allwomenstalk.com/life-choices-you-can-make-every-morning/)
+- [brain rewiring for health and happiness](https://inspiration.allwomenstalk.com/how-to-rewire-your-brain-to-be-happier/)
+- [separate yourself from negativity](https://inspiration.allwomenstalk.com/how-to-separate-yourself-from-negativity/)
 - [bad life hacks](https://lifestyle.allwomenstalk.com/genius-life-hacks-every-human-should-know/)
 - [weirdo love](https://inspiration.allwomenstalk.com/how-to-embrace-and-love-your-inner-weirdo/)
-- [separate yourself from negativity](https://inspiration.allwomenstalk.com/how-to-separate-yourself-from-negativity/)
-- [brain rewiring for health and happiness](https://inspiration.allwomenstalk.com/how-to-rewire-your-brain-to-be-happier/)
+- [opening a new chapter](https://inspiration.allwomenstalk.com/how-to-start-a-new-chapter-in-your-life/)
 - [benchwarmers eating sunscreen](https://inspiration.allwomenstalk.com/ways-to-bring-control-to-your-life/)
-- [waste money gif](https://inspiration.allwomenstalk.com/life-choices-you-can-make-every-morning/)
-- [how to stop slacking off at work](https://inspiration.allwomenstalk.com/how-to-stop-slacking-and-get-out-of-your-slump/)
+- [katie holmes upskirt](https://inspiration.allwomenstalk.com/what-you-should-do-differently-in/)
 - [loreal paris color riche le stylo smoky bottomless](https://inspiration.allwomenstalk.com/heres-how-to-be-more-spiritual-in-a-material-world/)
-- [10 Ways to Find More inside of You ...](https://lifestyle.allwomenstalk.com/ways-to-find-more-inside-of-you/)
-- [3 Ways to Choose the Right Yoga Class ...](https://lifestyle.allwomenstalk.com/ways-to-choose-the-right-yoga-class/)
+- [how to stop slacking off at work](https://inspiration.allwomenstalk.com/how-to-stop-slacking-and-get-out-of-your-slump/)
+- [10 Ways to Find More inside of You](https://lifestyle.allwomenstalk.com/ways-to-find-more-inside-of-you/)
+- [3 Ways to Choose the Right Yoga Class](https://lifestyle.allwomenstalk.com/ways-to-choose-the-right-yoga-class/)
 
 ## Site Information
 

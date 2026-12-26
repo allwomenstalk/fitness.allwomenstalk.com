@@ -1,12 +1,12 @@
 ---
-title: "How Lazy Ladies Can Get the Perfect Body ..."
-description: "Change Your Diet; Take the Stairs; Work While You Watch; Go outside; Drink More Water"
+title: "How Lazy Ladies Can Get the Perfect Body"
+description: "Let's face it: we aren't internally motivated enough to drag ourselves to the gym each day."
 url: "https://fitness.allwomenstalk.com/how-lazy-ladies-can-get-the-perfect-body/"
 category: "fitness"
-last_updated: "2026-12-21"
+last_updated: "2023-02-03"
 ---
 
-# How Lazy Ladies Can Get the Perfect Body ...
+# How Lazy Ladies Can Get the Perfect Body
 
 Let's face it: we aren't internally motivated enough to drag ourselves to the gym each day. We also aren't all fortunate enough to have a personal trainer dragging us there. So, for my fellow lazy girl readers, here's how you can get a perfect body without becoming one of those "productive" people.
 
@@ -104,18 +104,18 @@ A lazy personality and a hot body can coexist, I promise you! Try these tips and
 
 ## Related Posts
 
-- [prettiest body in the world](https://fitness.allwomenstalk.com/how-to-plan-your-days-to-create-a-better-body/)
-- [how to break a sweat](https://fitness.allwomenstalk.com/why-you-shouldnt-be-afraid-to-break-a-sweat/)
-- [jennifer aniston diet and exercise](https://fitness.allwomenstalk.com/dont-sweat-it-make-it-easier-to-go-to-the-gym/)
-- [train insane undo](https://fitness.allwomenstalk.com/ways-to-train-insane-or-remain-the-same/)
 - [crossfit gif funny](https://funny.allwomenstalk.com/crossfit-fails-to-never-repeat/)
 - [leggings that tone your legs](https://fitness.allwomenstalk.com/workouts-thatll-make-you-look-amazing-in-leggings/)
-- [exercises to make neck thinner](https://fitness.allwomenstalk.com/workouts-to-slim-your-neck/)
+- [how to break a sweat](https://fitness.allwomenstalk.com/why-you-shouldnt-be-afraid-to-break-a-sweat/)
+- [jennifer aniston diet and exercise](https://fitness.allwomenstalk.com/dont-sweat-it-make-it-easier-to-go-to-the-gym/)
+- [what to do before starting workout](https://fitness.allwomenstalk.com/things-to-do-before-you-start-working-out/)
 - [yoga stunts for 2](https://fitness.allwomenstalk.com/yoga-poses-for-active-women-who-lift-weights/)
 - [calories burned sitting on exercise ball](https://fitness.allwomenstalk.com/how-to-burn-calories-while-doing-business/)
-- [what to do before starting workout](https://fitness.allwomenstalk.com/things-to-do-before-you-start-working-out/)
-- [31 Incredibly Genius Ways for Ladies to Get Killer...](https://weightloss.allwomenstalk.com/ways-to-get-great-abs-if-you-are-a-girl/)
-- [Here Are the Hottest Ways for a Woman to Work out ...](https://fitness.allwomenstalk.com/here-are-the-hottest-ways-for-a-woman-to-work-out/)
+- [exercises to make neck thinner](https://fitness.allwomenstalk.com/workouts-to-slim-your-neck/)
+- [train insane undo](https://fitness.allwomenstalk.com/ways-to-train-insane-or-remain-the-same/)
+- [prettiest body in the world](https://fitness.allwomenstalk.com/how-to-plan-your-days-to-create-a-better-body/)
+- [31 Incredibly Genius Ways for Ladies to Get Killer Abs](https://weightloss.allwomenstalk.com/ways-to-get-great-abs-if-you-are-a-girl/)
+- [Here Are the Hottest Ways for a Woman to Work out](https://fitness.allwomenstalk.com/here-are-the-hottest-ways-for-a-woman-to-work-out/)
 
 ## Site Information
 
