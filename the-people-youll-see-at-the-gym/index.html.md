@@ -3,7 +3,7 @@ title: "The 17 People You'll See at the Gym"
 description: "The gym is filled to the brim with all kinds of people, from the creepy to the show-offs."
 url: "https://fitness.allwomenstalk.com/the-people-youll-see-at-the-gym/"
 category: "fitness"
-last_updated: "2026-05-20"
+last_updated: "2026-12-28"
 ---
 
 # The 17 People You'll See at the Gym
@@ -48,7 +48,8 @@ They have to proof that they are at the gym … their check into it via Facebook
 
 ## 7. 'I Enjoy the Attention'
 
-[https://media.giphy.com/media/BCIoXfA95d1ba/giphy.gif](https://media.giphy.com/media/BCIoXfA95d1ba/giphy.gif)
+!['I Enjoy the Attention'](https://media.giphy.com/media/BCIoXfA95d1ba/giphy.gif)
+
 All. Of. It.
 
 ## 8. That Hot Guy
@@ -71,7 +72,8 @@ This guy never works out … until January hits and it's a brand new year.
 
 ## 11. The 'Model'
 
-[https://media.giphy.com/media/Cf0vXV0skuupG/giphy.gif](https://media.giphy.com/media/Cf0vXV0skuupG/giphy.gif)
+![The 'Model'](https://media.giphy.com/media/Cf0vXV0skuupG/giphy.gif)
+
 No words needed.
 
 ## 12. The Girl You Are Jealous of
